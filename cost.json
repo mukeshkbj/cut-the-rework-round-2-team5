@@ -1,0 +1,183 @@
+{
+ "gpu": "Submitted reader: Apple M4 Pro (16-core GPU, 24 GB), bf16, for training and for the answers. NVIDIA RTX 4070 Ti (12 GB): the untrained arm and later training experiments that are not in the entry.",
+ "model": "Qwen2.5-1.5B-Instruct + LoRA (merged)",
+ "training_gpu_hours": {
+  "total": 3.3,
+  "final_model_only": 0.14,
+  "note": "The submitted reader took 8.5 min on the M4 Pro. All experiments together took about 1.3 h on the M4 Pro and 2.0 h on the RTX 4070 Ti. The later experiments did not change the submitted reader."
+ },
+ "data_prep": "Local qwen3.5:9b and phi4:14b wrote the training sentences on the same Mac, and qwen3.5:9b wrote the synonyms of step words. Local gpt-oss:20b wrote the sentences of the hard test, which are not in the training data.",
+ "note": "The reader answers each sentence pattern once for the whole set: questions counts what a company needs, new_questions what no earlier company had already asked. A company solved alone needs about 17 answers and about 350 tokens in. secs is the reader's time, prepare_secs the time to find the open questions, python_secs the time to solve all jobs of one arm.",
+ "mean_per_company": {
+  "questions": 16.56,
+  "new_questions": 1.94,
+  "tokens_in": 40.83,
+  "tokens_out": 1.94,
+  "secs": 0.08,
+  "python_secs": 1.07
+ },
+ "per_company": {
+  "O01": {
+   "questions": 19,
+   "new_questions": 19,
+   "tokens_in": 359,
+   "tokens_out": 19,
+   "secs": 0.775,
+   "prepare_secs": 0.477,
+   "python_secs": 2.51
+  },
+  "O02": {
+   "questions": 19,
+   "new_questions": 5,
+   "tokens_in": 107,
+   "tokens_out": 5,
+   "secs": 0.208,
+   "prepare_secs": 0.253,
+   "python_secs": 1.37
+  },
+  "O03": {
+   "questions": 18,
+   "new_questions": 2,
+   "tokens_in": 44,
+   "tokens_out": 2,
+   "secs": 0.089,
+   "prepare_secs": 0.353,
+   "python_secs": 1.96
+  },
+  "O04": {
+   "questions": 18,
+   "new_questions": 3,
+   "tokens_in": 76,
+   "tokens_out": 3,
+   "secs": 0.133,
+   "prepare_secs": 0.398,
+   "python_secs": 2.11
+  },
+  "O05": {
+   "questions": 17,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.361,
+   "python_secs": 0.86
+  },
+  "O06": {
+   "questions": 17,
+   "new_questions": 2,
+   "tokens_in": 52,
+   "tokens_out": 2,
+   "secs": 0.1,
+   "prepare_secs": 0.292,
+   "python_secs": 0.79
+  },
+  "O07": {
+   "questions": 18,
+   "new_questions": 1,
+   "tokens_in": 20,
+   "tokens_out": 1,
+   "secs": 0.053,
+   "prepare_secs": 0.406,
+   "python_secs": 0.92
+  },
+  "O08": {
+   "questions": 23,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.319,
+   "python_secs": 0.76
+  },
+  "O09": {
+   "questions": 15,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.379,
+   "python_secs": 0.6
+  },
+  "O10": {
+   "questions": 16,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.413,
+   "python_secs": 0.75
+  },
+  "O11": {
+   "questions": 16,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.336,
+   "python_secs": 0.61
+  },
+  "O12": {
+   "questions": 16,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.45,
+   "python_secs": 0.73
+  },
+  "O13": {
+   "questions": 14,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.352,
+   "python_secs": 0.9
+  },
+  "O14": {
+   "questions": 14,
+   "new_questions": 1,
+   "tokens_in": 22,
+   "tokens_out": 1,
+   "secs": 0.059,
+   "prepare_secs": 0.392,
+   "python_secs": 0.73
+  },
+  "O15": {
+   "questions": 16,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.442,
+   "python_secs": 1.18
+  },
+  "O16": {
+   "questions": 13,
+   "new_questions": 1,
+   "tokens_in": 23,
+   "tokens_out": 1,
+   "secs": 0.053,
+   "prepare_secs": 0.322,
+   "python_secs": 0.74
+  },
+  "O17": {
+   "questions": 14,
+   "new_questions": 1,
+   "tokens_in": 32,
+   "tokens_out": 1,
+   "secs": 0.055,
+   "prepare_secs": 0.379,
+   "python_secs": 0.78
+  },
+  "O18": {
+   "questions": 15,
+   "new_questions": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "secs": 0.0,
+   "prepare_secs": 0.517,
+   "python_secs": 0.89
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"src": "PR23-E1-07", "performer": "D3-R1", "reviewer": "D3-R3", "escalation": "D3-R5", "autonomy": 0, "triggers": ["missing_evidence"], "limit": 24, "skill": "reconciliation", "level": 4, "evidence": "certified"}

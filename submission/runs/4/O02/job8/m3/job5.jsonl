@@ -1,0 +1,4 @@
+{"src": "PR23-E1-33", "agent": "A04", "reads": ["client_record"], "capsule": ["CX029", "CX075"]}
+{"src": "PR25-E1-08", "agent": "A04", "reads": ["operational"], "capsule": ["CX025", "CX039"]}
+{"src": "PR28-E1-01", "agent": "A04", "reads": ["financial"], "capsule": ["CX012", "CX083", "CX085"]}
+{"src": "N0500", "agent": "A04", "reads": ["case_notes"], "capsule": ["CX082", "CX114"]}

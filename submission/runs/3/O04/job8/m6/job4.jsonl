@@ -1,0 +1,1 @@
+{"src": "PR44-E1-10", "performer": "D1-R2", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 0, "triggers": ["deadline_risk", "missing_evidence", "sensitive_case"], "limit": 24, "skill": "verification", "level": 4, "evidence": "certified"}

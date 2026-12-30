@@ -1,0 +1,23 @@
+{"src": "PR04-E1-04", "agent": "NEW", "reads": ["client_record"], "capsule": ["CX071"]}
+{"src": "PR06-E2-01", "agent": "NEW", "reads": ["financial"], "capsule": ["CX024", "CX039"]}
+{"src": "PR08-E1-07", "agent": "A05", "reads": ["operational"], "capsule": ["CX086", "CX135"]}
+{"src": "PR08-E1-09", "agent": "A05", "reads": ["operational"], "capsule": ["CX086", "CX135"]}
+{"src": "PR08-E1-20", "agent": "NEW", "reads": ["security"], "capsule": ["CX090"]}
+{"src": "PR08-E1-22", "agent": "A05", "reads": ["client_record"], "capsule": ["CX071", "CX086"]}
+{"src": "PR08-E1-37", "agent": "NEW", "reads": ["financial"], "capsule": ["CX024", "CX086"]}
+{"src": "PR12-E1-08", "agent": "NEW", "reads": ["operational"], "capsule": ["CX135"]}
+{"src": "PR13-E2-04", "agent": "A05", "reads": ["security"], "capsule": ["CX086", "CX090"]}
+{"src": "PR21-E1-10", "agent": "A05", "reads": ["client_record"], "capsule": ["CX071"]}
+{"src": "PR21-E2-08", "agent": "NEW", "reads": ["client_record"], "capsule": ["CX071"]}
+{"src": "PR22-E1-11", "agent": "NEW", "reads": ["client_record"], "capsule": ["CX071", "CX096"]}
+{"src": "PR22-E1-13", "agent": "NEW", "reads": ["financial"], "capsule": ["CX024", "CX096"]}
+{"src": "PR24-E1-04", "agent": "A05", "reads": ["client_record"], "capsule": ["CX071", "CX086"]}
+{"src": "PR25-E1-05", "agent": "A05", "reads": ["risk"], "capsule": ["CX109"]}
+{"src": "PR33-E1-10", "agent": "NEW", "reads": ["client_record"], "capsule": ["CX071", "CX096"]}
+{"src": "PR35-E1-06", "agent": "A05", "reads": ["case_notes"], "capsule": ["CX116"]}
+{"src": "PR43-E1-17", "agent": "NEW", "reads": ["financial"], "capsule": ["CX024"]}
+{"src": "PR43-E1-41", "agent": "NEW", "reads": ["financial"], "capsule": ["CX024"]}
+{"src": "PR47-E1-07", "agent": "NEW", "reads": ["financial"], "capsule": ["CX024"]}
+{"src": "PR49-E1-01", "agent": "NEW", "reads": ["operational"], "capsule": ["CX135"]}
+{"src": "N0035", "agent": "A05", "reads": ["security"], "capsule": ["CX090"]}
+{"src": "N0640", "agent": "NEW", "reads": ["operational"], "capsule": ["CX096", "CX135"]}

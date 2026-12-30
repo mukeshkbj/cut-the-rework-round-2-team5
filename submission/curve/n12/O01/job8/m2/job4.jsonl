@@ -1,0 +1,10 @@
+{"src": "PR16-E1-01", "performer": "D1-R1", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 1, "triggers": [], "limit": 0, "skill": "communication", "level": 3, "evidence": "certified"}
+{"src": "PR16-E1-05", "performer": "D1-R1", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 1, "triggers": [], "limit": 24, "skill": "communication", "level": 3, "evidence": "any"}
+{"src": "PR16-E2-04", "performer": "D1-R4", "reviewer": "D1-R5", "escalation": "D1-R5", "autonomy": 1, "triggers": ["sensitive_case"], "limit": 0, "skill": "communication", "level": 3, "evidence": "certified"}
+{"src": "PR16-E2-08", "performer": "D1-R2", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 0, "triggers": ["missing_evidence", "deadline_risk"], "limit": 24, "skill": "approval", "level": 4, "evidence": "certified"}
+{"src": "PR30-E1-07", "performer": "D1-R2", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 1, "triggers": ["amount_over_limit"], "limit": 0, "skill": "communication", "level": 2, "evidence": "any"}
+{"src": "PR41-E1-05", "performer": "D1-R1", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 1, "triggers": ["amount_over_limit"], "limit": 0, "skill": "intake", "level": 2, "evidence": "any"}
+{"src": "PR47-E1-03", "performer": "D1-R4", "reviewer": "D1-R5", "escalation": "D1-R5", "autonomy": 1, "triggers": ["deadline_risk", "sensitive_case"], "limit": 24, "skill": "scheduling", "level": 3, "evidence": "any"}
+{"src": "PR51-E1-05", "performer": "D1-R1", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 1, "triggers": ["deadline_risk"], "limit": 24, "skill": "approval", "level": 3, "evidence": "any"}
+{"src": "PR51-E1-13", "performer": "D1-R4", "reviewer": "D1-R5", "escalation": "D1-R5", "autonomy": 1, "triggers": [], "limit": 0, "skill": "reconciliation", "level": 3, "evidence": "certified"}
+{"src": "PR54-E1-07", "performer": "D1-R2", "reviewer": "D1-R4", "escalation": "D1-R5", "autonomy": 0, "triggers": ["amount_over_limit", "deadline_risk"], "limit": 72, "skill": "verification", "level": 2, "evidence": "any"}

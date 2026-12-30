@@ -1,0 +1,4 @@
+{"src": "PR10-E1-05", "agent": "A14", "reads": ["client_record"], "capsule": ["CX075", "CX121", "CX126", "CX152"]}
+{"src": "PR30-E1-04", "agent": "NEW", "reads": ["financial"], "capsule": ["CX017", "CX083", "CX121"]}
+{"src": "PR30-E1-09", "agent": "A07", "reads": ["risk"], "capsule": ["CX040", "CX121", "CX126", "CX152"]}
+{"src": "PR23-E1-24", "agent": "NONE", "reads": [], "capsule": []}

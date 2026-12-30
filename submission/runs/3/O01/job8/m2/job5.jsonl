@@ -1,0 +1,5 @@
+{"src": "PR16-E1-01", "agent": "A09", "reads": ["risk"], "capsule": ["CX077", "CX109", "CX138"]}
+{"src": "PR16-E1-05", "agent": "NEW", "reads": ["operational"], "capsule": ["CX077", "CX135", "CX138"]}
+{"src": "PR30-E1-07", "agent": "A08", "reads": ["financial"], "capsule": ["CX024", "CX077", "CX138"]}
+{"src": "PR41-E1-05", "agent": "A06", "reads": ["financial"], "capsule": ["CX024", "CX077", "CX138"]}
+{"src": "PR51-E1-05", "agent": "A14", "reads": ["client_record"], "capsule": ["CX071", "CX077", "CX138"]}

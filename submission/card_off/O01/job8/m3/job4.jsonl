@@ -1,0 +1,1 @@
+{"src": "PR24-E1-03", "performer": "D6-R1", "reviewer": "D6-R4", "escalation": "D6-R5", "autonomy": 0, "triggers": ["amount_over_limit", "missing_evidence"], "limit": 0, "skill": "reconciliation", "level": 3, "evidence": "certified"}

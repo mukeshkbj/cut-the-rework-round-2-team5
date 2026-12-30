@@ -1,0 +1,17 @@
+{"src":"PR01-E1-01","performer":"D3-R2","reviewer":null,"escalation":"D3-R5","autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"any"}
+{"src":"PR02-E1-01","performer":"D6-R2","reviewer":"D6-R4","escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR05-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R5","autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"any"}
+{"src":"PR06-E1-02","performer":"AGENT","reviewer":"D1-R3","escalation":"D1-R3","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR08-E1-01","performer":"D4-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR10-E2-10","performer":"AGENT","reviewer":"NONE","escalation":"D1-R5","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR15-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R2","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR23-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R3","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR24-E1-01","performer":"D3-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR25-E1-01","performer":"D5-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR27-E1-01","performer":"D4-R3","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR29-E1-01","performer":"D3-R1","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR30-E1-01","performer":"D4-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR31-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D5-R4","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR32-E1-01","performer":"D6-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR33-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D5-R1","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR35-E1-01","performer":"D4-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"any"}

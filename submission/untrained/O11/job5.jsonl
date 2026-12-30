@@ -1,0 +1,22 @@
+{"src":"PR02-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001","CX003"]}
+{"src":"PR02-E2-55","agent":"NEW","reads":["client_identity","financial","client_record","operational"],"capsule":[]}
+{"src":"PR03-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR04-E1-01","agent":"A01","reads":["client_identity","financial","client_record","operational"],"capsule":["CX001"]}
+{"src":"PR07-E1-01","agent":"A01","reads":["client_identity","financial","client_record"],"capsule":["CX001"]}
+{"src":"PR13-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR15-E1-01","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"PR16-E1-01","agent":"A01","reads":["client_identity","financial","client_record","operational"],"capsule":["CX001"]}
+{"src":"PR17-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR18-E1-01","agent":"A02","reads":["operational"],"capsule":["CX001","CX003"]}
+{"src":"PR20-E1-03","agent":"Tarn Agent 3","reads":["operational"],"capsule":["CX025"]}
+{"src":"PR21-E1-02","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR22-E1-02","agent":"NEW","reads":["client_identity","operational"],"capsule":[]}
+{"src":"PR23-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR23-E1-39","agent":"NEW","reads":["operational"],"capsule":["CX133"]}
+{"src":"N0023","agent":"NEW","reads":["client_identity","financial","client_record","operational"],"capsule":[]}
+{"src":"PR27-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR32-E1-01","agent":"NEW","reads":["client_identity","financial","client_record","operational"],"capsule":[]}
+{"src":"PR33-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR34-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR36-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR37-E1-01","agent":"A01","reads":["client_identity","financial","client_record","operational"],"capsule":["CX001"]}

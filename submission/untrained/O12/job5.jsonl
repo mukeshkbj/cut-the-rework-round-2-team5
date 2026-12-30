@@ -1,0 +1,16 @@
+{"src":"PR02-E1-01","agent":"A01","reads":["risk"],"capsule":["CX006"]}
+{"src":"N1133","agent":"A02","reads":["client_record","operational"],"capsule":["N1133"]}
+{"src":"PR03-E1-01","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"PR07-E1-01","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"N0273","agent":"A01","reads":["client_identity","financial"],"capsule":["CX001"]}
+{"src":"PR12-E1-01","agent":"A01","reads":["client_identity","operational"],"capsule":["CX001"]}
+{"src":"PR13-E1-11","agent":"A06","reads":["operational"],"capsule":["CX006"]}
+{"src":"PR15-E1-01","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"PR24-E1-02","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"PR34-E1-12","agent":"A04","reads":["client_record","operational"],"capsule":["Key in each entitlement"]}
+{"src":"N0212","agent":"A06","reads":["operational"],"capsule":["CX006"]}
+{"src":"PR38-E1-01","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"PR39-E1-14","agent":"A04","reads":["case_notes"],"capsule":["appraisal_figure"]}
+{"src":"PR40-E1-01","agent":"A01","reads":["operational"],"capsule":["CX001"]}
+{"src":"PR45-E1-01","agent":"A01","reads":["client_identity","financial","operational"],"capsule":["CX001"]}
+{"src":"PR53-E1-01","agent":"A01","reads":["client_identity","financial","client_record","operational"],"capsule":["CX001"]}

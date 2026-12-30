@@ -1,0 +1,17 @@
+model: plain-base            # Qwen/Qwen2.5-1.5B-Instruct with the chat template replaced, see team5/train_data.py
+train: true
+data: out/reader/data
+adapter_path: out/reader/adapter
+fine_tune_type: lora
+mask_prompt: true
+batch_size: 16
+num_layers: 28
+iters: 400
+learning_rate: 1.0e-4
+max_seq_length: 256
+steps_per_report: 20
+steps_per_eval: 100
+val_batches: -1
+save_every: 1000
+seed: 7
+lora_parameters: {rank: 16, scale: 2.0, dropout: 0.05, keys: ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj", "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj"]}

@@ -1,0 +1,1 @@
+{"src": "PR19-E1-09", "performer": "D1-R1", "reviewer": "NONE", "escalation": "D1-R5", "autonomy": 0, "triggers": ["missing_evidence", "sensitive_case"], "limit": 0, "skill": "data_entry", "level": 4, "evidence": "certified"}

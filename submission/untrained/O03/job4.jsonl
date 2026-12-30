@@ -1,0 +1,31 @@
+{"src":"PR01-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D4-R2","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR02-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D2-R2","autonomy":0,"triggers":[],"limit":0,"skill":"communication","level":0,"evidence":"any"}
+{"src":"PR05-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R2","autonomy":0,"triggers":[],"limit":0,"skill":"communication","level":0,"evidence":"any"}
+{"src":"PR07-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R2","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR08-E1-01","performer":"D3-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"master record","level":0,"evidence":"any"}
+{"src":"PR09-E1-01","performer":"D7-R1","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR11-E1-01","performer":"D3-R3","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"any"}
+{"src":"PR14-E4-03","performer":"D3-R1","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"verification","level":0,"evidence":"all boxes ticked for the meeting"}
+{"src":"PR15-E1-01","performer":"D1-R1","reviewer":"D1-R1","escalation":"D1-R1","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR16-E1-01","performer":"D3-R3","reviewer":"D3-R3","escalation":"D3-R3","autonomy":0,"triggers":[],"limit":0,"skill":"communication","level":0,"evidence":"any"}
+{"src":"N0003","performer":"D1-R1","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR18-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D5-R2","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR19-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R2","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR20-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R2","autonomy":0,"triggers":[],"limit":0,"skill":"communication","level":0,"evidence":"any"}
+{"src":"PR21-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R1","autonomy":0,"triggers":[],"limit":0,"skill":"verification","level":0,"evidence":"any"}
+{"src":"PR22-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"G-COMP","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR24-E1-01","performer":"D7-R3","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR25-E1-01","performer":"D1-R1","reviewer":null,"escalation":"D1-R1","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR28-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R2","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR31-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D5-R3","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR32-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D5-R1","autonomy":0,"triggers":[],"limit":0,"skill":"communication","level":0,"evidence":"any"}
+{"src":"PR33-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D2-R1","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR34-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R3","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR35-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D7-R1","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR37-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R2","autonomy":0,"triggers":[],"limit":0,"skill":"master record","level":0,"evidence":"any"}
+{"src":"PR38-E1-01","performer":"D7-R3","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR39-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R1","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR41-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D4-R1","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"mechanical test on the irregular item"}
+{"src":"PR43-E5-08","performer":"D4-R2","reviewer":null,"escalation":null,"autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR44-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D7-R2","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR45-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D6-R2","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}

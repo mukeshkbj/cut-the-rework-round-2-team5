@@ -1,0 +1,1 @@
+{"src": "PR12-E1-08", "performer": "D6-R1", "reviewer": "D6-R3", "escalation": "D6-R5", "autonomy": 0, "triggers": ["deadline_risk", "missing_evidence"], "limit": 0, "skill": "scheduling", "level": 3, "evidence": "certified"}

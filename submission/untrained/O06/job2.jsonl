@@ -1,0 +1,455 @@
+{"src":"PR02-E1-01","score":0.0}
+{"src":"PR02-E3-14","score":0.0}
+{"src":"PR04-E1-01","score":0.0}
+{"src":"PR04-E4-04","score":0.0}
+{"src":"N0290","score":0.0}
+{"src":"PR05-E1-01","score":0.0}
+{"src":"PR05-E1-02","score":0.0}
+{"src":"PR05-E1-03","score":0.0}
+{"src":"PR05-E1-04","score":0.0}
+{"src":"PR05-E1-06","score":0.0}
+{"src":"PR05-E1-07","score":0.0}
+{"src":"PR05-E2-01","score":0.0}
+{"src":"PR05-E2-02","score":0.0}
+{"src":"PR05-E2-03","score":0.0}
+{"src":"PR05-E2-04","score":0.0}
+{"src":"PR05-E2-05","score":0.0}
+{"src":"PR05-E3-01","score":0.0}
+{"src":"PR05-E3-02","score":0.0}
+{"src":"PR05-E3-03","score":0.0}
+{"src":"PR05-E3-04","score":0.0}
+{"src":"PR05-E3-05","score":0.0}
+{"src":"PR05-E3-07","score":0.0}
+{"src":"PR05-E4-01","score":0.0}
+{"src":"PR05-E4-02","score":0.0}
+{"src":"PR05-E4-03","score":0.0}
+{"src":"PR05-E4-04","score":0.0}
+{"src":"PR05-E4-05","score":0.0}
+{"src":"PR05-E4-06","score":0.0}
+{"src":"PR05-E4-07","score":0.0}
+{"src":"PR09-E1-01","score":0.0}
+{"src":"PR09-E1-02","score":0.0}
+{"src":"PR09-E1-03","score":0.0}
+{"src":"PR09-E1-04","score":0.0}
+{"src":"PR09-E1-05","score":0.0}
+{"src":"PR09-E1-06","score":0.0}
+{"src":"PR09-E1-07","score":0.0}
+{"src":"PR09-E1-08","score":0.0}
+{"src":"PR09-E1-09","score":0.0}
+{"src":"PR09-E1-10","score":0.0}
+{"src":"PR09-E1-11","score":0.0}
+{"src":"PR09-E1-12","score":0.0}
+{"src":"PR09-E1-13","score":0.0}
+{"src":"PR09-E2-01","score":0.0}
+{"src":"PR09-E2-02","score":0.0}
+{"src":"PR09-E2-03","score":0.0}
+{"src":"PR09-E2-04","score":0.0}
+{"src":"PR09-E2-05","score":0.0}
+{"src":"PR09-E2-06","score":0.0}
+{"src":"PR09-E2-07","score":0.0}
+{"src":"PR09-E2-08","score":0.0}
+{"src":"PR09-E2-09","score":0.0}
+{"src":"PR09-E2-10","score":0.0}
+{"src":"PR09-E3-01","score":0.0}
+{"src":"PR09-E3-02","score":0.0}
+{"src":"PR09-E3-03","score":0.0}
+{"src":"PR09-E3-04","score":0.0}
+{"src":"PR09-E3-05","score":0.0}
+{"src":"PR09-E3-06","score":0.0}
+{"src":"PR09-E3-07","score":0.0}
+{"src":"PR09-E3-08","score":0.0}
+{"src":"PR09-E3-09","score":0.0}
+{"src":"PR09-E4-01","score":0.0}
+{"src":"PR09-E4-02","score":0.0}
+{"src":"PR09-E4-03","score":0.0}
+{"src":"PR09-E4-04","score":0.0}
+{"src":"PR09-E4-05","score":0.0}
+{"src":"PR09-E4-06","score":0.0}
+{"src":"PR09-E4-07","score":0.0}
+{"src":"PR09-E4-08","score":0.0}
+{"src":"PR09-E4-09","score":0.0}
+{"src":"PR09-E4-10","score":0.0}
+{"src":"PR09-E4-11","score":0.0}
+{"src":"PR09-E4-12","score":0.0}
+{"src":"PR09-E4-13","score":0.0}
+{"src":"PR09-E4-14","score":0.0}
+{"src":"PR10-E1-01","score":0.0}
+{"src":"PR10-E1-02","score":0.0}
+{"src":"PR10-E1-03","score":0.0}
+{"src":"PR10-E1-04","score":0.0}
+{"src":"PR10-E1-05","score":0.0}
+{"src":"PR10-E1-06","score":0.0}
+{"src":"PR10-E1-07","score":0.0}
+{"src":"PR10-E1-08","score":0.0}
+{"src":"PR10-E2-01","score":0.0}
+{"src":"PR10-E2-02","score":0.0}
+{"src":"PR10-E2-04","score":0.0}
+{"src":"PR10-E2-05","score":0.0}
+{"src":"PR10-E2-06","score":0.0}
+{"src":"PR10-E2-08","score":0.0}
+{"src":"PR10-E3-01","score":0.0}
+{"src":"PR10-E3-02","score":0.0}
+{"src":"PR10-E3-03","score":0.0}
+{"src":"PR10-E3-04","score":0.0}
+{"src":"PR10-E3-05","score":0.0}
+{"src":"PR10-E3-06","score":0.0}
+{"src":"PR10-E3-07","score":0.0}
+{"src":"PR10-E4-02","score":0.0}
+{"src":"PR10-E4-03","score":0.0}
+{"src":"PR10-E4-04","score":0.0}
+{"src":"PR10-E4-05","score":0.0}
+{"src":"PR10-E4-06","score":0.0}
+{"src":"PR10-E4-07","score":0.0}
+{"src":"PR11-E1-01","score":0.0}
+{"src":"PR14-E1-01","score":0.0}
+{"src":"PR14-E1-02","score":0.0}
+{"src":"PR14-E1-03","score":0.0}
+{"src":"PR14-E1-04","score":0.0}
+{"src":"PR14-E1-05","score":0.0}
+{"src":"PR14-E1-06","score":0.0}
+{"src":"PR14-E1-07","score":0.0}
+{"src":"PR14-E1-08","score":0.0}
+{"src":"PR14-E1-09","score":0.0}
+{"src":"PR14-E2-01","score":0.0}
+{"src":"PR14-E2-02","score":0.0}
+{"src":"PR14-E2-03","score":0.0}
+{"src":"PR14-E2-04","score":0.0}
+{"src":"PR14-E2-05","score":0.0}
+{"src":"PR14-E2-06","score":0.0}
+{"src":"PR14-E2-07","score":0.0}
+{"src":"PR14-E2-08","score":0.0}
+{"src":"PR14-E2-09","score":0.0}
+{"src":"PR14-E2-10","score":0.0}
+{"src":"PR14-E2-12","score":0.0}
+{"src":"PR14-E3-01","score":0.0}
+{"src":"PR14-E3-02","score":0.0}
+{"src":"PR14-E3-03","score":0.0}
+{"src":"PR14-E3-04","score":0.0}
+{"src":"PR14-E3-05","score":0.0}
+{"src":"PR14-E3-08","score":0.0}
+{"src":"PR14-E4-01","score":0.0}
+{"src":"PR14-E4-02","score":0.0}
+{"src":"PR14-E4-03","score":0.0}
+{"src":"PR14-E4-04","score":0.0}
+{"src":"PR14-E4-05","score":0.0}
+{"src":"PR14-E4-06","score":0.0}
+{"src":"PR14-E4-07","score":0.0}
+{"src":"PR14-E4-08","score":0.0}
+{"src":"PR15-E1-01","score":0.0}
+{"src":"PR19-E1-41","entity":"E1","name":"Cross-check each price estimate","instruction":"Deal with the test set the way the team normally does.","job1":{"process":"PR19","group":"PR19-C49","owner":"D5-R2","reviewer":null,"system":"S7","tags":[]},"score":0.0}
+{"src":"PR19-E1-42","entity":"E1","name":"Cross-check each audit selection","instruction":"Deal with the test set the way the team normally does.","job1":{"process":"PR19","group":"PR19-C49","owner":"D5-R2","reviewer":null,"system":"S7","tags":[]},"score":0.0}
+{"src":"PR19-E1-43","entity":"E1","name":"Revise each management pack","instruction":"Read the whole picture, then make a call on the status return.","job1":{"process":"PR19","group":"PR19-C50","owner":"D5-R3","reviewer":null,"system":"S7","tags":[]},"score":0.0}
+{"src":"PR19-E1-44","entity":"E1","name":"management pack (register)","instruction":"This needs experience: consider the client's situation alongside the status return.","job1":{"process":"PR19","group":"PR19-C52","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E1-45","entity":"E1","name":"holdings on hand (bump up)","instruction":"A fixed checklist decides this: all boxes ticked for the inventory count means continue.","job1":{"process":"PR19","group":"PR19-C53","owner":"D5-R1","reviewer":"D5-R2","system":"PAPER","tags":["approval"]},"score":0.0}
+{"src":"PR19-E1-46","entity":"E1","name":"payment demand (settle)","instruction":"Read the whole picture, then make a call on the statement of charges.","job1":{"process":"PR19","group":"PR19-C54","owner":"D2-R2","reviewer":"D2-R5","system":"S3","tags":["approval","handoff"]},"score":0.0}
+{"src":"PR19-E1-47","entity":"E1","name":"To do: tell colleagues about the client file","instruction":"Mechanical test on the account profile; the outcome follows from the table.","job1":{"process":"PR19","group":"PR19-C55","owner":"D5-R1","reviewer":"D5-R2","system":"PAPER","tags":["approval","handoff"]},"score":0.0}
+{"src":"PR19-E1-48","entity":"E1","name":"exposure grade: transmit","instruction":"Mechanical test on the hazard level; the outcome follows from the table.","job1":{"process":"PR19","group":"PR19-C56","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E1-50","entity":"E1","name":"entitlement (plan)","instruction":"Mechanical test on the qualifying status; the outcome follows from the table.","job1":{"process":"PR19","group":"PR19-C58","owner":"D5-R2","reviewer":null,"system":"S4","tags":[]},"score":0.0}
+{"src":"PR19-E1-51","entity":"E1","name":"To do: review the periodic summary","instruction":"A fixed checklist decides this: all boxes ticked for the periodic summary means continue.","job1":{"process":"PR19","group":"PR19-C60","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E1-52","entity":"E1","name":"qualifying status: appraise","instruction":"No discretion: the qualifying status either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C59","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["handoff"]},"score":0.0}
+{"src":"PR19-E2-27","entity":"E2","name":"agreement (sort out)","instruction":"Work through the terms document using the usual notes.","job1":{"process":"PR19","group":"PR19-C27","owner":"D4-R2","reviewer":"D4-R5","system":"S6","tags":["approval","handoff"]},"score":0.0}
+{"src":"PR19-E2-28","entity":"E2","name":"To do: register the master record","instruction":"Read the whole picture, then make a call on the client file.","job1":{"process":"PR19","group":"PR19-C28","owner":"D5-R3","reviewer":null,"system":"S6","tags":["handoff"]},"score":0.0}
+{"src":"PR19-E2-29","entity":"E2","name":"To do: assemble the time slot","instruction":"A fixed checklist decides this: all boxes ticked for the meeting means continue.","job1":{"process":"PR19","group":"PR19-C29","owner":"D5-R1","reviewer":null,"system":"S7","tags":[]},"score":0.0}
+{"src":"PR19-E2-30","entity":"E2","name":"disbursement (pass on)","instruction":"Carry out the funds transfer task per local practice.","job1":{"process":"PR19","group":"PR19-C30","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E2-31","entity":"E2","name":"master record (revise)","instruction":"A fixed checklist decides this: all boxes ticked for the client file means continue.","job1":{"process":"PR19","group":"PR19-C31","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E2-32","entity":"E2","name":"To do: assemble the price estimate","instruction":"A fixed checklist decides this: all boxes ticked for the assessed worth means continue.","job1":{"process":"PR19","group":"PR19-C32","owner":"D5-R1","reviewer":null,"system":"S3","tags":[]},"score":0.0}
+{"src":"PR19-E2-34","entity":"E2","name":"proof of identity: pass on","instruction":"A fixed checklist decides this: all boxes ticked for the ID papers means continue.","job1":{"process":"PR19","group":"PR19-C33","owner":"D5-R3","reviewer":null,"system":"S3","tags":[]},"score":0.0}
+{"src":"PR19-E2-35","entity":"E2","name":"To do: ratify the price estimate","instruction":"No discretion: the assessed worth either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C36","owner":"D5-R3","reviewer":"D5-R4","system":"S4","tags":["approval"]},"score":0.0}
+{"src":"PR19-E2-36","entity":"E2","name":"expression of dissatisfaction: correct","instruction":"Deal with the expression of dissatisfaction the way the team normally does.","job1":{"process":"PR19","group":"PR19-C35","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E2-37","entity":"E2","name":"Route each fiscal declaration","instruction":"No discretion: the fiscal declaration either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C37","owner":"D5-R2","reviewer":null,"system":"S7","tags":[]},"score":0.0}
+{"src":"PR19-E2-38","entity":"E2","name":"spot check batch: correct","instruction":"No discretion: the spot check batch either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C38","owner":"D5-R2","reviewer":null,"system":"S1","tags":[]},"score":0.0}
+{"src":"PR19-E3-10","entity":"E3","name":"Green-light each qualifying status","instruction":"Apply the standard rule: right to the service within tolerance goes forward, outside goes back.","job1":{"process":"PR19","group":"PR19-C11","owner":"D5-R1","reviewer":"D5-R2","system":"S3","tags":["approval"]},"score":0.0}
+{"src":"PR19-E3-11","entity":"E3","name":"Sort out each transfer memo","instruction":"There is no fixed rule for the shift summary; form a view and record why.","job1":{"process":"PR19","group":"PR19-C12","owner":"D5-R2","reviewer":null,"system":"S1","tags":[]},"score":0.0}
+{"src":"PR19-E3-12","entity":"E3","name":"charge: obtain","instruction":"No discretion: the charge either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C13","owner":"D5-R2","reviewer":null,"system":"S1","tags":[]},"score":0.0}
+{"src":"PR19-E3-13","entity":"E3","name":"Register each hazard level","instruction":"A fixed checklist decides this: all boxes ticked for the hazard level means continue.","job1":{"process":"PR19","group":"PR19-C14","owner":"D5-R3","reviewer":"D5-R5","system":"S4","tags":["approval"]},"score":0.0}
+{"src":"PR19-E3-14","entity":"E3","name":"Call for each status return","instruction":"Decide case by case whether the management pack can be accepted.","job1":{"process":"PR19","group":"PR19-C15","owner":"D5-R3","reviewer":"D5-R4","system":"S5","tags":["approval"]},"score":0.0}
+{"src":"PR19-E3-15","entity":"E3","name":"periodic summary (vet)","instruction":"Decide case by case whether the status return can be accepted.","job1":{"process":"PR19","group":"PR19-C16","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E3-16","entity":"E3","name":"To do: put together the supply position","instruction":"A fixed checklist decides this: all boxes ticked for the inventory count means continue.","job1":{"process":"PR19","group":"PR19-C18","owner":"D5-R3","reviewer":null,"system":"S5","tags":[]},"score":0.0}
+{"src":"PR19-E3-17","entity":"E3","name":"time slot (log)","instruction":"Decide case by case whether the time slot can be accepted.","job1":{"process":"PR19","group":"PR19-C17","owner":"D5-R2","reviewer":"D5-R4","system":"S3","tags":["approval"]},"score":0.0}
+{"src":"PR19-E3-18","entity":"E3","name":"To do: figure the holdings on hand","instruction":"Read the whole picture, then make a call on the holdings on hand.","job1":{"process":"PR19","group":"PR19-C19","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E3-19","entity":"E3","name":"audit selection: retain","instruction":"No discretion: the test set either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C20","owner":"D5-R3","reviewer":null,"system":"S5","tags":[]},"score":0.0}
+{"src":"PR19-E3-20","entity":"E3","name":"right to the service (log)","instruction":"This needs experience: consider the client's situation alongside the right to the service.","job1":{"process":"PR19","group":"PR19-C21","owner":"D5-R3","reviewer":null,"system":"S5","tags":[]},"score":0.0}
+{"src":"PR19-E3-48","entity":"E3","name":"To do: kick upstairs the inventory count","instruction":"Mechanical test on the inventory count; the outcome follows from the table.","job1":{"process":"PR19","group":"PR19-C53","owner":"D5-R1","reviewer":"D5-R2","system":"PAPER","tags":["approval"]},"score":0.0}
+{"src":"PR19-E3-49","entity":"E3","name":"bill (settle)","instruction":"There is no fixed rule for the bill; form a view and record why.","job1":{"process":"PR19","group":"PR19-C54","owner":"D2-R2","reviewer":"D2-R5","system":"S3","tags":["approval","handoff"]},"score":0.0}
+{"src":"PR19-E3-50","entity":"E3","name":"risk score: forward","instruction":"No discretion: the risk score either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C56","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["handoff"]},"score":0.0}
+{"src":"PR19-E3-51","entity":"E3","name":"qualifying status (timetable)","instruction":"A fixed checklist decides this: all boxes ticked for the right to the service means continue.","job1":{"process":"PR19","group":"PR19-C58","owner":"D5-R2","reviewer":null,"system":"S4","tags":[]},"score":0.0}
+{"src":"PR19-E3-52","entity":"E3","name":"fiscal declaration (call for)","instruction":"There is no fixed rule for the revenue filing; form a view and record why.","job1":{"process":"PR19","group":"PR19-C57","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E3-53","entity":"E3","name":"Size up each management pack","instruction":"Apply the standard rule: management pack within tolerance goes forward, outside goes back.","job1":{"process":"PR19","group":"PR19-C60","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E3-54","entity":"E3","name":"To do: gauge the right to the service","instruction":"A fixed checklist decides this: all boxes ticked for the entitlement means continue.","job1":{"process":"PR19","group":"PR19-C59","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["handoff"]},"score":0.0}
+{"src":"PR19-E4-01","entity":"E4","name":"Flag each levy","instruction":"Apply the standard rule: service cost within tolerance goes forward, outside goes back.","job1":{"process":"PR19","group":"PR19-C01","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E4-02","entity":"E4","name":"signed engagement (validate)","instruction":"This needs experience: consider the client's situation alongside the terms document.","job1":{"process":"PR19","group":"PR19-C03","owner":"D5-R1","reviewer":null,"system":"S3","tags":[]},"score":0.0}
+{"src":"PR19-E4-03","entity":"E4","name":"management pack: link","instruction":"This needs experience: consider the client's situation alongside the status return.","job1":{"process":"PR19","group":"PR19-C04","owner":"D5-R2","reviewer":null,"system":"S2","tags":[]},"score":0.0}
+{"src":"PR19-E4-04","entity":"E4","name":"To do: put in for the submission","instruction":"No discretion: the request form either meets the stated threshold or it does not.","job1":{"process":"PR19","group":"PR19-C05","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR19-E4-34","score":0.0}
+{"src":"PR19-E4-35","score":0.0}
+{"src":"PR19-E4-36","score":0.0}
+{"src":"PR19-E4-37","score":0.0}
+{"src":"PR19-E4-38","score":0.0}
+{"src":"PR19-E4-39","score":0.0}
+{"src":"PR19-E4-40","score":0.0}
+{"src":"PR19-E4-41","score":0.0}
+{"src":"PR19-E4-42","score":0.0}
+{"src":"PR19-E4-43","score":0.0}
+{"src":"PR19-E4-44","score":0.0}
+{"src":"PR19-E4-45","score":0.0}
+{"src":"PR19-E4-46","score":0.0}
+{"src":"PR19-E4-47","score":0.0}
+{"src":"PR19-E4-48","score":0.0}
+{"src":"PR19-E4-49","score":0.0}
+{"src":"PR19-E4-50","score":0.0}
+{"src":"PR21-E1-01","score":0.0}
+{"src":"PR21-E1-02","score":0.0}
+{"src":"PR21-E1-03","score":0.0}
+{"src":"PR21-E1-04","score":0.0}
+{"src":"PR21-E1-05","score":0.0}
+{"src":"PR21-E1-06","score":0.0}
+{"src":"PR21-E1-07","score":0.0}
+{"src":"PR21-E1-08","score":0.0}
+{"src":"PR21-E1-09","score":0.0}
+{"src":"PR21-E1-10","score":0.0}
+{"src":"PR21-E1-11","score":0.0}
+{"src":"PR21-E1-12","score":0.0}
+{"src":"PR21-E1-13","score":0.0}
+{"src":"PR21-E1-14","score":0.0}
+{"src":"PR21-E1-15","score":0.0}
+{"src":"PR21-E1-16","score":0.0}
+{"src":"PR21-E1-17","score":0.0}
+{"src":"PR21-E1-18","score":0.0}
+{"src":"PR21-E1-19","score":0.0}
+{"src":"PR21-E1-20","score":0.0}
+{"src":"PR21-E1-21","score":0.0}
+{"src":"PR21-E1-22","score":0.0}
+{"src":"PR21-E1-23","score":0.0}
+{"src":"PR21-E1-24","score":0.0}
+{"src":"PR21-E1-25","score":0.0}
+{"src":"PR21-E1-26","score":0.0}
+{"src":"PR21-E1-27","score":0.0}
+{"src":"PR21-E1-28","score":0.0}
+{"src":"PR21-E1-29","score":0.0}
+{"src":"PR21-E1-30","score":0.0}
+{"src":"PR21-E1-31","score":0.0}
+{"src":"PR21-E1-32","score":0.0}
+{"src":"PR21-E1-33","score":0.0}
+{"src":"PR21-E1-34","score":0.0}
+{"src":"PR21-E1-35","score":0.0}
+{"src":"PR21-E1-36","score":0.0}
+{"src":"PR21-E1-37","score":0.0}
+{"src":"PR21-E1-38","score":0.0}
+{"src":"PR21-E1-39","score":0.0}
+{"src":"PR21-E1-40","score":0.0}
+{"src":"PR21-E1-41","score":0.0}
+{"src":"PR21-E1-42","score":0.0}
+{"src":"PR21-E1-43","score":0.0}
+{"src":"PR21-E1-44","score":0.0}
+{"src":"PR21-E1-45","score":0.0}
+{"src":"PR21-E1-46","score":0.0}
+{"src":"PR21-E1-47","score":0.0}
+{"src":"PR21-E2-32","entity":"E2","name":"request form (square)","instruction":"Mechanical test on the request form; the outcome follows from the table.","job1":{"process":"PR21","group":"PR21-C43","owner":"D5-R1","reviewer":null,"system":"S4","tags":[]},"score":0.0}
+{"src":"PR21-E3-34","entity":"E3","name":"Clear up each remittance","instruction":"There is no fixed rule for the remittance; form a view and record why.","job1":{"process":"PR21","group":"PR21-C38","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["handoff"]},"score":0.0}
+{"src":"PR21-E3-35","entity":"E3","name":"Correct each system permissions","instruction":"Carry out the login privileges task per local practice.","job1":{"process":"PR21","group":"PR21-C40","owner":"D5-R3","reviewer":null,"system":"S7","tags":["handoff"]},"score":0.0}
+{"src":"PR21-E3-36","entity":"E3","name":"Transmit each signed engagement","instruction":"Apply the standard rule: terms document within tolerance goes forward, outside goes back.","job1":{"process":"PR21","group":"PR21-C39","owner":"D2-R1","reviewer":"D2-R3","system":"S1","tags":["approval","handoff"]},"score":0.0}
+{"src":"PR21-E3-37","entity":"E3","name":"Tie out each user entitlements","instruction":"Mechanical test on the user entitlements; the outcome follows from the table.","job1":{"process":"PR21","group":"PR21-C41","owner":"D5-R1","reviewer":null,"system":"S5","tags":["handoff"]},"score":0.0}
+{"src":"PR21-E3-38","entity":"E3","name":"Raise each assessed worth","instruction":"There is no fixed rule for the assessed worth; form a view and record why.","job1":{"process":"PR21","group":"PR21-C42","owner":"D5-R3","reviewer":null,"system":"S4","tags":[]},"score":0.0}
+{"src":"PR21-E3-39","entity":"E3","name":"Tie out each request form","instruction":"A fixed checklist decides this: all boxes ticked for the submission means continue.","job1":{"process":"PR21","group":"PR21-C43","owner":"D5-R1","reviewer":null,"system":"S4","tags":[]},"score":0.0}
+{"src":"PR21-E3-40","entity":"E3","name":"Review each price estimate","instruction":"Carry out the price estimate task per local practice.","job1":{"process":"PR21","group":"PR21-C46","owner":"D5-R2","reviewer":null,"system":"S7","tags":[]},"score":0.0}
+{"src":"PR21-E3-41","entity":"E3","name":"Link each bill","instruction":"Deal with the statement of charges the way the team normally does.","job1":{"process":"PR21","group":"PR21-C44","owner":"D5-R1","reviewer":null,"system":"S1","tags":[]},"score":0.0}
+{"src":"PR21-E3-42","entity":"E3","name":"out-of-policy case: pass on","instruction":"Read the whole picture, then make a call on the out-of-policy case.","job1":{"process":"PR21","group":"PR21-C47","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":[]},"score":0.0}
+{"src":"PR21-E3-43","entity":"E3","name":"disbursement (store)","instruction":"Mechanical test on the remittance; the outcome follows from the table.","job1":{"process":"PR21","group":"PR21-C48","owner":"D3-R3","reviewer":null,"system":"PAPER","tags":["handoff"]},"score":0.0}
+{"src":"PR21-E3-44","entity":"E3","name":"fiscal declaration (slot in)","instruction":"Work through the revenue filing using the usual notes.","job1":{"process":"PR21","group":"PR21-C49","owner":"D5-R1","reviewer":null,"system":"S4","tags":["handoff"]},"score":0.0}
+{"src":"PR21-E4-26","score":0.0}
+{"src":"PR21-E4-27","score":0.0}
+{"src":"PR21-E4-28","score":0.0}
+{"src":"PR21-E4-29","score":0.0}
+{"src":"PR21-E4-30","score":0.0}
+{"src":"PR21-E4-32","score":0.0}
+{"src":"PR21-E4-34","score":0.0}
+{"src":"PR21-E4-35","score":0.0}
+{"src":"PR21-E4-36","score":0.0}
+{"src":"PR21-E4-37","score":0.0}
+{"src":"PR21-E4-38","score":0.0}
+{"src":"PR23-E1-01","score":0.0}
+{"src":"PR23-E1-02","score":0.0}
+{"src":"PR23-E1-03","score":0.0}
+{"src":"PR23-E1-04","score":0.0}
+{"src":"PR23-E1-06","score":0.0}
+{"src":"PR23-E1-07","score":0.0}
+{"src":"PR23-E1-08","score":0.0}
+{"src":"PR23-E1-09","score":0.0}
+{"src":"PR23-E1-10","score":0.0}
+{"src":"PR23-E1-11","score":0.0}
+{"src":"PR23-E1-12","score":0.0}
+{"src":"PR23-E1-13","score":0.0}
+{"src":"PR23-E1-14","score":0.0}
+{"src":"PR23-E1-15","score":0.0}
+{"src":"PR23-E1-16","score":0.0}
+{"src":"PR23-E1-17","score":0.0}
+{"src":"PR23-E1-18","score":0.0}
+{"src":"PR23-E2-01","score":0.0}
+{"src":"PR23-E2-02","score":0.0}
+{"src":"PR23-E2-03","score":0.0}
+{"src":"PR23-E2-04","score":0.0}
+{"src":"PR23-E2-05","score":0.0}
+{"src":"PR23-E2-06","score":0.0}
+{"src":"PR23-E2-07","score":0.0}
+{"src":"PR23-E2-08","score":0.0}
+{"src":"PR23-E2-09","score":0.0}
+{"src":"PR23-E3-11","score":0.0}
+{"src":"PR24-E1-01","score":0.0}
+{"src":"PR24-E1-02","score":0.0}
+{"src":"PR24-E1-03","score":0.0}
+{"src":"PR24-E1-04","score":0.0}
+{"src":"PR24-E1-07","score":0.0}
+{"src":"PR24-E1-08","score":0.0}
+{"src":"PR24-E1-09","score":0.0}
+{"src":"PR24-E1-10","score":0.0}
+{"src":"PR24-E1-11","score":0.0}
+{"src":"PR24-E1-12","score":0.0}
+{"src":"PR24-E1-13","score":0.0}
+{"src":"PR24-E1-14","score":0.0}
+{"src":"PR24-E2-01","score":0.0}
+{"src":"PR24-E2-02","score":0.0}
+{"src":"PR24-E2-03","score":0.0}
+{"src":"PR24-E2-04","score":0.0}
+{"src":"PR24-E2-05","score":0.0}
+{"src":"PR24-E2-06","score":0.0}
+{"src":"PR24-E2-07","score":0.0}
+{"src":"PR24-E2-08","score":0.0}
+{"src":"PR24-E2-09","score":0.0}
+{"src":"PR24-E3-01","score":0.0}
+{"src":"PR24-E3-02","score":0.0}
+{"src":"PR24-E3-05","score":0.0}
+{"src":"PR24-E3-06","score":0.0}
+{"src":"PR24-E3-07","score":0.0}
+{"src":"PR24-E3-08","score":0.0}
+{"src":"PR24-E3-10","score":0.0}
+{"src":"PR24-E3-11","score":0.0}
+{"src":"PR24-E3-12","score":0.0}
+{"src":"PR24-E3-13","score":0.0}
+{"src":"PR24-E3-14","score":0.0}
+{"src":"PR24-E4-01","score":0.0}
+{"src":"PR24-E4-02","score":0.0}
+{"src":"PR24-E4-03","score":0.0}
+{"src":"PR24-E4-04","score":0.0}
+{"src":"PR24-E4-05","score":0.0}
+{"src":"PR24-E4-06","score":0.0}
+{"src":"PR24-E4-07","score":0.0}
+{"src":"PR24-E4-08","score":0.0}
+{"src":"PR24-E4-09","score":0.0}
+{"src":"PR24-E4-10","score":0.0}
+{"src":"PR24-E4-11","score":0.0}
+{"src":"PR26-E1-01","score":0.0}
+{"src":"PR26-E1-02","score":0.0}
+{"src":"PR26-E1-03","score":0.0}
+{"src":"PR26-E1-04","score":0.0}
+{"src":"PR26-E1-05","score":0.0}
+{"src":"PR26-E1-06","score":0.0}
+{"src":"PR26-E1-07","score":0.0}
+{"src":"PR26-E1-08","score":0.0}
+{"src":"PR26-E1-09","score":0.0}
+{"src":"PR26-E1-10","score":0.0}
+{"src":"PR26-E1-11","score":0.0}
+{"src":"PR26-E2-01","score":0.0}
+{"src":"PR26-E2-02","score":0.0}
+{"src":"PR26-E2-04","score":0.0}
+{"src":"PR26-E2-05","score":0.0}
+{"src":"PR26-E2-06","score":0.0}
+{"src":"PR26-E2-07","score":0.0}
+{"src":"PR26-E2-08","score":0.0}
+{"src":"PR26-E2-09","score":0.0}
+{"src":"PR26-E2-10","score":0.0}
+{"src":"PR26-E2-11","score":0.0}
+{"src":"PR26-E3-01","score":0.0}
+{"src":"PR26-E3-02","score":0.0}
+{"src":"PR26-E3-04","score":0.0}
+{"src":"PR26-E3-05","score":0.0}
+{"src":"PR26-E3-07","score":0.0}
+{"src":"PR26-E3-08","score":0.0}
+{"src":"PR26-E3-09","score":0.0}
+{"src":"PR26-E3-10","score":0.0}
+{"src":"PR26-E3-11","score":0.0}
+{"src":"PR26-E3-12","score":0.0}
+{"src":"PR26-E4-01","score":0.0}
+{"src":"PR26-E4-02","score":0.0}
+{"src":"PR26-E4-03","score":0.0}
+{"src":"PR26-E4-04","score":0.0}
+{"src":"PR26-E4-05","score":0.0}
+{"src":"PR26-E4-06","score":0.0}
+{"src":"PR26-E4-07","score":0.0}
+{"src":"PR26-E4-08","score":0.0}
+{"src":"PR26-E4-09","score":0.0}
+{"src":"PR27-E1-01","score":0.0}
+{"src":"PR27-E1-02","score":0.0}
+{"src":"PR27-E1-03","score":0.0}
+{"src":"PR27-E1-04","score":0.0}
+{"src":"PR27-E1-05","score":0.0}
+{"src":"PR27-E1-06","score":0.0}
+{"src":"PR27-E2-01","score":0.0}
+{"src":"PR27-E2-02","score":0.0}
+{"src":"PR27-E2-03","score":0.0}
+{"src":"PR27-E2-04","score":0.0}
+{"src":"PR27-E2-05","score":0.0}
+{"src":"PR27-E3-01","score":0.0}
+{"src":"PR27-E3-02","score":0.0}
+{"src":"PR27-E3-03","score":0.0}
+{"src":"PR27-E3-04","score":0.0}
+{"src":"PR27-E3-05","score":0.0}
+{"src":"PR27-E3-06","score":0.0}
+{"src":"PR27-E4-01","score":0.0}
+{"src":"PR27-E4-02","score":0.0}
+{"src":"PR27-E4-03","score":0.0}
+{"src":"PR27-E4-06","score":0.0}
+{"src":"PR27-E4-07","score":0.0}
+{"src":"PR28-E1-01","score":0.0}
+{"src":"PR28-E4-06","score":0.0}
+{"src":"PR28-E4-07","score":0.0}
+{"src":"PR28-E4-08","score":0.0}
+{"src":"PR28-E4-09","score":0.0}
+{"src":"PR28-E4-10","score":0.0}
+{"src":"PR28-E4-11","score":0.0}
+{"src":"PR28-E4-12","score":0.0}
+{"src":"PR29-E1-01","score":0.0}
+{"src":"PR29-E1-02","score":0.0}
+{"src":"PR29-E1-03","score":0.0}
+{"src":"PR29-E1-04","score":0.0}
+{"src":"PR29-E1-05","score":0.0}
+{"src":"PR29-E1-06","score":0.0}
+{"src":"PR29-E1-07","score":0.0}
+{"src":"PR29-E1-08","score":0.0}
+{"src":"PR29-E1-09","score":0.0}
+{"src":"PR29-E1-10","score":0.0}
+{"src":"PR29-E1-11","score":0.0}
+{"src":"PR29-E2-01","score":0.0}
+{"src":"PR29-E2-02","score":0.0}
+{"src":"PR29-E2-03","score":0.0}
+{"src":"PR29-E2-04","score":0.0}
+{"src":"PR29-E2-05","score":0.0}
+{"src":"PR29-E2-06","score":0.0}
+{"src":"PR29-E2-08","score":0.0}
+{"src":"PR29-E2-09","score":0.0}
+{"src":"PR29-E2-10","score":0.0}
+{"src":"PR29-E2-11","score":0.0}
+{"src":"PR29-E2-12","score":0.0}
+{"src":"PR29-E2-13","score":0.0}
+{"src":"PR29-E3-01","score":0.0}
+{"src":"PR29-E3-02","score":0.0}
+{"src":"PR29-E3-03","score":0.0}
+{"src":"PR29-E3-04","score":0.0}
+{"src":"PR29-E3-05","score":0.0}
+{"src":"PR29-E3-06","score":0.0}
+{"src":"PR29-E3-07","score":0.0}
+{"src":"PR29-E3-08","score":0.0}
+{"src":"PR29-E3-09","score":0.0}
+{"src":"PR29-E4-01","score":0.0}
+{"src":"PR29-E4-02","score":0.0}
+{"src":"PR29-E4-03","score":0.0}
+{"src":"PR29-E4-04","score":0.0}
+{"src":"PR29-E4-05","score":0.0}
+{"src":"PR29-E4-06","score":0.0}
+{"src":"PR29-E4-07","score":0.0}
+{"src":"PR29-E4-08","score":0.0}
+{"src":"PR29-E4-09","score":0.0}
+{"src":"PR29-E4-10","score":0.0}
+{"src":"PR29-E4-11","score":0.0}
+{"src":"PR29-E4-12","score":0.0}
+{"src":"N0007","score":0.0}
+{"src":"PR32-E4-06","score":0.0}

@@ -1,0 +1,1 @@
+{"src":"PR03-E1-01","agent":"A01","reads":["client_identity","financial"],"capsule":["client_record"],"autonomy":0,"triggers":[],"limit":0,"skill":"any"}

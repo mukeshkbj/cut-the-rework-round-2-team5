@@ -1,0 +1,1 @@
+{"src": "PR37-E1-21", "performer": "D1-R2", "reviewer": "NONE", "escalation": "D1-R5", "autonomy": 0, "triggers": ["amount_over_limit", "deadline_risk", "missing_evidence"], "limit": 0, "skill": "data_entry", "level": 4, "evidence": "certified"}

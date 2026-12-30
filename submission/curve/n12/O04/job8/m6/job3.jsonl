@@ -1,0 +1,5 @@
+{"src": "PR44-E1-10", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR44-E2-09", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR44-E3-09", "keep": true, "mode": "humanize", "exception": true}
+{"src": "PR44-E4-07", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR44-E5-09", "keep": true, "mode": "humanize", "exception": false}

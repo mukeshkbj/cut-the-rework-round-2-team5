@@ -1,0 +1,5 @@
+{"src": "PR37-E1-21", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR37-E2-22", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR37-E3-21", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR37-E4-18", "keep": true, "mode": "humanize", "exception": true}
+{"src": "PR37-E5-17", "keep": true, "mode": "humanize", "exception": false}

@@ -1,0 +1,20 @@
+{"src":"PR01-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R4","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR05-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R3","autonomy":0,"triggers":[],"limit":0,"skill":"verification","level":0,"evidence":"any"}
+{"src":"PR07-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R5","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR09-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D6-R5","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR11-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D6-R3","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR12-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R4","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR14-E1-02","performer":"AGENT","reviewer":"NONE","escalation":"D1-R2","autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"all boxes ticked for the supply position"}
+{"src":"PR17-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D4-R4","autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"any"}
+{"src":"PR21-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D4-R2","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}
+{"src":"PR22-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R5","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR27-E1-02","performer":"AGENT","reviewer":"NONE","escalation":"D4-R5","autonomy":0,"triggers":[],"limit":0,"skill":"data_entry","level":0,"evidence":"any"}
+{"src":"PR29-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R2","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"mechanical test on the appraisal figure"}
+{"src":"PR35-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R1","autonomy":0,"triggers":["amount_over_limit","missing_evidence","clearance_required","deadline_risk","sensitive_case"],"limit":0,"skill":"verification","level":0,"evidence":"any"}
+{"src":"PR36-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R1","autonomy":0,"triggers":[],"limit":0,"skill":"verification","level":0,"evidence":"any"}
+{"src":"PR39-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R1","autonomy":0,"triggers":[],"limit":0,"skill":"reconciliation","level":0,"evidence":"any"}
+{"src":"PR42-E1-02","performer":"D3-R3","reviewer":"D3-R4","escalation":"D3-R5","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR43-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D3-R2","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR52-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D6-R4","autonomy":0,"triggers":[],"limit":0,"skill":"calculation","level":0,"evidence":"any"}
+{"src":"PR53-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R5","autonomy":0,"triggers":[],"limit":0,"skill":"approval","level":0,"evidence":"any"}
+{"src":"PR54-E1-01","performer":"AGENT","reviewer":"NONE","escalation":"D1-R5","autonomy":0,"triggers":[],"limit":0,"skill":"intake","level":0,"evidence":"any"}

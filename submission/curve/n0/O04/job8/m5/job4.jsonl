@@ -1,0 +1,1 @@
+{"src": "PR02-E2-09", "performer": "D5-R1", "reviewer": "NONE", "escalation": "D5-R5", "autonomy": 0, "triggers": ["deadline_risk", "missing_evidence"], "limit": 0, "skill": "data_entry", "level": 4, "evidence": "certified"}

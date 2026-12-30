@@ -1,0 +1,344 @@
+{"src":"PR01-E1-01","process":"PR01","group":"approval","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR02-E1-01","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E1-02","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E1-03","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E1-04","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E1-05","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E2-01","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E2-02","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E2-03","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E2-04","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E2-05","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E2-06","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E3-01","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E3-02","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E3-03","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E3-04","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E3-05","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E3-06","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-01","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-02","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-03","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-04","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-05","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-06","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-01","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-02","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-03","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-04","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-05","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-06","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-07","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E5-08","process":"PR02","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR05-E1-01","process":"PR05","group":"People Associate","owner":"D3-R2","reviewer":null,"system":"CaseTrack","tags":["approval"]}
+{"src":"PR05-E4-01","process":"PR05","group":"spot check batch","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR07-E1-01","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-02","process":"PR07","group":"T1","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-03","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-04","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-05","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-06","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-07","process":"PR07","group":"T1","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-08","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-09","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-10","process":"PR07","group":"T1","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-11","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-12","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-13","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-14","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-01","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-02","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-03","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-04","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-05","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-06","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-07","process":"PR07","group":"T1","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-08","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-09","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-10","process":"PR07","group":"T1","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-11","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-12","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E2-13","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-01","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-02","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-03","process":"PR07","group":"T1","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-04","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-05","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-06","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-07","process":"PR07","group":"T1","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-08","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-09","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-10","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-11","process":"PR07","group":"T1","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E3-12","process":"PR07","group":"T1","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E4-01","process":"PR07","group":"T1","owner":"D6-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E4-02","process":"PR07","group":"Compliance Officer","owner":"G-COMP","reviewer":null,"system":"S7","tags":["approval"]}
+{"src":"PR08-E1-01","process":"PR08","group":"master record: log","owner":"D3-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR08-E3-12","process":"PR08","group":"People Team Lead","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR09-E1-01","process":"PR09","group":"qualifying status: raise","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-02","process":"PR09","group":"periodic summary: round up","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-03","process":"PR09","group":"Obtain each expression of dissatisfaction","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-04","process":"PR09","group":"Bring up to date each assessed worth","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-05","process":"PR09","group":"levy: solicit","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-06","process":"PR09","group":"bill: advise on","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-07","process":"PR09","group":"signed authority (route)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-08","process":"PR09","group":"To do: clear the meeting","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-09","process":"PR09","group":"To do: release the time slot","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-10","process":"PR09","group":"To do: transmit the statement of charges","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-11","process":"PR09","group":"assessed worth: square","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-12","process":"PR09","group":"To do: timetable the out-of-policy case","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-13","process":"PR09","group":"Tell colleagues about each funds transfer","owner":"D6-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-14","process":"PR09","group":"audit selection (pull together)","owner":"D6-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-15","process":"PR09","group":"Square each charge","owner":"D4-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E1-16","process":"PR09","group":"periodic summary: link","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-01","process":"PR09","group":"qualifying status (kick upstairs)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-02","process":"PR09","group":"To do: pull together the periodic summary","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-03","process":"PR09","group":"assessed worth (correct)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-04","process":"PR09","group":"statement of charges (tell colleagues about)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-05","process":"PR09","group":"To do: release the booking","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-06","process":"PR09","group":"To do: transmit the statement of charges","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-07","process":"PR09","group":"appraisal figure: square","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-08","process":"PR09","group":"status return (release)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-09","process":"PR09","group":"anomaly: timetable","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-10","process":"PR09","group":"Advise on each remittance","owner":"D6-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-11","process":"PR09","group":"To do: link the management pack","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E2-12","process":"PR09","group":"Assemble each test set","owner":"D6-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-01","process":"PR09","group":"management pack: pull together","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-02","process":"PR09","group":"To do: raise the qualifying status","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-03","process":"PR09","group":"Pull together each service issue","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-04","process":"PR09","group":"Correct each assessed worth","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-05","process":"PR09","group":"bill (advise on)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-06","process":"PR09","group":"To do: green-light the booking","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-07","process":"PR09","group":"booking: release","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-08","process":"PR09","group":"levy: delegate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-09","process":"PR09","group":"Transmit each bill","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-10","process":"PR09","group":"To do: timetable the irregular item","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-11","process":"PR09","group":"assessed worth: tie out","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-12","process":"PR09","group":"To do: advise on the remittance","owner":"D6-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR09-E3-13","process":"PR09","group":"account profile (confirm)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR11-E1-01","process":"PR11","group":"People Associate","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR14-E1-01","process":"PR14","group":"client file (diarise)","owner":"D3-R1","reviewer":null,"system":"S3","tags":["approval"]}
+{"src":"PR14-E4-03","process":"PR14","group":"time slot: size up","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR15-E1-01","process":"PR15","group":"kick upstairs each holdings on hand","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR15-E5-06","process":"PR15","group":"approval","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR16-E1-01","process":"PR16","group":"People Team Lead","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"N0003","process":"PR17","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR17-E4-08","process":"PR17","group":"master record (pull together)","owner":"D6-R3","reviewer":null,"system":"S4","tags":[]}
+{"src":"PR18-E1-01","process":"PR18","group":"People Associate","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR18-E3-11","process":"PR18","group":"To do: store the transfer memo","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR19-E1-01","process":"PR19","group":"People Associate","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR19-E5-03","process":"PR19","group":"approval","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E1-01","process":"PR20","group":"Dead","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR21-E1-01","process":"PR21","group":"approval","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR22-E1-01","process":"PR22","group":"service issue (refresh)","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR24-E1-01","process":"PR24","group":"People Team Lead","owner":"D7-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR24-E5-06","process":"PR24","group":"qualifying status (remedy)","owner":"D7-R2","reviewer":null,"system":"S2","tags":[]}
+{"src":"PR25-E1-01","process":"PR25","group":"People Team Lead","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR25-E4-05","process":"PR25","group":"People Team Lead","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR28-E1-01","process":"PR28","group":"Research ethics request (legacy book)","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR31-E1-01","process":"PR31","group":"supply position: chase","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR31-E5-03","process":"PR31","group":"Field Services Team Lead","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR32-E1-01","process":"PR32","group":"master record (route)","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR32-E3-12","process":"PR32","group":"periodic_summary: authenticate","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR33-E1-01","process":"PR33","group":"Research ethics request (bulk)","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR33-E4-02","process":"PR33","group":"meeting","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR34-E1-01","process":"PR34","group":"service cost: obtain","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR35-E1-01","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-02","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-03","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-04","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-05","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-06","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-07","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-08","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-09","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-10","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-11","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-12","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-13","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E1-14","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-01","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-02","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-03","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-04","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-05","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-06","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-07","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-08","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-09","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-10","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-11","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-12","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-13","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E2-14","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-01","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-02","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-03","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-04","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-05","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-06","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-07","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-08","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-09","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-10","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-11","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-12","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E3-13","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E4-01","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E4-02","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E4-03","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E4-04","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R4","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E4-05","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R5","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E5-01","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E5-02","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E5-03","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR35-E5-04","process":"PR35","group":"Research ethics request (regional)","owner":"D7-R4","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR37-E1-01","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-02","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-03","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-04","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-05","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-06","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-07","process":"PR37","group":"master record","owner":"D3-R1","reviewer":null,"system":"S3","tags":[]}
+{"src":"PR37-E1-08","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-09","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-10","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-11","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-12","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-13","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-14","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-15","process":"PR37","group":"master record","owner":"D2-R1","reviewer":null,"system":"S2","tags":[]}
+{"src":"PR37-E1-16","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-17","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-18","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-19","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-20","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-21","process":"PR37","group":"master record","owner":"D2-R1","reviewer":null,"system":"S2","tags":[]}
+{"src":"PR37-E1-22","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-23","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-24","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-25","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-26","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-27","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-28","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-29","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-30","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-31","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-32","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-33","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-34","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-35","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-36","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-37","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-38","process":"PR37","group":"master record","owner":"D1-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-39","process":"PR37","group":"master record","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-40","process":"PR37","group":"master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR37-E1-41","process":"PR37","group":"People Associate","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR37-E2-35","process":"PR37","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR37-E3-31","process":"PR37","group":"People Associate","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR37-E4-27","process":"PR37","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR37-E5-23","process":"PR37","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR38-E1-01","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-02","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-03","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-04","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-05","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-06","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-07","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-08","process":"PR38","group":"People Associate","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-09","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-10","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-11","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-12","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-13","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-14","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-15","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-16","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-17","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-18","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-19","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-20","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-21","process":"PR38","group":"People Associate","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-22","process":"PR38","group":"People Associate","owner":"D3-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-23","process":"PR38","group":"People Associate","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-24","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-25","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-26","process":"PR38","group":"People Associate","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-27","process":"PR38","group":"People Associate","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-28","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-29","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-30","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-31","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-32","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-33","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-34","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-35","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-36","process":"PR38","group":"People Associate","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-37","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-38","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-39","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-40","process":"PR38","group":"People Associate","owner":"D7-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-41","process":"PR38","group":"People Associate","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR38-E2-31","process":"PR38","group":"People Associate","owner":"D7-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR38-E3-23","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR38-E4-17","process":"PR38","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR38-E5-12","process":"PR38","group":"People Associate","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-01","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-02","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-03","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-04","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-05","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-06","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-07","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-08","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-09","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-10","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-11","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E1-12","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-01","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-02","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-03","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-04","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-05","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-06","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-07","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-08","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-09","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-10","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E2-11","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-01","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-02","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-03","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-04","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-05","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-06","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-07","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-08","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-09","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-10","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-11","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-12","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E3-13","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-01","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-02","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-03","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-04","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-05","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-06","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-07","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-08","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-09","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-10","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-11","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E4-12","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E5-01","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E5-02","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E5-03","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E5-04","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E5-05","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR39-E5-06","process":"PR39","group":"People Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR41-E1-01","process":"PR41","group":"approval","owner":"D4-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR43-E1-01","process":"PR43","group":"account profile (marry up)","owner":"D4-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR43-E5-08","process":"PR43","group":"status return (round up)","owner":"D4-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR44-E1-01","process":"PR44","group":"inventory count: raise","owner":"D7-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR45-E1-01","process":"PR45","group":"approval","owner":"D6-R2","reviewer":null,"system":"PAPER","tags":["approval"]}

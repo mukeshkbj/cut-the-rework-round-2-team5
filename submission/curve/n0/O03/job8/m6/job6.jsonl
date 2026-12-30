@@ -1,0 +1,11 @@
+{"rid": "RQ15", "performers": ["P0592", "P0635", "PX010"], "reviewer": null, "upskill": [{"person": "P0592", "skill": "intake", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ16", "performers": [], "reviewer": "PX005", "upskill": [], "escalate": true, "consult": false}
+{"rid": "RQ20", "performers": ["P0485"], "reviewer": "PX008", "upskill": [{"person": "P0485", "skill": "scheduling", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ22", "performers": ["P0183", "PX014"], "reviewer": "PX027", "upskill": [{"person": "P0183", "skill": "communication", "weeks": 8}, {"person": "PX014", "skill": "communication", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ24", "performers": ["P0648", "P0724", "PX035"], "reviewer": "P0138", "upskill": [{"person": "P0648", "skill": "intake", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ28", "performers": ["P0086"], "reviewer": "PX034", "upskill": [], "escalate": false, "consult": false}
+{"rid": "RQ29", "performers": ["P0487", "P0529", "PX007"], "reviewer": null, "upskill": [{"person": "PX007", "skill": "reconciliation", "weeks": 8}, {"person": "P0487", "skill": "reconciliation", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ33", "performers": ["P0437", "PX012"], "reviewer": "P0098", "upskill": [{"person": "PX012", "skill": "scheduling", "weeks": 8}, {"person": "P0437", "skill": "scheduling", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ34", "performers": ["P0529", "PX020"], "reviewer": "PX021", "upskill": [{"person": "PX020", "skill": "reconciliation", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ35", "performers": ["P0173", "PX014"], "reviewer": "P0334", "upskill": [{"person": "P0173", "skill": "communication", "weeks": 8}, {"person": "PX014", "skill": "communication", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ37", "performers": ["P0082", "PX007"], "reviewer": null, "upskill": [{"person": "P0082", "skill": "scheduling", "weeks": 8}, {"person": "PX007", "skill": "scheduling", "weeks": 8}], "escalate": true, "consult": false}

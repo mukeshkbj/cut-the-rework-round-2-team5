@@ -1,0 +1,5 @@
+{"src": "PR20-E1-10", "keep": true, "mode": "humanize", "exception": true}
+{"src": "PR20-E2-10", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR20-E3-06", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR20-E4-08", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR20-E5-09", "keep": true, "mode": "humanize", "exception": false}

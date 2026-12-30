@@ -1,0 +1,39 @@
+{"task": "FIRST", "text": "<PROC1> is upstream of <PROC2>. Fix the upstream one first.", "label": "1"}
+{"task": "FIRST", "text": "<PROC1> relies on what <PROC2> produces, so it comes second.", "label": "2"}
+{"task": "FIRST", "text": "Hold <PROC1> until the new <PROC2> is live.", "label": "2"}
+{"task": "FIRST", "text": "Nothing can be done to <PROC1> before <PROC2> has been rebuilt.", "label": "2"}
+{"task": "FIRST", "text": "Sequence note: <PROC1> before <PROC2>.", "label": "1"}
+{"task": "FIRST", "text": "Start with <PROC1>; <PROC2> follows once that lands.", "label": "1"}
+{"task": "GUARD", "text": "<RULE1> treats <STEP1> as a key control in <PROC1>. It cannot be cut.", "label": "control"}
+{"task": "GUARD", "text": "No system may take the decision when <STEP1> in <PROC1>; <RULE1> names a responsible person.", "label": "person"}
+{"task": "GUARD", "text": "Only a person, never an agent, may be <STEP1> in <PROC1>. See <RULE1>.", "label": "person"}
+{"task": "HOW", "text": "Carry out the <THING1> task per local practice.", "label": "routine"}
+{"task": "HOW", "text": "Deal with the <THING1> the way the team normally does.", "label": "routine"}
+{"task": "HOW", "text": "Decide case by case whether the <THING1> can be accepted.", "label": "judge"}
+{"task": "HOW", "text": "Process the <THING1> in line with the desk notes.", "label": "routine"}
+{"task": "HOW", "text": "Read the whole picture, then make a call on the <THING1>.", "label": "judge"}
+{"task": "HOW", "text": "There is no fixed rule for the <THING1>; form a view and record why.", "label": "judge"}
+{"task": "HOW", "text": "This needs experience: consider the client's situation alongside the <THING1>.", "label": "judge"}
+{"task": "HOW", "text": "Work through the <THING1> using the usual notes.", "label": "routine"}
+{"task": "MERGED", "text": "The <ROLE1> role is folded into the <ROLE2> role from this month. Anyone who was a <ROLE1> is now a <ROLE2>.", "label": "1"}
+{"task": "WANTS", "text": "Staffing for <DEPT1> is now approved by <PERSON1>, who picks people whose working style fits the job.", "label": "style"}
+{"task": "GUARD", "text": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "label": "person"}
+{"task": "GUARD", "text": "Per <RULE1>, nobody may drop <STEP1> from <PROC1>.", "label": "control"}
+{"task": "GUARD", "text": "Removing <STEP1> from <PROC1> would breach <RULE1>.", "label": "control"}
+{"task": "GUARD", "text": "Whatever else changes in <PROC1>, <STEP1> stays; <RULE1> demands it.", "label": "control"}
+{"task": "WANTS", "text": "New staffing approver in <DEPT1>: <PERSON1>, from the people team. Growth of the individual comes first for them.", "label": "growth"}
+{"task": "GUARD", "text": "<PROC1>: <RULE1> keeps <STEP1> in human hands.", "label": "person"}
+{"task": "WANTS", "text": "<PERSON1> now approves staffing in <DEPT1>. As head of technology they want proof of skill above everything.", "label": "proof"}
+{"task": "GUARD", "text": "<RULE1> requires a human signature each time on <STEP1> for <PROC1>.", "label": "person"}
+{"task": "GUARD", "text": "The regulator tests <STEP1> in <PROC1> every year under <RULE1>, so it is permanent.", "label": "control"}
+{"task": "WANTS", "text": "<PERSON1> now signs off staffing for <DEPT1>. Their first question is always what the assignment does for the person's development.", "label": "growth"}
+{"task": "GUARD", "text": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "label": "person"}
+{"task": "WANTS", "text": "<PERSON1> takes over staffing sign-off for <DEPT1>. As a project manager they care most that a person's way of working suits the task.", "label": "style"}
+{"task": "GUARD", "text": "<PROC1>: the step of <STEP1> must stay, per <RULE1>.", "label": "control"}
+{"task": "WANTS", "text": "From now <PERSON1> approves <DEPT1> staffing and will favour whoever really has capacity.", "label": "hours"}
+{"task": "WANTS", "text": "<DEPT1> staffing sign-off passes to <PERSON1>, who trusts certificates and observed evidence most.", "label": "proof"}
+{"task": "WANTS", "text": "<PERSON1> is the new staffing approver for <DEPT1>. Coming from workforce planning, they look first at who truly has the hours.", "label": "hours"}
+{"task": "HOW", "text": "A fixed checklist decides this: all boxes ticked for the <THING1> means continue.", "label": "clear"}
+{"task": "HOW", "text": "Apply the standard rule: <THING1> within tolerance goes forward, outside goes back.", "label": "clear"}
+{"task": "HOW", "text": "Mechanical test on the <THING1>; the outcome follows from the table.", "label": "routine"}
+{"task": "HOW", "text": "No discretion: the <THING1> either meets the stated threshold or it does not.", "label": "clear"}

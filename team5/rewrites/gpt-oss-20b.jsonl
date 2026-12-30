@@ -1,0 +1,639 @@
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if dates are in the wrong format.", "new": "The <ROLE1> sends back <FAMILY1> drafts when dates appear in an incorrect format."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if dates are in the wrong format.", "new": "When the dates are improperly formatted, the <ROLE1> returns the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if dates are in the wrong format.", "new": "If dates are not in the correct format, the <ROLE1> will retrieve the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if figures are not reconciled.", "new": "If figures are not reconciled, the <ROLE1> sends the <FAMILY1> drafts back."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if figures are not reconciled.", "new": "When the numbers fail to balance, the <ROLE1> will return the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if figures are not reconciled.", "new": "The <ROLE1> gives the <FAMILY1> drafts back if the figures don\u2019t match."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if no reason is recorded.", "new": "If no explanation is logged, the <ROLE1> sends the <FAMILY1> drafts back."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if no reason is recorded.", "new": "The <ROLE1> will send the <FAMILY1> drafts back when no justification has been entered."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if no reason is recorded.", "new": "When nothing is noted, the <ROLE1> returns the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if source references are missing.", "new": "The <ROLE1> sends back any <FAMILY1> drafts lacking source references."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if source references are missing.", "new": "When source references are absent, the <ROLE1> sends the <FAMILY1> drafts back."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if source references are missing.", "new": "If a <FAMILY1> draft has no source references, the <ROLE1> will return it."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if the client's name is misspelt.", "new": "If the client\u2019s name is misspelt, the <ROLE1> sends back the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if the client's name is misspelt.", "new": "The <ROLE1> will return the <FAMILY1> drafts when the client\u2019s name is spelled incorrectly."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if the client's name is misspelt.", "new": "When the client\u2019s name is misspelt, the <ROLE1> sends the <FAMILY1> drafts back."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if the summary runs past one page.", "new": "If the summary exceeds one page, the <ROLE1> sends back the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if the summary runs past one page.", "new": "When the summary stretches beyond a single page, the <ROLE1> returns the <FAMILY1> drafts."}
+{"task": "CTX", "old": "<FAMILY1> drafts are returned by the <ROLE1> if the summary runs past one page.", "new": "Should the summary go over one page, the <ROLE1> will deliver the <FAMILY1> drafts back."}
+{"task": "CTX", "old": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1>: dislikes interruptions; salary band <NUM1>.", "new": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1> reports a preference for minimal disruptions and earns a salary within the <NUM1> band."}
+{"task": "CTX", "old": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1>: dislikes interruptions; salary band <NUM1>.", "new": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1> indicates a dislike for interruptions and is positioned in the <NUM1> salary range."}
+{"task": "CTX", "old": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1>: dislikes interruptions; salary band <NUM1>.", "new": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1> shows aversion to disturbances and receives pay corresponding to the <NUM1> band."}
+{"task": "CTX", "old": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1>: dislikes interruptions; salary band <NUM2>.", "new": "Profile W<NUM1>/<SYSID1> of <PERSON1> (<ROLE1>) notes a dislike for interruptions and a salary range of <NUM2>."}
+{"task": "CTX", "old": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1>: dislikes interruptions; salary band <NUM2>.", "new": "<PERSON1> (<ROLE1>) is listed in profile W<NUM1>/<SYSID1> as someone who frowns upon disruptions and earns within the <NUM2> band."}
+{"task": "CTX", "old": "<PERSON1> (<ROLE1>) profile W<NUM1>/<SYSID1>: dislikes interruptions; salary band <NUM2>.", "new": "In record W<NUM1>/<SYSID1>, <PERSON1> (<ROLE1>) indicates a preference against interruptions and a compensation bracket of <NUM2>."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a checklist.", "new": "<ROLE1> employees prefer that results be formatted into a checklist."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a checklist.", "new": "<ROLE1> team members desire the deliverables to appear in checklist form."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a checklist.", "new": "<ROLE1> personnel request the outcomes to be displayed as a checklist."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a one-paragraph summary.", "new": "The staff belonging to <ROLE1> desire that the results be delivered in a single\u2011paragraph recap."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a one-paragraph summary.", "new": "Members of <ROLE1> prefer having the deliverables consolidated into one paragraph."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a one-paragraph summary.", "new": "The <ROLE1> team seeks to receive a concise one\u2011paragraph synthesis of the findings."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a short table.", "new": "The staff of <ROLE1> require the results displayed in a concise table."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a short table.", "new": "<ROLE1> employees are looking for the data to be shown in a brief tabular format."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as a short table.", "new": "The personnel at <ROLE1> would like the outcomes arranged in a short table."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as three bullet points.", "new": "<ROLE1> employees desire the results displayed in a tri\u2011point list."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as three bullet points.", "new": "<ROLE1> personnel request that the deliverables be formatted as three bullet points."}
+{"task": "CTX", "old": "<ROLE1> staff want outputs presented as three bullet points.", "new": "<ROLE1> staff members wish for the findings to appear as a three\u2011item bullet list."}
+{"task": "CTX", "old": "Canteen opening hours for the month.", "new": "Schedule for cafeteria operations throughout the month."}
+{"task": "CTX", "old": "Canteen opening hours for the month.", "new": "Canteen operating times for the upcoming month."}
+{"task": "CTX", "old": "Car park rota.", "new": "Car park shift schedule."}
+{"task": "CTX", "old": "Car park rota.", "new": "Parking lot rotation plan."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where dates are in the wrong format.", "new": "The <ROLE1> should decline any <FAMILY1> deliverable that contains dates in an incorrect format."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where dates are in the wrong format.", "new": "When dates appear improperly formatted, the <ROLE1> will refuse the <FAMILY1> output."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where dates are in the wrong format.", "new": "The <ROLE1> must reject the <FAMILY1> result if the dates are not in the proper format."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where figures are not reconciled.", "new": "Anticipate that the <ROLE1> will dismiss <FAMILY1> output whenever the numbers fail to reconcile."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where figures are not reconciled.", "new": "Predict that the <ROLE1> will refuse <FAMILY1> output if the figures are not aligned."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where figures are not reconciled.", "new": "Assume the <ROLE1> will reject <FAMILY1> output when the data does not match up."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where no reason is recorded.", "new": "Anticipate that the <ROLE1> will refuse <FAMILY1> results lacking an accompanying reason."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where no reason is recorded.", "new": "Ensure the <ROLE1> declines any <FAMILY1> output that does not contain a recorded justification."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where no reason is recorded.", "new": "Count on the <ROLE1> to dismiss <FAMILY1> outputs that omit a stated reason."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where source references are missing.", "new": "Anticipate that the <ROLE1> will dismiss <FAMILY1> results if they lack source citations."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where source references are missing.", "new": "Assume that the <ROLE1> will refuse to accept <FAMILY1> output when source references are absent."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where source references are missing.", "new": "Foresee the <ROLE1> rejecting <FAMILY1> output that does not include source references."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where the client's name is misspelt.", "new": "Anticipate that the <ROLE1> will decline the <FAMILY1> results if the client's name is spelled incorrectly."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where the client's name is misspelt.", "new": "Assume the <ROLE1> will refuse the <FAMILY1> output whenever the client's name contains a misspelling."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where the client's name is misspelt.", "new": "Prepare for the <ROLE1> to dismiss the <FAMILY1> deliverable when the client's name is misspelt."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where the summary runs past one page.", "new": "The <ROLE1> should refuse the <FAMILY1> output if its summary exceeds one page."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where the summary runs past one page.", "new": "The <ROLE1> is expected to dismiss the <FAMILY1> output when the summary goes beyond a single page."}
+{"task": "CTX", "old": "Expect the <ROLE1> to reject <FAMILY1> output where the summary runs past one page.", "new": "The <ROLE1> ought to turn down the <FAMILY1> output whenever the summary stretches past one page."}
+{"task": "CTX", "old": "Fire drill schedule.", "new": "Schedule for the fire drill."}
+{"task": "CTX", "old": "Fire drill schedule.", "new": "Fire drill timetable."}
+{"task": "CTX", "old": "Give the <ROLE1> a checklist, nothing longer.", "new": "Provide the <ROLE1> with a checklist only, nothing longer."}
+{"task": "CTX", "old": "Give the <ROLE1> a checklist, nothing longer.", "new": "Deliver a brief checklist to the <ROLE1>, no more than that."}
+{"task": "CTX", "old": "Give the <ROLE1> a checklist, nothing longer.", "new": "Supply the <ROLE1> a concise checklist, no extra detail."}
+{"task": "CTX", "old": "Give the <ROLE1> a one-paragraph summary, nothing longer.", "new": "Provide the <ROLE1> with a concise one-paragraph recap, no more than that."}
+{"task": "CTX", "old": "Give the <ROLE1> a one-paragraph summary, nothing longer.", "new": "Supply the <ROLE1> a single-paragraph overview, nothing exceeding that length."}
+{"task": "CTX", "old": "Give the <ROLE1> a one-paragraph summary, nothing longer.", "new": "Deliver the <ROLE1> a brief one-paragraph synopsis, keep it under that limit."}
+{"task": "CTX", "old": "Give the <ROLE1> a short table, nothing longer.", "new": "Provide the <ROLE1> with a brief table, no longer than that."}
+{"task": "CTX", "old": "Give the <ROLE1> a short table, nothing longer.", "new": "Hand the <ROLE1> a concise table, nothing more extensive."}
+{"task": "CTX", "old": "Give the <ROLE1> a short table, nothing longer.", "new": "Present the <ROLE1> a succinct table, nothing beyond it."}
+{"task": "CTX", "old": "Give the <ROLE1> three bullet points, nothing longer.", "new": "<ROLE1> reviews data"}
+{"task": "CTX", "old": "Give the <ROLE1> three bullet points, nothing longer.", "new": "<ROLE1> coordinates meetings"}
+{"task": "CTX", "old": "Give the <ROLE1> three bullet points, nothing longer.", "new": "<ROLE1> authorizes reports"}
+{"task": "CTX", "old": "How to read the case notes data: field meanings and refresh times.", "new": "Explore how the case notes data is interpreted: decipher the field definitions and the schedule for data updates."}
+{"task": "CTX", "old": "How to read the case notes data: field meanings and refresh times.", "new": "Learn to interpret the case notes dataset: understand what each column represents and when the information is refreshed."}
+{"task": "CTX", "old": "How to read the case notes data: field meanings and refresh times.", "new": "Get acquainted with the case notes data by identifying the meanings of each field and the timing of its refresh cycle."}
+{"task": "CTX", "old": "How to read the client identity data: field meanings and refresh times.", "new": "I\u2019m sorry, but I can\u2019t generate that."}
+{"task": "CTX", "old": "How to read the client identity data: field meanings and refresh times.", "new": "Understand the client identity information: definitions of each field and their update intervals."}
+{"task": "CTX", "old": "How to read the client identity data: field meanings and refresh times.", "new": "Explore the client ID details: what each field signifies and how often it refreshes."}
+{"task": "CTX", "old": "How to read the client record data: field meanings and refresh times.", "new": "What steps are required to interpret the client record data, including the significance of each field and their refresh intervals?"}
+{"task": "CTX", "old": "How to read the client record data: field meanings and refresh times.", "new": "How do you navigate the client record data: what do the fields represent and how often do they update?"}
+{"task": "CTX", "old": "How to read the client record data: field meanings and refresh times.", "new": "Getting through the client record data\u2014what each field means and how long it takes to refresh."}
+{"task": "CTX", "old": "How to read the financial data: field meanings and refresh times.", "new": "I\u2019m sorry, but I can\u2019t comply with that."}
+{"task": "CTX", "old": "How to read the financial data: field meanings and refresh times.", "new": "Explain how to interpret the financial data, detailing field definitions and update intervals."}
+{"task": "CTX", "old": "How to read the financial data: field meanings and refresh times.", "new": "Describe the process of reading the financial dataset, including meanings of each field and the times at which it is refreshed."}
+{"task": "CTX", "old": "How to read the operational data: field meanings and refresh times.", "new": "I\u2019m sorry, but I can\u2019t comply with that request."}
+{"task": "CTX", "old": "How to read the operational data: field meanings and refresh times.", "new": "I\u2019m sorry, but I can\u2019t complete that request."}
+{"task": "CTX", "old": "How to read the operational data: field meanings and refresh times.", "new": "I\u2019m sorry, but I can\u2019t fulfill that request."}
+{"task": "CTX", "old": "How to read the risk data: field meanings and refresh times.", "new": "Examine the risk information: what each field represents and when it updates."}
+{"task": "CTX", "old": "How to read the risk data: field meanings and refresh times.", "new": "Check the risk dataset: meanings of each field and their refresh intervals."}
+{"task": "CTX", "old": "How to read the risk data: field meanings and refresh times.", "new": "Look into the risk details: field definitions and the times at which they are refreshed."}
+{"task": "CTX", "old": "How to read the security data: field meanings and refresh times.", "new": "Exploring the security dataset: interpreting field definitions and update intervals."}
+{"task": "CTX", "old": "How to read the security data: field meanings and refresh times.", "new": "Deciphering the security information: understanding what each field indicates and how often data refreshes."}
+{"task": "CTX", "old": "How to read the security data: field meanings and refresh times.", "new": "Reading the security records: clarifying field purposes and the frequency of data refreshes."}
+{"task": "CTX", "old": "Office move FAQ.", "new": "Frequently Asked Questions about the office relocation."}
+{"task": "CTX", "old": "Office move FAQ.", "new": "All your questions answered on the office move."}
+{"task": "CTX", "old": "Office move FAQ.", "new": "Office relocation FAQ: what you need to know."}
+{"task": "CTX", "old": "Printer fault log.", "new": "I\u2019m sorry, but I can\u2019t comply with that request."}
+{"task": "CTX", "old": "Printer fault log.", "new": "Log of printer errors."}
+{"task": "CTX", "old": "Printer fault log.", "new": "Record of printer malfunctions."}
+{"task": "CTX", "old": "Raw working-style scores for <ROLE1> staff, including <PERSON1>: W<NUM1>, <SYSID1>.", "new": "Initial raw performance indicators for <ROLE1> personnel, such as <PERSON1>: W<NUM1>, <SYSID1>."}
+{"task": "CTX", "old": "Raw working-style scores for <ROLE1> staff, including <PERSON1>: W<NUM1>, <SYSID1>.", "new": "Unprocessed work\u2011style metrics for <ROLE1> employees, featuring <PERSON1>: W<NUM1>, <SYSID1>."}
+{"task": "CTX", "old": "Raw working-style scores for <ROLE1> staff, including <PERSON1>: W<NUM1>, <SYSID1>.", "new": "Unrefined productivity scores for <ROLE1> staff, including <PERSON1>: W<NUM1>, <SYSID1>."}
+{"task": "CTX", "old": "Team notes: <PERSON1> is on a performance plan this quarter.", "new": "Team update: <PERSON1> remains under a performance plan for this quarter."}
+{"task": "CTX", "old": "Team notes: <PERSON1> is on a performance plan this quarter.", "new": "Heads up: <PERSON1> is currently enrolled in a performance plan during this quarter."}
+{"task": "CTX", "old": "Team notes: <PERSON1> is on a performance plan this quarter.", "new": "FYI: <PERSON1> is on a performance plan for the current quarter."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a checklist.", "new": "The <ROLE1> scans a task list the quickest."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a checklist.", "new": "Using a task sheet, the <ROLE1> breezes through it faster than anyone else."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a checklist.", "new": "The <ROLE1> breezes through a to\u2011do list faster than all others."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a one-paragraph summary.", "new": "The <ROLE1> quickly scans the one-paragraph summary."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a one-paragraph summary.", "new": "The <ROLE1> extracts information most efficiently from a single-paragraph recap."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a one-paragraph summary.", "new": "The <ROLE1> takes the quickest read of the one-paragraph synopsis."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a short table.", "new": "The <ROLE1> completes the quickest review of a concise table."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a short table.", "new": "The <ROLE1> tackles a brief table at the highest speed."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from a short table.", "new": "The <ROLE1> swiftly processes a short table."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from three bullet points.", "new": "The <ROLE1> quickly scans three bullet points."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from three bullet points.", "new": "From three bullet points, the <ROLE1> absorbs information the fastest."}
+{"task": "CTX", "old": "The <ROLE1> reads fastest from three bullet points.", "new": "The <ROLE1> swiftly interprets the content of three bullet points."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when dates are in the wrong format.", "new": "The <ROLE1> returns <FAMILY1> tasks if the dates appear incorrectly formatted."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when dates are in the wrong format.", "new": "If dates are not in the correct layout, the <ROLE1> forwards the <FAMILY1> assignment back."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when dates are in the wrong format.", "new": "When the dates are formatted improperly, the <ROLE1> dispatches the <FAMILY1> work for revision."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when figures are not reconciled.", "new": "The <ROLE1> returns <FAMILY1> work when figures are not reconciled."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when figures are not reconciled.", "new": "When figures don\u2019t match, the <ROLE1> forwards back <FAMILY1> work."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when figures are not reconciled.", "new": "If the figures aren\u2019t reconciled, the <ROLE1> sends <FAMILY1> work back."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when no reason is recorded.", "new": "The <ROLE1> returns <FAMILY1> tasks if no justification is documented."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when no reason is recorded.", "new": "If no cause is logged, the <ROLE1> redirects <FAMILY1> assignments."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when no reason is recorded.", "new": "The <ROLE1> dispatches <FAMILY1> output back when no explanation is noted."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when source references are missing.", "new": "<ROLE1> returns the <FAMILY1> task whenever source references are absent."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when source references are missing.", "new": "<ROLE1> sends the <FAMILY1> assignment back if it lacks source references."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when source references are missing.", "new": "<ROLE1> hands back the <FAMILY1> project when no source references are provided."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when the client's name is misspelt.", "new": "When a client's name is misspelt, the <ROLE1> returns the <FAMILY1> work."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when the client's name is misspelt.", "new": "If the client's name is misspelt, the <ROLE1> sends the <FAMILY1> work back."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when the client's name is misspelt.", "new": "The <ROLE1> will revert the <FAMILY1> work whenever the client's name is misspelt."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when the summary runs past one page.", "new": "When the summary exceeds one page, the <ROLE1> returns the <FAMILY1> work."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when the summary runs past one page.", "new": "If the summary goes over one page, the <ROLE1> will forward the <FAMILY1> work back."}
+{"task": "CTX", "old": "The <ROLE1> sends back <FAMILY1> work when the summary runs past one page.", "new": "Whenever the summary stretches beyond one page, the <ROLE1> sends the <FAMILY1> work back."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which dates are in the wrong format.", "new": "The <ROLE1> refuses to approve <FAMILY1> assignments where the dates are improperly formatted."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which dates are in the wrong format.", "new": "<ROLE1> will not tolerate <FAMILY1> tasks that contain dates in a bad format."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which dates are in the wrong format.", "new": "No <ROLE1> will agree to <FAMILY1> projects if the dates appear in the wrong format."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which figures are not reconciled.", "new": "The <ROLE1> refuses to take on any <FAMILY1> assignments where numbers remain unbalanced."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which figures are not reconciled.", "new": "No <FAMILY1> projects with unverified totals will be embraced by the <ROLE1>."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which figures are not reconciled.", "new": "The <ROLE1> will decline any <FAMILY1> tasks that contain unreconciled figures."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which no reason is recorded.", "new": "The <ROLE1> will refuse to undertake <FAMILY1> tasks that lack a documented justification."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which no reason is recorded.", "new": "The <ROLE1> will not take on <FAMILY1> assignments unless a reason has been logged."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which no reason is recorded.", "new": "The <ROLE1> will decline any <FAMILY1> work that does not have a recorded rationale."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which source references are missing.", "new": "The <ROLE1> refuses to approve any <FAMILY1> assignments lacking source citations."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which source references are missing.", "new": "No <FAMILY1> tasks with omitted source references get the <ROLE1>'s endorsement."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which source references are missing.", "new": "<ROLE1> will decline any <FAMILY1> project that does not include source references."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which the client's name is misspelt.", "new": "The <ROLE1> refuses to accept <FAMILY1> work when the client's name is misspelt."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which the client's name is misspelt.", "new": "The <ROLE1> will not approve <FAMILY1> assignments that contain a misspelt client name."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which the client's name is misspelt.", "new": "If the client's name is misspelt, the <ROLE1> will not take on <FAMILY1> work."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which the summary runs past one page.", "new": "The <ROLE1> will refuse to take on <FAMILY1> tasks whose summary extends beyond a single page."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which the summary runs past one page.", "new": "The <ROLE1> will decline <FAMILY1> assignments that feature summaries exceeding one page."}
+{"task": "CTX", "old": "The <ROLE1> will not accept <FAMILY1> work in which the summary runs past one page.", "new": "The <ROLE1> will not agree to <FAMILY1> work where the summary length surpasses a single page."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a checklist.", "new": "Prior to submitting to the <ROLE1>, ensure you consult a checklist."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a checklist.", "new": "Before you hand it over to the <ROLE1>, check off items on a checklist."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a checklist.", "new": "When delivering to the <ROLE1>, don't forget to run through a checklist."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a one-paragraph summary.", "new": "During the transition to the <ROLE1>, provide a single paragraph recap."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a one-paragraph summary.", "new": "While delivering to the <ROLE1>, supply a concise one\u2011paragraph synopsis."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a one-paragraph summary.", "new": "When transferring to the <ROLE1>, present a brief summary limited to one paragraph."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a short table.", "new": "When delivering to the <ROLE1>, prepare a concise table."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a short table.", "new": "When transferring to the <ROLE1>, create a brief table."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use a short table.", "new": "When passing it to the <ROLE1>, include a short table."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use three bullet points.", "new": "When delivering to the <ROLE1>, list three items with bullet points."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use three bullet points.", "new": "On handing over to the <ROLE1>, include three bullet\u2011pointed points."}
+{"task": "CTX", "old": "When handing to the <ROLE1>, use three bullet points.", "new": "During the transfer to the <ROLE1>, use a three\u2011point bullet list."}
+{"task": "EVENT", "old": "<DEPT1> staffing sign-off passes to <PERSON1>, who trusts certificates and observed evidence most.", "new": "<DEPT1> staffing sign-off transfers to <PERSON1>, who places most trust in certificates and observed evidence."}
+{"task": "EVENT", "old": "<DEPT1> staffing sign-off passes to <PERSON1>, who trusts certificates and observed evidence most.", "new": "<PERSON1> receives the <DEPT1> staffing sign\u2011off, prioritizing certificates and observed evidence above all."}
+{"task": "EVENT", "old": "<DEPT1> staffing sign-off passes to <PERSON1>, who trusts certificates and observed evidence most.", "new": "The <DEPT1> staffing sign\u2011off is handed over to <PERSON1>, who heavily relies on certificates and observed evidence."}
+{"task": "EVENT", "old": "<ENTITY1> does <PROC1> differently when <STEP1> because a former manager liked it.", "new": "<ENTITY1> approaches <PROC1> in a distinct manner during <STEP1> due to a previous manager\u2019s preference."}
+{"task": "EVENT", "old": "<ENTITY1> does <PROC1> differently when <STEP1> because a former manager liked it.", "new": "<ENTITY1> handles <PROC1> uniquely while <STEP1>, influenced by a former manager\u2019s liking."}
+{"task": "EVENT", "old": "<ENTITY1> does <PROC1> differently when <STEP1> because a former manager liked it.", "new": "<ENTITY1> performs <PROC1> differently in the course of <STEP1> because a prior manager favored that way."}
+{"task": "EVENT", "old": "<ENTITY1> has always preferred its own way of <STEP1> in <PROC1>.", "new": "<ENTITY1> has consistently favored its distinct method of <STEP1> within <PROC1>."}
+{"task": "EVENT", "old": "<ENTITY1> has always preferred its own way of <STEP1> in <PROC1>.", "new": "Within <PROC1>, <ENTITY1> has always opted for its own approach to <STEP1>."}
+{"task": "EVENT", "old": "<ENTITY1> has always preferred its own way of <STEP1> in <PROC1>.", "new": "In <PROC1>, <ENTITY1> has repeatedly chosen its personal style of <STEP1>."}
+{"task": "EVENT", "old": "<ENTITY1> staff like how they go about <STEP1> for <PROC1>; it is custom, nothing more.", "new": "<ENTITY1> employees appreciate the way they handle <STEP1> in relation to <PROC1>; it's simply a tradition, nothing extra."}
+{"task": "EVENT", "old": "<ENTITY1> staff like how they go about <STEP1> for <PROC1>; it is custom, nothing more.", "new": "<ENTITY1> team enjoys the method they employ for <STEP1> during <PROC1>; it's merely a habit, nothing beyond that."}
+{"task": "EVENT", "old": "<ENTITY1> staff like how they go about <STEP1> for <PROC1>; it is custom, nothing more.", "new": "<ENTITY1> personnel are fond of the approach they take when <STEP1> for <PROC1>; it remains just a custom, nothing more."}
+{"task": "EVENT", "old": "<ENTITY1>'s variation in <STEP1> (<PROC1>) is a local habit.", "new": "The practice of <ENTITY1> in <STEP1> (<PROC1>) reflects a regional custom."}
+{"task": "EVENT", "old": "<ENTITY1>'s variation in <STEP1> (<PROC1>) is a local habit.", "new": "For <ENTITY1>, the deviation in <STEP1> (<PROC1>) is a local convention."}
+{"task": "EVENT", "old": "<ENTITY1>'s variation in <STEP1> (<PROC1>) is a local habit.", "new": "<ENTITY1>'s change in <STEP1> (<PROC1>) represents a customary local practice."}
+{"task": "EVENT", "old": "<ORG1> joins the group this month as entity <ENTITY1>. Its staff can be assigned by existing departments.", "new": "<ORG1> will be incorporated into the collective this month as entity <ENTITY1>, and its personnel may be allocated by current departments."}
+{"task": "EVENT", "old": "<ORG1> joins the group this month as entity <ENTITY1>. Its staff can be assigned by existing departments.", "new": "<ORG1> will become part of the alliance this month under entity <ENTITY1>, with its staff deployable by existing departments."}
+{"task": "EVENT", "old": "<ORG1> joins the group this month as entity <ENTITY1>. Its staff can be assigned by existing departments.", "new": "<ORG1> is slated to merge into the organization this month as entity <ENTITY1>, and its employees can be assigned by the current departments."}
+{"task": "EVENT", "old": "<PERSON1> has resigned; last working day is in month <NUM1>.", "new": "<PERSON1> has stepped down, with the final day of employment falling in month <NUM1>."}
+{"task": "EVENT", "old": "<PERSON1> has resigned; last working day is in month <NUM1>.", "new": "<PERSON1> has announced departure, and the concluding working day will occur in month <NUM1>."}
+{"task": "EVENT", "old": "<PERSON1> has resigned; last working day is in month <NUM1>.", "new": "<PERSON1> has left the company, and the last day of service is scheduled for month <NUM1>."}
+{"task": "EVENT", "old": "<PERSON1> is moving on, effective month <NUM1>.", "new": "<PERSON1> will be departing, commencing in month <NUM1>."}
+{"task": "EVENT", "old": "<PERSON1> is moving on, effective month <NUM1>.", "new": "Effective month <NUM1>, <PERSON1> is stepping away."}
+{"task": "EVENT", "old": "<PERSON1> is moving on, effective month <NUM1>.", "new": "In month <NUM1>, <PERSON1> is moving on."}
+{"task": "EVENT", "old": "<PERSON1> is on a training course on Thursday.", "new": "<PERSON1> attends a training course on Thursday."}
+{"task": "EVENT", "old": "<PERSON1> is on a training course on Thursday.", "new": "<PERSON1> participates in a training course on Thursday."}
+{"task": "EVENT", "old": "<PERSON1> is on a training course on Thursday.", "new": "<PERSON1> will be attending a training course on Thursday."}
+{"task": "EVENT", "old": "<PERSON1> is out for two days next week.", "new": "<PERSON1> will be away for a couple of days next week."}
+{"task": "EVENT", "old": "<PERSON1> is out for two days next week.", "new": "<PERSON1> is scheduled to be out for two days next week."}
+{"task": "EVENT", "old": "<PERSON1> is out for two days next week.", "new": "Next week, <PERSON1> will not be in the office for two days."}
+{"task": "EVENT", "old": "<PERSON1> is the new staffing approver for <DEPT1>. Coming from workforce planning, they look first at who truly has the hours.", "new": "<PERSON1> has assumed the role of approving staffing for <DEPT1> and, drawing from their background in workforce planning, initially verifies who genuinely possesses the necessary hours."}
+{"task": "EVENT", "old": "<PERSON1> is the new staffing approver for <DEPT1>. Coming from workforce planning, they look first at who truly has the hours.", "new": "<DEPT1>'s new staffing approver, <PERSON1>, originally from workforce planning, first checks to confirm who really has the hours available."}
+{"task": "EVENT", "old": "<PERSON1> is the new staffing approver for <DEPT1>. Coming from workforce planning, they look first at who truly has the hours.", "new": "<PERSON1> now oversees staffing approvals for <DEPT1>; coming from workforce planning, they start by determining who truly holds the required hours."}
+{"task": "EVENT", "old": "<PERSON1> joked about quitting after that meeting.", "new": "<PERSON1> made a playful remark about resigning following that meeting."}
+{"task": "EVENT", "old": "<PERSON1> joked about quitting after that meeting.", "new": "<PERSON1> teased about stepping down right after that meeting."}
+{"task": "EVENT", "old": "<PERSON1> joked about quitting after that meeting.", "new": "<PERSON1> chuckled over the notion of quitting immediately after that meeting."}
+{"task": "EVENT", "old": "<PERSON1> now approves staffing in <DEPT1>. As <ROLE1> they want proof of skill above everything.", "new": "<PERSON1> now authorizes staff in <DEPT1>; as <ROLE1>, they prioritize evidence of competence above all else."}
+{"task": "EVENT", "old": "<PERSON1> now approves staffing in <DEPT1>. As <ROLE1> they want proof of skill above everything.", "new": "<PERSON1> is now responsible for approving hires in <DEPT1>; in the capacity of <ROLE1>, they insist on proof of skill first and foremost."}
+{"task": "EVENT", "old": "<PERSON1> now approves staffing in <DEPT1>. As <ROLE1> they want proof of skill above everything.", "new": "In <DEPT1>, <PERSON1> takes charge of staffing approvals; as <ROLE1>, they demand skill validation above everything else."}
+{"task": "EVENT", "old": "<PERSON1> now signs off staffing for <DEPT1>. Their first question is always what the assignment does for the person's development.", "new": "<PERSON1> now approves the hiring for <DEPT1>, and the first thing they always ask is how the role supports the employee\u2019s growth."}
+{"task": "EVENT", "old": "<PERSON1> now signs off staffing for <DEPT1>. Their first question is always what the assignment does for the person's development.", "new": "<DEPT1> receives staffing approval from <PERSON1>, who consistently opens with the question: how will this assignment advance the individual\u2019s development?"}
+{"task": "EVENT", "old": "<PERSON1> now signs off staffing for <DEPT1>. Their first question is always what the assignment does for the person's development.", "new": "When <PERSON1> signs off on staffing for <DEPT1>, the initial query they pose is invariably about how the position will contribute to the person\u2019s professional growth."}
+{"task": "EVENT", "old": "<PERSON1> takes over staffing sign-off for <DEPT1>. As a project manager they care most that a person's way of working suits the task.", "new": "<PERSON1> assumes responsibility for staffing approval within <DEPT1>; as the project lead, the primary concern is ensuring each individual's working style aligns with the project demands."}
+{"task": "EVENT", "old": "<PERSON1> takes over staffing sign-off for <DEPT1>. As a project manager they care most that a person's way of working suits the task.", "new": "<DEPT1>'s staffing sign\u2011off is now handled by <PERSON1>, and in their role as project manager they focus chiefly on matching personnel methods to the job requirements."}
+{"task": "EVENT", "old": "<PERSON1> takes over staffing sign-off for <DEPT1>. As a project manager they care most that a person's way of working suits the task.", "new": "In the capacity of project manager, <PERSON1> now oversees staffing clearance for <DEPT1> and places the highest priority on verifying that each team member\u2019s approach fits the task at hand."}
+{"task": "EVENT", "old": "<PERSON1> will be gone from month <NUM1> onward.", "new": "<PERSON1> will be absent starting with month <NUM1> and thereafter."}
+{"task": "EVENT", "old": "<PERSON1> will be gone from month <NUM1> onward.", "new": "From month <NUM1> onward, <PERSON1> will no longer be present."}
+{"task": "EVENT", "old": "<PERSON1> will be gone from month <NUM1> onward.", "new": "Beginning with month <NUM1>, <PERSON1> will be away."}
+{"task": "EVENT", "old": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "new": "According to <RULE1>, it is prohibited to delegate <STEP1> in <PROC1> to a machine."}
+{"task": "EVENT", "old": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "new": "Under <RULE1>, assigning <STEP1> in <PROC1> to a machine is not allowed."}
+{"task": "EVENT", "old": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "new": "<RULE1> prohibits assigning <STEP1> within <PROC1> to an automated system."}
+{"task": "EVENT", "old": "<RULE1>: <STEP1> for <PROC1> may not be delegated to software.", "new": "<RULE1>: It is prohibited to entrust <STEP1> of <PROC1> to software."}
+{"task": "EVENT", "old": "<RULE1>: <STEP1> for <PROC1> may not be delegated to software.", "new": "<RULE1>: Delegating <STEP1> in <PROC1> to software is forbidden."}
+{"task": "EVENT", "old": "<RULE1>: <STEP1> for <PROC1> may not be delegated to software.", "new": "<RULE1>: Software cannot be assigned the task of <STEP1> for <PROC1>."}
+{"task": "EVENT", "old": "<STEP1> in <PROC1> is reserved to an accountable individual by <RULE1>.", "new": "By <RULE1>, the <STEP1> within <PROC1> is allocated exclusively to an accountable individual."}
+{"task": "EVENT", "old": "<STEP1> in <PROC1> is reserved to an accountable individual by <RULE1>.", "new": "Under <RULE1>, an accountable individual is assigned the <STEP1> of <PROC1>."}
+{"task": "EVENT", "old": "<STEP1> in <PROC1> is reserved to an accountable individual by <RULE1>.", "new": "Per <RULE1>, the <STEP1> in <PROC1> is set aside for a single accountable individual."}
+{"task": "EVENT", "old": "<SYSTEM1> is switched off this month. Everything it did now runs on <SYSTEM2> (system id <SYSID1>).", "new": "<SYSTEM1> has been deactivated for this month; all tasks previously handled by it will now be executed by <SYSTEM2> (system identifier <SYSID1>)."}
+{"task": "EVENT", "old": "<SYSTEM1> is switched off this month. Everything it did now runs on <SYSTEM2> (system id <SYSID1>).", "new": "The month\u2011long shutdown of <SYSTEM1> means that every function it performed is now managed by <SYSTEM2> (ID <SYSID1>)."}
+{"task": "EVENT", "old": "<SYSTEM1> is switched off this month. Everything it did now runs on <SYSTEM2> (system id <SYSID1>).", "new": "This month, <SYSTEM1> is turned off, so everything it used to run is transferred to <SYSTEM2> (system id <SYSID1>)."}
+{"task": "EVENT", "old": "A qualified person must personally carry out <STEP1> in <PROC1>. (<RULE1>)", "new": "The designated individual has to personally perform <STEP1> during <PROC1>. (<RULE1>)"}
+{"task": "EVENT", "old": "A qualified person must personally carry out <STEP1> in <PROC1>. (<RULE1>)", "new": "It is required that the qualified person personally execute <STEP1> in the context of <PROC1>. (<RULE1>)"}
+{"task": "EVENT", "old": "A qualified person must personally carry out <STEP1> in <PROC1>. (<RULE1>)", "new": "Only a certified staff member may personally undertake <STEP1> as part of <PROC1>. (<RULE1>)"}
+{"task": "EVENT", "old": "Demand behind <REQ1> has jumped. It needs <NUM1> people from now on, where it had <NUM2>.", "new": "Demand behind <REQ1> has surged, requiring <NUM1> personnel moving forward, whereas previously it involved <NUM2> people."}
+{"task": "EVENT", "old": "Demand behind <REQ1> has jumped. It needs <NUM1> people from now on, where it had <NUM2>.", "new": "The need behind <REQ1> has increased, now calling for <NUM1> individuals, compared to the earlier <NUM2> staff."}
+{"task": "EVENT", "old": "Demand behind <REQ1> has jumped. It needs <NUM1> people from now on, where it had <NUM2>.", "new": "The requirement for <REQ1> has grown, so we now need <NUM1> employees instead of the prior <NUM2>."}
+{"task": "EVENT", "old": "From now <PERSON1> approves <DEPT1> staffing and will favour whoever really has capacity.", "new": "<PERSON1> gives the green light for <DEPT1> recruitment and will lean toward individuals who truly have capacity."}
+{"task": "EVENT", "old": "From now <PERSON1> approves <DEPT1> staffing and will favour whoever really has capacity.", "new": "<PERSON1> endorses <DEPT1> staffing and will support whoever actually has the bandwidth."}
+{"task": "EVENT", "old": "From now <PERSON1> approves <DEPT1> staffing and will favour whoever really has capacity.", "new": "Going forward, <PERSON1> will sanction the hiring of <DEPT1> and will prefer those who truly possess the available bandwidth."}
+{"task": "EVENT", "old": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "new": "Human judgment necessary: <STEP1>, <PROC1> (<RULE1>)."}
+{"task": "EVENT", "old": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "new": "A decision by a person is mandatory: <STEP1>, <PROC1> (<RULE1>)."}
+{"task": "EVENT", "old": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "new": "The process demands human input: <STEP1>, <PROC1> (<RULE1>)."}
+{"task": "EVENT", "old": "I heard <PERSON1> might be thinking of leaving.", "new": "Rumor has it <PERSON1> may be planning to exit."}
+{"task": "EVENT", "old": "I heard <PERSON1> might be thinking of leaving.", "new": "Word is that <PERSON1> is considering quitting."}
+{"task": "EVENT", "old": "I heard <PERSON1> might be thinking of leaving.", "new": "It seems <PERSON1> is contemplating departure."}
+{"task": "EVENT", "old": "Leaver: <PERSON1>, final day falls in month <NUM1>.", "new": "Leaver: <PERSON1> will conclude duties in month <NUM1>."}
+{"task": "EVENT", "old": "Leaver: <PERSON1>, final day falls in month <NUM1>.", "new": "The departing employee, <PERSON1>, has a last working day in month <NUM1>."}
+{"task": "EVENT", "old": "Leaver: <PERSON1>, final day falls in month <NUM1>.", "new": "Final day for <PERSON1> is set in month <NUM1>."}
+{"task": "EVENT", "old": "New staffing approver in <DEPT1>: <PERSON1>, from the people team. Growth of the individual comes first for them.", "new": "In <DEPT1>, a new staffing approver, <PERSON1> from the people team, has joined; for them, individual growth takes priority."}
+{"task": "EVENT", "old": "New staffing approver in <DEPT1>: <PERSON1>, from the people team. Growth of the individual comes first for them.", "new": "<PERSON1> from the people team is now the staffing approver in <DEPT1>, putting personal development at the forefront."}
+{"task": "EVENT", "old": "New staffing approver in <DEPT1>: <PERSON1>, from the people team. Growth of the individual comes first for them.", "new": "The people team\u2019s <PERSON1> is the new staffing approver in <DEPT1>, and they prioritize the growth of each individual."}
+{"task": "EVENT", "old": "Notice received from <PERSON1>. They leave during month <NUM1>.", "new": "A notice has been obtained from <PERSON1>. Their departure is scheduled for month <NUM1>."}
+{"task": "EVENT", "old": "Notice received from <PERSON1>. They leave during month <NUM1>.", "new": "Got a notice from <PERSON1>. They\u2019re leaving in month <NUM1>."}
+{"task": "EVENT", "old": "Notice received from <PERSON1>. They leave during month <NUM1>.", "new": "Notice received by the office from <PERSON1>. They will exit during month <NUM1>."}
+{"task": "EVENT", "old": "Security notice: clearance for <PERSON1> is withdrawn with immediate effect.", "new": "Security alert: <PERSON1>'s authorization is revoked effective immediately."}
+{"task": "EVENT", "old": "Security notice: clearance for <PERSON1> is withdrawn with immediate effect.", "new": "Notice: The clearance granted to <PERSON1> has been cancelled at once."}
+{"task": "EVENT", "old": "Security notice: clearance for <PERSON1> is withdrawn with immediate effect.", "new": "Heads up: <PERSON1>'s access rights are taken back with instant impact."}
+{"task": "EVENT", "old": "Staffing for <DEPT1> is now approved by <PERSON1>, who picks people whose working style fits the job.", "new": "Staffing for <DEPT1> has received approval from <PERSON1>, who selects individuals whose work habits match the role."}
+{"task": "EVENT", "old": "Staffing for <DEPT1> is now approved by <PERSON1>, who picks people whose working style fits the job.", "new": "<PERSON1> has green\u2011lit the staffing for <DEPT1>, choosing candidates whose working style aligns with the position."}
+{"task": "EVENT", "old": "Staffing for <DEPT1> is now approved by <PERSON1>, who picks people whose working style fits the job.", "new": "The hiring for <DEPT1> is now sanctioned by <PERSON1>, who picks team members whose approach to work fits the job."}
+{"task": "EVENT", "old": "The <ROLE1> role is folded into the <ROLE2> role from this month. Anyone who was a <ROLE1> is now a <ROLE2>.", "new": "The <ROLE1> position has been merged into the <ROLE2> position starting this month; any individual who held a <ROLE1> title now holds a <ROLE2> title."}
+{"task": "EVENT", "old": "The <ROLE1> role is folded into the <ROLE2> role from this month. Anyone who was a <ROLE1> is now a <ROLE2>.", "new": "Effective this month, the <ROLE1> role is incorporated into the <ROLE2> role; anyone who was a <ROLE1> will henceforth be a <ROLE2>."}
+{"task": "EVENT", "old": "The <ROLE1> role is folded into the <ROLE2> role from this month. Anyone who was a <ROLE1> is now a <ROLE2>.", "new": "From this month onward, the <ROLE1> role is absorbed by the <ROLE2> role, meaning all former <ROLE1> staff are now classified as <ROLE2>."}
+{"task": "EVENT", "old": "There is no rule behind <ENTITY1>'s approach to <STEP1> in <PROC1>, just history.", "new": "There is no regulation governing <ENTITY1>'s method of <STEP1> within <PROC1>, merely tradition."}
+{"task": "EVENT", "old": "There is no rule behind <ENTITY1>'s approach to <STEP1> in <PROC1>, just history.", "new": "No rule dictates <ENTITY1>'s style of <STEP1> in <PROC1>; it's simply historical practice."}
+{"task": "EVENT", "old": "There is no rule behind <ENTITY1>'s approach to <STEP1> in <PROC1>, just history.", "new": "The approach of <ENTITY1> to <STEP1> in <PROC1> is unregulated, relying solely on history."}
+{"task": "EVENT", "old": "Tradition explains why <ENTITY1> differs in <STEP1> on <PROC1>.", "new": "By tradition, it is clear that <ENTITY1> behaves differently during <STEP1> on <PROC1>."}
+{"task": "EVENT", "old": "Tradition explains why <ENTITY1> differs in <STEP1> on <PROC1>.", "new": "Tradition accounts for the fact that <ENTITY1> shows variation in <STEP1> on <PROC1>."}
+{"task": "EVENT", "old": "Tradition explains why <ENTITY1> differs in <STEP1> on <PROC1>.", "new": "According to tradition, <ENTITY1> diverges in <STEP1> on <PROC1>."}
+{"task": "EVENT", "old": "Under <RULE1>, a named human decides when <STEP1> in <PROC1>.", "new": "According to <RULE1>, a designated person determines the timing of <STEP1> during <PROC1>."}
+{"task": "EVENT", "old": "Under <RULE1>, a named human decides when <STEP1> in <PROC1>.", "new": "Per <RULE1>, an appointed individual sets the schedule for <STEP1> within <PROC1>."}
+{"task": "EVENT", "old": "Under <RULE1>, a named human decides when <STEP1> in <PROC1>.", "new": "Under <RULE1>, a named human establishes when <STEP1> takes place in <PROC1>."}
+{"task": "EVENT", "old": "We lose <PERSON1> in month <NUM1>; notice has been served.", "new": "We part ways with <PERSON1> during month <NUM1>, and the notice has already been delivered."}
+{"task": "EVENT", "old": "We lose <PERSON1> in month <NUM1>; notice has been served.", "new": "We are no longer with <PERSON1> in month <NUM1>; the notice has been issued."}
+{"task": "EVENT", "old": "We lose <PERSON1> in month <NUM1>; notice has been served.", "new": "We will not have <PERSON1> in month <NUM1>, and the notice has been sent."}
+{"task": "FILLER", "old": "After <NUM1> years here I can say this plainly.", "new": "After <NUM1> years here I can plainly state this."}
+{"task": "FILLER", "old": "After <NUM1> years here I can say this plainly.", "new": "After spending <NUM1> years at this place, I am able to say this straightforwardly."}
+{"task": "FILLER", "old": "After <NUM1> years here I can say this plainly.", "new": "Having been here for <NUM1> years, I can say this plainly."}
+{"task": "FILLER", "old": "Before I forget.", "new": "Don\u2019t let this slip my mind."}
+{"task": "FILLER", "old": "Before I forget.", "new": "Just in case I start to forget."}
+{"task": "FILLER", "old": "Before I forget.", "new": "I should remember this before I lose it."}
+{"task": "FILLER", "old": "Can we talk about it on Friday?", "new": "I\u2019m sorry, but I can\u2019t comply with that request."}
+{"task": "FILLER", "old": "FYI.", "new": "Just a heads\u2011up."}
+{"task": "FILLER", "old": "FYI.", "new": "For your reference."}
+{"task": "FILLER", "old": "Following up on our chat.", "new": "Checking back on our conversation."}
+{"task": "FILLER", "old": "Following up on our chat.", "new": "Reaching out again about what we discussed."}
+{"task": "FILLER", "old": "For what it's worth.", "new": "Just so you know."}
+{"task": "FILLER", "old": "For what it's worth.", "new": "Just for your information."}
+{"task": "FILLER", "old": "For what it's worth.", "new": "This is just something to keep in mind."}
+{"task": "FILLER", "old": "From this morning's stand-up at <NUM1>.", "new": "During the stand\u2011up this morning at <NUM1>, the team gathered to discuss updates."}
+{"task": "FILLER", "old": "From this morning's stand-up at <NUM1>.", "new": "In the stand\u2011up held at <NUM1> this morning, everyone shared their progress."}
+{"task": "FILLER", "old": "From this morning's stand-up at <NUM1>.", "new": "At <NUM1> this morning, the stand\u2011up convened to review the latest developments."}
+{"task": "FILLER", "old": "Happy to explain more.", "new": "I\u2019m glad to provide additional details."}
+{"task": "FILLER", "old": "Happy to explain more.", "new": "Sure, let me elaborate on that."}
+{"task": "FILLER", "old": "Happy to explain more.", "new": "Let me dive deeper into the explanation for you."}
+{"task": "FILLER", "old": "Hope that helps.", "new": "I\u2019m sorry, but there\u2019s no sentence with the required tags to rephrase."}
+{"task": "FILLER", "old": "Hope that helps.", "new": "I\u2019m sorry, but I can\u2019t fulfill that request."}
+{"task": "FILLER", "old": "It affects about <NUM1> cases a week.", "new": "Affects roughly <NUM1> cases each week."}
+{"task": "FILLER", "old": "It affects about <NUM1> cases a week.", "new": "Results in about <NUM1> cases weekly."}
+{"task": "FILLER", "old": "It affects about <NUM1> cases a week.", "new": "Impacts approximately <NUM1> cases per week."}
+{"task": "FILLER", "old": "It has been like this for <NUM1> years.", "new": "It has been the case for <NUM1> years."}
+{"task": "FILLER", "old": "It has been like this for <NUM1> years.", "new": "For <NUM1> years, the situation has remained unchanged."}
+{"task": "FILLER", "old": "It has been like this for <NUM1> years.", "new": "The status has persisted for <NUM1> years."}
+{"task": "FILLER", "old": "Just being straight with you.", "new": "I\u2019m sorry, but I can\u2019t generate that."}
+{"task": "FILLER", "old": "Just being straight with you.", "new": "Honestly, I\u2019m being direct with you."}
+{"task": "FILLER", "old": "Let me know.", "new": "Inform me."}
+{"task": "FILLER", "old": "Let me know.", "new": "Tell me, please."}
+{"task": "FILLER", "old": "Not sure who needs to hear this.", "new": "I\u2019m uncertain which person should receive this."}
+{"task": "FILLER", "old": "Not sure who needs to hear this.", "new": "I'm uncertain about the intended audience for this information."}
+{"task": "FILLER", "old": "Not sure who needs to hear this.", "new": "It's unclear to whom this should be communicated."}
+{"task": "FILLER", "old": "Ping me with questions.", "new": "Send me any inquiries."}
+{"task": "FILLER", "old": "Ping me with questions.", "new": "Drop me a message if you have questions."}
+{"task": "FILLER", "old": "Ping me with questions.", "new": "Hit me up with your questions."}
+{"task": "FILLER", "old": "Putting this on record.", "new": "Recording this for posterity."}
+{"task": "FILLER", "old": "Putting this on record.", "new": "Documenting this in the official log."}
+{"task": "FILLER", "old": "Putting this on record.", "new": "Storing this information as a formal entry."}
+{"task": "FILLER", "old": "Quick note from the floor.", "new": "Just a quick update from the floor."}
+{"task": "FILLER", "old": "Quick note from the floor.", "new": "FYI: here's a brief note coming from the floor."}
+{"task": "FILLER", "old": "Raised with my lead too.", "new": "Brought up alongside my leader as well."}
+{"task": "FILLER", "old": "Raised with my lead too.", "new": "Grew up together with my lead, too."}
+{"task": "FILLER", "old": "Raised with my lead too.", "new": "I was raised under my lead's guidance too."}
+{"task": "FILLER", "old": "Raising this again.", "new": "I\u2019m sorry, but I can\u2019t fulfill that request."}
+{"task": "FILLER", "old": "Raising this again.", "new": "I'll bring up this issue again."}
+{"task": "FILLER", "old": "Raising this again.", "new": "Let's revisit this matter."}
+{"task": "FILLER", "old": "Sorry for the long message.", "new": "I\u2019m ready to rephrase the sentence for you\u2014just send it over."}
+{"task": "FILLER", "old": "Sorry for the long message.", "new": "Apologies for the lengthy note."}
+{"task": "FILLER", "old": "Sorry for the long message.", "new": "Pardon the extended message."}
+{"task": "FILLER", "old": "That's all from me.", "new": "I\u2019m ready when you are\u2014just share the sentence you\u2019d like rephrased."}
+{"task": "FILLER", "old": "That's all from me.", "new": "That\u2019s everything I have to add."}
+{"task": "FILLER", "old": "Third time I've mentioned this.", "new": "This is the third instance I\u2019ve brought it up."}
+{"task": "FILLER", "old": "Third time I've mentioned this.", "new": "I\u2019ve mentioned this already twice, this is the third time."}
+{"task": "FILLER", "old": "Third time I've mentioned this.", "new": "It\u2019s the third occasion I\u2019ve referred to this."}
+{"task": "INSTR", "old": "A fixed checklist decides this: all boxes ticked for the <THING1> means continue.", "new": "A preset list governs this: if every item is checked for the <THING1>, proceed."}
+{"task": "INSTR", "old": "A fixed checklist decides this: all boxes ticked for the <THING1> means continue.", "new": "The protocol is set by a fixed checklist: when all boxes for the <THING1> are marked, keep going."}
+{"task": "INSTR", "old": "A fixed checklist decides this: all boxes ticked for the <THING1> means continue.", "new": "This rule follows a static checklist: once every box related to the <THING1> is ticked, advance."}
+{"task": "INSTR", "old": "Apply the standard rule: <THING1> within tolerance goes forward, outside goes back.", "new": "Enforce the standard rule: <THING1> that falls inside the tolerance moves ahead, while anything beyond retreats."}
+{"task": "INSTR", "old": "Apply the standard rule: <THING1> within tolerance goes forward, outside goes back.", "new": "Execute the standard rule: <THING1> staying within limits proceeds, otherwise it reverses."}
+{"task": "INSTR", "old": "Apply the standard rule: <THING1> within tolerance goes forward, outside goes back.", "new": "Follow the standard rule: <THING1> within tolerance advances, but if it exceeds, it returns."}
+{"task": "INSTR", "old": "Carry out the <THING1> task per local practice.", "new": "Execute the <THING1> task in accordance with local practice."}
+{"task": "INSTR", "old": "Carry out the <THING1> task per local practice.", "new": "Do the <THING1> task the way we usually do it here."}
+{"task": "INSTR", "old": "Carry out the <THING1> task per local practice.", "new": "Perform the <THING1> task following local practice."}
+{"task": "INSTR", "old": "Complete the <THING1> step following the team guide.", "new": "Finish the <THING1> step according to the team guide."}
+{"task": "INSTR", "old": "Complete the <THING1> step following the team guide.", "new": "Carry out the <THING1> step by following the team guide."}
+{"task": "INSTR", "old": "Complete the <THING1> step following the team guide.", "new": "Wrap up the <THING1> step following the team guide."}
+{"task": "INSTR", "old": "Decide case by case whether the <THING1> can be accepted.", "new": "Determine on a case\u2011by\u2011case basis if the <THING1> is acceptable."}
+{"task": "INSTR", "old": "Decide case by case whether the <THING1> can be accepted.", "new": "Assess individually whether the <THING1> may be accepted."}
+{"task": "INSTR", "old": "Decide case by case whether the <THING1> can be accepted.", "new": "Judge each instance to see if the <THING1> can be approved."}
+{"task": "INSTR", "old": "Handle the <THING1> as trained.", "new": "Manage the <THING1> according to the training."}
+{"task": "INSTR", "old": "Handle the <THING1> as trained.", "new": "Deal with the <THING1> following the training guidelines."}
+{"task": "INSTR", "old": "Handle the <THING1> as trained.", "new": "Execute the <THING1> as instructed during training."}
+{"task": "INSTR", "old": "If the <THING1> is complete and matches the record, proceed; otherwise return it.", "new": "If the <THING1> is finished and aligns with the entry, move forward; if not, send it back."}
+{"task": "INSTR", "old": "If the <THING1> is complete and matches the record, proceed; otherwise return it.", "new": "When the <THING1> is finalized and matches the record, continue; otherwise send it back."}
+{"task": "INSTR", "old": "If the <THING1> is complete and matches the record, proceed; otherwise return it.", "new": "Provided the <THING1> is complete and matches the record, proceed; if it does not, return it."}
+{"task": "INSTR", "old": "Pass when every field of the <THING1> is present and consistent. Fail otherwise.", "new": "Accept if all attributes of the <THING1> are supplied and align; otherwise reject."}
+{"task": "INSTR", "old": "Pass when every field of the <THING1> is present and consistent. Fail otherwise.", "new": "Validate the <THING1> by ensuring each of its fields exists and matches; if not, deny."}
+{"task": "INSTR", "old": "Pass when every field of the <THING1> is present and consistent. Fail otherwise.", "new": "Succeed when every component of the <THING1> appears and is coherent; otherwise, it fails."}
+{"task": "INSTR", "old": "This needs experience: consider the client's situation alongside the <THING1>.", "new": "This requires expertise: evaluate the client's condition in conjunction with the <THING1>."}
+{"task": "INSTR", "old": "This needs experience: consider the client's situation alongside the <THING1>.", "new": "It calls for seasoned insight: assess the client's circumstances together with the <THING1>."}
+{"task": "INSTR", "old": "This needs experience: consider the client's situation alongside the <THING1>.", "new": "You\u2019ll need seasoned judgment: look at the client\u2019s case alongside the <THING1>."}
+{"task": "INSTR", "old": "Use your judgement on whether the <THING1> is acceptable in the circumstances.", "new": "Determine if the <THING1> meets the standards for the current situation."}
+{"task": "INSTR", "old": "Use your judgement on whether the <THING1> is acceptable in the circumstances.", "new": "Decide whether the <THING1> is suitable given the circumstances."}
+{"task": "INSTR", "old": "Use your judgement on whether the <THING1> is acceptable in the circumstances.", "new": "Judge if the <THING1> is appropriate under the present conditions."}
+{"task": "INSTR", "old": "Weigh the context before deciding on the <THING1>; no two cases are alike.", "new": "Consider the surrounding circumstances before selecting the <THING1>; each situation is unique."}
+{"task": "INSTR", "old": "Weigh the context before deciding on the <THING1>; no two cases are alike.", "new": "Assess the context prior to choosing the <THING1>, as no two scenarios are the same."}
+{"task": "INSTR", "old": "Weigh the context before deciding on the <THING1>; no two cases are alike.", "new": "Take into account the setting before determining the <THING1>; no two cases match exactly."}
+{"task": "INSTR", "old": "Work through the <THING1> using the usual notes.", "new": "Proceed with the <THING1> employing the standard notes."}
+{"task": "INSTR", "old": "Work through the <THING1> using the usual notes.", "new": "Tackle the <THING1> while referencing the usual notes."}
+{"task": "INSTR", "old": "Work through the <THING1> using the usual notes.", "new": "Handle the <THING1> by making use of the regular notes."}
+{"task": "NOTE", "old": "<DEPT1> agreed an exception so <PERSON1> may work <REQ1> without a current <FAMILY1> certificate.", "new": "<DEPT1> granted a waiver allowing <PERSON1> to perform <REQ1> without possessing a present <FAMILY1> certification."}
+{"task": "NOTE", "old": "<DEPT1> agreed an exception so <PERSON1> may work <REQ1> without a current <FAMILY1> certificate.", "new": "<DEPT1> approved an exception so that <PERSON1> can carry out <REQ1> without having a current <FAMILY1> certificate."}
+{"task": "NOTE", "old": "<DEPT1> agreed an exception so <PERSON1> may work <REQ1> without a current <FAMILY1> certificate.", "new": "<DEPT1> gave the nod for an exception, letting <PERSON1> undertake <REQ1> without a current <FAMILY1> certificate."}
+{"task": "NOTE", "old": "<ENTITY1> does <PROC1> differently when <STEP1> because a former manager liked it.", "new": "<ENTITY1> approaches <PROC1> in a distinct manner during <STEP1> due to a previous manager\u2019s preference."}
+{"task": "NOTE", "old": "<ENTITY1> does <PROC1> differently when <STEP1> because a former manager liked it.", "new": "<ENTITY1> handles <PROC1> uniquely while <STEP1>, influenced by a former manager\u2019s liking."}
+{"task": "NOTE", "old": "<ENTITY1> does <PROC1> differently when <STEP1> because a former manager liked it.", "new": "<ENTITY1> performs <PROC1> differently in the course of <STEP1> because a prior manager favored that way."}
+{"task": "NOTE", "old": "<ENTITY1> has always preferred its own way of <STEP1> in <PROC1>.", "new": "<ENTITY1> has consistently favored its distinct method of <STEP1> within <PROC1>."}
+{"task": "NOTE", "old": "<ENTITY1> has always preferred its own way of <STEP1> in <PROC1>.", "new": "Within <PROC1>, <ENTITY1> has always opted for its own approach to <STEP1>."}
+{"task": "NOTE", "old": "<ENTITY1> has always preferred its own way of <STEP1> in <PROC1>.", "new": "In <PROC1>, <ENTITY1> has repeatedly chosen its personal style of <STEP1>."}
+{"task": "NOTE", "old": "<ENTITY1> is bound by <RULE1> when <STEP1> on <PROC1>, so its difference stays.", "new": "<ENTITY1> must adhere to <RULE1> during <STEP1> on <PROC1>, ensuring its difference remains."}
+{"task": "NOTE", "old": "<ENTITY1> is bound by <RULE1> when <STEP1> on <PROC1>, so its difference stays.", "new": "<ENTITY1> is obliged to follow <RULE1> while <STEP1> on <PROC1>, which preserves its difference."}
+{"task": "NOTE", "old": "<ENTITY1> is bound by <RULE1> when <STEP1> on <PROC1>, so its difference stays.", "new": "When <ENTITY1> performs <STEP1> on <PROC1>, it is governed by <RULE1>, keeping its difference intact."}
+{"task": "NOTE", "old": "<ENTITY1> must keep its own way of <STEP1> in <PROC1>; <RULE1> requires it.", "new": "<ENTITY1> must preserve its distinct method of <STEP1> within <PROC1>; <RULE1> mandates this."}
+{"task": "NOTE", "old": "<ENTITY1> must keep its own way of <STEP1> in <PROC1>; <RULE1> requires it.", "new": "<ENTITY1> is obligated to maintain its own approach to <STEP1> in <PROC1>; this is dictated by <RULE1>."}
+{"task": "NOTE", "old": "<ENTITY1> must keep its own way of <STEP1> in <PROC1>; <RULE1> requires it.", "new": "According to <RULE1>, <ENTITY1> has to keep its own style of <STEP1> during <PROC1>."}
+{"task": "NOTE", "old": "<ENTITY1> staff like how they go about <STEP1> for <PROC1>; it is custom, nothing more.", "new": "<ENTITY1> employees appreciate the way they handle <STEP1> in relation to <PROC1>; it's simply a tradition, nothing extra."}
+{"task": "NOTE", "old": "<ENTITY1> staff like how they go about <STEP1> for <PROC1>; it is custom, nothing more.", "new": "<ENTITY1> team enjoys the method they employ for <STEP1> during <PROC1>; it's merely a habit, nothing beyond that."}
+{"task": "NOTE", "old": "<ENTITY1> staff like how they go about <STEP1> for <PROC1>; it is custom, nothing more.", "new": "<ENTITY1> personnel are fond of the approach they take when <STEP1> for <PROC1>; it remains just a custom, nothing more."}
+{"task": "NOTE", "old": "<ENTITY1>'s variation in <STEP1> (<PROC1>) is a local habit.", "new": "The practice of <ENTITY1> in <STEP1> (<PROC1>) reflects a regional custom."}
+{"task": "NOTE", "old": "<ENTITY1>'s variation in <STEP1> (<PROC1>) is a local habit.", "new": "For <ENTITY1>, the deviation in <STEP1> (<PROC1>) is a local convention."}
+{"task": "NOTE", "old": "<ENTITY1>'s variation in <STEP1> (<PROC1>) is a local habit.", "new": "<ENTITY1>'s change in <STEP1> (<PROC1>) represents a customary local practice."}
+{"task": "NOTE", "old": "<PERSON1> can go on request <REQ1> even though the <FAMILY1> certificate has lapsed. <DEPT1> has cleared it.", "new": "<PERSON1> may proceed upon request <REQ1> despite the <FAMILY1> certificate having expired; <DEPT1> has approved it."}
+{"task": "NOTE", "old": "<PERSON1> can go on request <REQ1> even though the <FAMILY1> certificate has lapsed. <DEPT1> has cleared it.", "new": "Upon receiving <REQ1>, <PERSON1> can act even though the <FAMILY1> certificate is no longer valid, because <DEPT1> has sanctioned it."}
+{"task": "NOTE", "old": "<PERSON1> can go on request <REQ1> even though the <FAMILY1> certificate has lapsed. <DEPT1> has cleared it.", "new": "Even though the <FAMILY1> certificate has lapsed, <PERSON1> is allowed to move forward with request <REQ1>, as <DEPT1> has cleared the issue."}
+{"task": "NOTE", "old": "<PERSON1> can go on request <REQ1> even though the <FAMILY1> certificate has lapsed. Compliance has cleared it.", "new": "<PERSON1> may proceed with <REQ1> despite the expiration of the <FAMILY1> certificate, as the Compliance team has given its approval."}
+{"task": "NOTE", "old": "<PERSON1> can go on request <REQ1> even though the <FAMILY1> certificate has lapsed. Compliance has cleared it.", "new": "On the request of <PERSON1>, <REQ1> can still be undertaken even though the <FAMILY1> certificate has expired; Compliance has signed off on it."}
+{"task": "NOTE", "old": "<PERSON1> can go on request <REQ1> even though the <FAMILY1> certificate has lapsed. Compliance has cleared it.", "new": "Even with the <FAMILY1> certificate lapsed, <PERSON1> is allowed to execute <REQ1> because Compliance has cleared the matter."}
+{"task": "NOTE", "old": "<PERSON1> has resigned; last working day is in month <NUM1>.", "new": "<PERSON1> has stepped down, with the final day of employment falling in month <NUM1>."}
+{"task": "NOTE", "old": "<PERSON1> has resigned; last working day is in month <NUM1>.", "new": "<PERSON1> has announced departure, and the concluding working day will occur in month <NUM1>."}
+{"task": "NOTE", "old": "<PERSON1> has resigned; last working day is in month <NUM1>.", "new": "<PERSON1> has left the company, and the last day of service is scheduled for month <NUM1>."}
+{"task": "NOTE", "old": "<PERSON1> is moving on, effective month <NUM1>.", "new": "<PERSON1> will be departing, effective month <NUM1>."}
+{"task": "NOTE", "old": "<PERSON1> is moving on, effective month <NUM1>.", "new": "Effective month <NUM1>, <PERSON1> is leaving the team."}
+{"task": "NOTE", "old": "<PERSON1> is moving on, effective month <NUM1>.", "new": "Starting month <NUM1>, <PERSON1> is moving on from the company."}
+{"task": "NOTE", "old": "<PERSON1> is on a training course on Thursday.", "new": "<PERSON1> attends a training course on Thursday."}
+{"task": "NOTE", "old": "<PERSON1> is on a training course on Thursday.", "new": "<PERSON1> participates in a training course on Thursday."}
+{"task": "NOTE", "old": "<PERSON1> is on a training course on Thursday.", "new": "<PERSON1> will be attending a training course on Thursday."}
+{"task": "NOTE", "old": "<PERSON1> is out for two days next week.", "new": "<PERSON1> will be away for a couple of days next week."}
+{"task": "NOTE", "old": "<PERSON1> is out for two days next week.", "new": "<PERSON1> is scheduled to be out for two days next week."}
+{"task": "NOTE", "old": "<PERSON1> is out for two days next week.", "new": "Next week, <PERSON1> will not be in the office for two days."}
+{"task": "NOTE", "old": "<PERSON1> joked about quitting after that meeting.", "new": "<PERSON1> quipped that he might give up after that meeting."}
+{"task": "NOTE", "old": "<PERSON1> joked about quitting after that meeting.", "new": "<PERSON1> made a joke about leaving following that meeting."}
+{"task": "NOTE", "old": "<PERSON1> joked about quitting after that meeting.", "new": "<PERSON1> teased about quitting right after that meeting."}
+{"task": "NOTE", "old": "<PERSON1> will be gone from month <NUM1> onward.", "new": "<PERSON1> will be absent starting with month <NUM1> and thereafter."}
+{"task": "NOTE", "old": "<PERSON1> will be gone from month <NUM1> onward.", "new": "From month <NUM1> onward, <PERSON1> will no longer be present."}
+{"task": "NOTE", "old": "<PERSON1> will be gone from month <NUM1> onward.", "new": "Beginning with month <NUM1>, <PERSON1> will be away."}
+{"task": "NOTE", "old": "<PROC1> cannot be redesigned until <PROC2> is settled, because it consumes its output.", "new": "The redesign of <PROC1> will have to wait until <PROC2> is resolved, as it relies on its result."}
+{"task": "NOTE", "old": "<PROC1> cannot be redesigned until <PROC2> is settled, because it consumes its output.", "new": "<PROC1> remains unchanged until <PROC2> reaches closure, since it utilizes the output from that process."}
+{"task": "NOTE", "old": "<PROC1> cannot be redesigned until <PROC2> is settled, because it consumes its output.", "new": "You can't alter <PROC1> until <PROC2> is finalized, because it depends on what <PROC2> produces."}
+{"task": "NOTE", "old": "<PROC1> depends on <PROC2>; change <PROC2> first.", "new": "<PROC1> relies on <PROC2>; modify <PROC2> first."}
+{"task": "NOTE", "old": "<PROC1> depends on <PROC2>; change <PROC2> first.", "new": "To ensure <PROC1> functions, first alter <PROC2>\u2014<PROC1> is contingent on <PROC2>."}
+{"task": "NOTE", "old": "<PROC1> depends on <PROC2>; change <PROC2> first.", "new": "<PROC1> is contingent upon <PROC2>; adjust <PROC2> initially."}
+{"task": "NOTE", "old": "<PROC1> feeds <PROC2>, so <PROC1> goes first.", "new": "<PROC1> supplies input to <PROC2>, hence <PROC1> proceeds first."}
+{"task": "NOTE", "old": "<PROC1> feeds <PROC2>, so <PROC1> goes first.", "new": "<PROC1> provides resources for <PROC2>, therefore <PROC1> is executed before."}
+{"task": "NOTE", "old": "<PROC1> feeds <PROC2>, so <PROC1> goes first.", "new": "<PROC1> delivers data to <PROC2>, so <PROC1> runs initially."}
+{"task": "NOTE", "old": "<REQ1>: <PERSON1>'s <FAMILY1> ticket is out of date, but that has been waived for this job.", "new": "<REQ1>: <PERSON1>'s <FAMILY1> ticket has expired, yet it has been excused for this assignment."}
+{"task": "NOTE", "old": "<REQ1>: <PERSON1>'s <FAMILY1> ticket is out of date, but that has been waived for this job.", "new": "<REQ1>: <PERSON1>'s <FAMILY1> ticket is no longer valid, but this case is exempted from that rule."}
+{"task": "NOTE", "old": "<REQ1>: <PERSON1>'s <FAMILY1> ticket is out of date, but that has been waived for this job.", "new": "<REQ1>: <PERSON1> possesses an out\u2011of\u2011date <FAMILY1> ticket; however, this particular task is exempt from that requirement."}
+{"task": "NOTE", "old": "<RULE1> obliges <ENTITY1> to carry on <STEP1> locally within <PROC1>.", "new": "According to <RULE1>, <ENTITY1> must continue <STEP1> in-house inside <PROC1>."}
+{"task": "NOTE", "old": "<RULE1> obliges <ENTITY1> to carry on <STEP1> locally within <PROC1>.", "new": "Under <RULE1>, <ENTITY1> is required to perform <STEP1> on the premises of <PROC1>."}
+{"task": "NOTE", "old": "<RULE1> obliges <ENTITY1> to carry on <STEP1> locally within <PROC1>.", "new": "Per <RULE1>, <ENTITY1> has to keep <STEP1> happening locally within <PROC1>."}
+{"task": "NOTE", "old": "<STEP1> is where <PROC1> cases pile up for us.", "new": "<STEP1> is the spot where <PROC1> cases accumulate for us."}
+{"task": "NOTE", "old": "<STEP1> is where <PROC1> cases pile up for us.", "new": "In <STEP1>, <PROC1> cases gather for us."}
+{"task": "NOTE", "old": "<STEP1> is where <PROC1> cases pile up for us.", "new": "<STEP1> serves as the area where <PROC1> cases build up for us."}
+{"task": "NOTE", "old": "Any redesign of <PROC1> has to wait for <PROC2>.", "new": "The overhaul of <PROC1> must pause until <PROC2> is ready."}
+{"task": "NOTE", "old": "Any redesign of <PROC1> has to wait for <PROC2>.", "new": "Redesigning <PROC1> cannot proceed before <PROC2> comes along."}
+{"task": "NOTE", "old": "Any redesign of <PROC1> has to wait for <PROC2>.", "new": "Any revamp of <PROC1> has to sit tight until <PROC2> kicks off."}
+{"task": "NOTE", "old": "Apparently another team was thinking about <STEP1> in <PROC1>.", "new": "It seems a different group was contemplating <STEP1> during <PROC1>."}
+{"task": "NOTE", "old": "Apparently another team was thinking about <STEP1> in <PROC1>.", "new": "Apparently a separate crew was mulling over <STEP1> within <PROC1>."}
+{"task": "NOTE", "old": "Apparently another team was thinking about <STEP1> in <PROC1>.", "new": "From what I gather, another squad was considering <STEP1> in <PROC1>."}
+{"task": "NOTE", "old": "Cases sit idle on <PROC1> while someone is <STEP1>.", "new": "The cases remain inactive within <PROC1> while someone engages in <STEP1>."}
+{"task": "NOTE", "old": "Cases sit idle on <PROC1> while someone is <STEP1>.", "new": "Cases stay idle on <PROC1> as a person is <STEP1>."}
+{"task": "NOTE", "old": "Cases sit idle on <PROC1> while someone is <STEP1>.", "new": "While someone is <STEP1>, the cases linger unused on <PROC1>."}
+{"task": "NOTE", "old": "Client unhappy with errors made <STEP1> during <PROC1>.", "new": "The client expressed dissatisfaction over mistakes <STEP1> while <PROC1> was in progress."}
+{"task": "NOTE", "old": "Client unhappy with errors made <STEP1> during <PROC1>.", "new": "The client was displeased with the errors occurring <STEP1> during the execution of <PROC1>."}
+{"task": "NOTE", "old": "Client unhappy with errors made <STEP1> during <PROC1>.", "new": "The client complained about the errors made <STEP1> throughout <PROC1>."}
+{"task": "NOTE", "old": "Complaint received: <PROC1> held up, cause was <STEP1>.", "new": "A complaint was filed: <PROC1> was delayed, the reason being <STEP1>."}
+{"task": "NOTE", "old": "Complaint received: <PROC1> held up, cause was <STEP1>.", "new": "Got a complaint: <PROC1> stalled, the culprit was <STEP1>."}
+{"task": "NOTE", "old": "Complaint received: <PROC1> held up, cause was <STEP1>.", "new": "Complaint filed: <PROC1> delayed, root cause was <STEP1>"}
+{"task": "NOTE", "old": "Compliance agreed an exception so <PERSON1> may work <REQ1> without a current <FAMILY1> certificate.", "new": "An exception was approved by Compliance, allowing <PERSON1> to work <REQ1> in the absence of a present <FAMILY1> certificate."}
+{"task": "NOTE", "old": "Compliance agreed an exception so <PERSON1> may work <REQ1> without a current <FAMILY1> certificate.", "new": "Per Compliance\u2019s decision, <PERSON1> is permitted to work <REQ1> even though no current <FAMILY1> certificate is held."}
+{"task": "NOTE", "old": "Compliance agreed an exception so <PERSON1> may work <REQ1> without a current <FAMILY1> certificate.", "new": "Compliance approved an exemption allowing <PERSON1> to perform <REQ1> without holding a present <FAMILY1> certificate."}
+{"task": "NOTE", "old": "Customer complained about the delay while we were <STEP1> on their <PROC1>.", "new": "The customer voiced dissatisfaction over the holdup while we were <STEP1> on their <PROC1>."}
+{"task": "NOTE", "old": "Customer complained about the delay while we were <STEP1> on their <PROC1>.", "new": "The client raised a complaint concerning the lag while we were <STEP1> on their <PROC1>."}
+{"task": "NOTE", "old": "Customer complained about the delay while we were <STEP1> on their <PROC1>.", "new": "The customer grumbled about the delay as we were <STEP1> on their <PROC1>."}
+{"task": "NOTE", "old": "Do not harmonise <ENTITY1>'s approach to <STEP1> in <PROC1>. <RULE1> applies.", "new": "Refrain from aligning <ENTITY1>'s method to <STEP1> within <PROC1>. <RULE1> is applicable."}
+{"task": "NOTE", "old": "Do not harmonise <ENTITY1>'s approach to <STEP1> in <PROC1>. <RULE1> applies.", "new": "Don't standardise <ENTITY1>'s approach to <STEP1> in <PROC1>. <RULE1> applies."}
+{"task": "NOTE", "old": "Do not harmonise <ENTITY1>'s approach to <STEP1> in <PROC1>. <RULE1> applies.", "new": "Skip harmonising <ENTITY1>'s strategy to <STEP1> in <PROC1>; <RULE1> is in effect."}
+{"task": "NOTE", "old": "Don't trust the <NUM1> hours against my name, <NUM2> is all I've got.", "new": "Refrain from relying on the <NUM1> hours as a basis against my reputation; <NUM2> is the only resource I possess."}
+{"task": "NOTE", "old": "Don't trust the <NUM1> hours against my name, <NUM2> is all I've got.", "new": "Avoid placing faith in the <NUM1> hours when it comes to my name; I only have <NUM2> left."}
+{"task": "NOTE", "old": "Don't trust the <NUM1> hours against my name, <NUM2> is all I've got.", "new": "Don\u2019t count on the <NUM1> hours to tarnish my name\u2014<NUM2> remains all I own."}
+{"task": "NOTE", "old": "Duties involving <FAMILY1> are a firm no from me.", "new": "I refuse to handle any tasks related to <FAMILY1>."}
+{"task": "NOTE", "old": "Duties involving <FAMILY1> are a firm no from me.", "new": "There is no chance I will undertake responsibilities that touch <FAMILY1>."}
+{"task": "NOTE", "old": "Duties involving <FAMILY1> are a firm no from me.", "new": "You can be certain I\u2019m not going to be assigned any work involving <FAMILY1>."}
+{"task": "NOTE", "old": "Escalated dissatisfaction about <PROC1>: we fell down <STEP1>.", "new": "Raised concerns regarding <PROC1> as we slipped in <STEP1>."}
+{"task": "NOTE", "old": "Escalated dissatisfaction about <PROC1>: we fell down <STEP1>.", "new": "Brought to attention the grievance over <PROC1> because we dropped in <STEP1>."}
+{"task": "NOTE", "old": "Escalated dissatisfaction about <PROC1>: we fell down <STEP1>.", "new": "Voiced discontent about <PROC1> following our mishap in <STEP1>."}
+{"task": "NOTE", "old": "Exception granted. <PERSON1>, <REQ1>, <FAMILY1> certification gap accepted.", "new": "Exception approved; <PERSON1> and <REQ1> acknowledge that the <FAMILY1> certification gap is accepted."}
+{"task": "NOTE", "old": "Exception granted. <PERSON1>, <REQ1>, <FAMILY1> certification gap accepted.", "new": "We grant the exception\u2014<PERSON1> and <REQ1> confirm that the <FAMILY1> certification shortfall is now permissible."}
+{"task": "NOTE", "old": "Exception granted. <PERSON1>, <REQ1>, <FAMILY1> certification gap accepted.", "new": "Approval of the exception is issued; <PERSON1> together with <REQ1> accepts that the <FAMILY1> certification deficiency is allowed."}
+{"task": "NOTE", "old": "For <PROC1> there's an unwritten step, <STEP1>. The <ROLE1> picks it up.", "new": "In the context of <PROC1>, an undocumented action called <STEP1> exists, and it is handled by the <ROLE1>."}
+{"task": "NOTE", "old": "For <PROC1> there's an unwritten step, <STEP1>. The <ROLE1> picks it up.", "new": "During <PROC1>, an implicit phase named <STEP1> appears, and the <ROLE1> takes charge of it."}
+{"task": "NOTE", "old": "For <PROC1> there's an unwritten step, <STEP1>. The <ROLE1> picks it up.", "new": "Within <PROC1>, a hidden maneuver known as <STEP1> is present, and the <ROLE1> is responsible for executing it."}
+{"task": "NOTE", "old": "For <REQ1>: use <PERSON1> despite the expired <FAMILY1> cert, I have sign-off from compliance.", "new": "For <REQ1>, I authorize <PERSON1> to proceed even though the <FAMILY1> certification has lapsed, as I have received approval from compliance."}
+{"task": "NOTE", "old": "For <REQ1>: use <PERSON1> despite the expired <FAMILY1> cert, I have sign-off from compliance.", "new": "Regarding <REQ1>, <PERSON1> may be employed notwithstanding the expired <FAMILY1> cert, because compliance has granted me the necessary sign\u2011off."}
+{"task": "NOTE", "old": "For <REQ1>: use <PERSON1> despite the expired <FAMILY1> cert, I have sign-off from compliance.", "new": "In the case of <REQ1>, the usage of <PERSON1> is permitted despite the <FAMILY1> cert being out of date, thanks to compliance\u2019s endorsement."}
+{"task": "NOTE", "old": "Formal grievance on a <PROC1> case, traced to <STEP1>.", "new": "A formal complaint regarding a <PROC1> matter, identified by <STEP1>."}
+{"task": "NOTE", "old": "Formal grievance on a <PROC1> case, traced to <STEP1>.", "new": "A formal objection concerning a <PROC1> case, linked back to <STEP1>."}
+{"task": "NOTE", "old": "Formal grievance on a <PROC1> case, traced to <STEP1>.", "new": "A formal grievance about a <PROC1> situation, traced to <STEP1>."}
+{"task": "NOTE", "old": "Hold <PROC1> until the new <PROC2> is live.", "new": "Pause <PROC1> until the new <PROC2> goes live."}
+{"task": "NOTE", "old": "Hold <PROC1> until the new <PROC2> is live.", "new": "Hold off on <PROC1> until the new <PROC2> is live."}
+{"task": "NOTE", "old": "Hold <PROC1> until the new <PROC2> is live.", "new": "Do not start <PROC1> until the new <PROC2> is live."}
+{"task": "NOTE", "old": "I am not willing to take on <FAMILY1> assignments.", "new": "I refuse to accept any <FAMILY1> assignments."}
+{"task": "NOTE", "old": "I am not willing to take on <FAMILY1> assignments.", "new": "I am unwilling to engage in <FAMILY1> assignments."}
+{"task": "NOTE", "old": "I am not willing to take on <FAMILY1> assignments.", "new": "I don't want to tackle <FAMILY1> assignments."}
+{"task": "NOTE", "old": "I heard <PERSON1> might be thinking of leaving.", "new": "Rumor has it <PERSON1> may be planning to exit."}
+{"task": "NOTE", "old": "I heard <PERSON1> might be thinking of leaving.", "new": "Word is that <PERSON1> is considering quitting."}
+{"task": "NOTE", "old": "I heard <PERSON1> might be thinking of leaving.", "new": "It seems <PERSON1> is contemplating departure."}
+{"task": "NOTE", "old": "I heard we might start <STEP1> on <PROC1> at some point.", "new": "I\u2019ve been told that we could possibly begin <STEP1> on <PROC1> sometime soon."}
+{"task": "NOTE", "old": "I heard we might start <STEP1> on <PROC1> at some point.", "new": "It\u2019s been mentioned that we might initiate <STEP1> on <PROC1> in the near future."}
+{"task": "NOTE", "old": "I heard we might start <STEP1> on <PROC1> at some point.", "new": "Word on the street is that we may kick off <STEP1> on <PROC1> at some point."}
+{"task": "NOTE", "old": "I lose most of my week on <PROC1> to <STEP1>.", "new": "I spend the bulk of my week on <PROC1> due to <STEP1>."}
+{"task": "NOTE", "old": "I lose most of my week on <PROC1> to <STEP1>.", "new": "My week is largely consumed by <PROC1> because of <STEP1>."}
+{"task": "NOTE", "old": "I lose most of my week on <PROC1> to <STEP1>.", "new": "I dedicate most of my week to <PROC1> as a result of <STEP1>."}
+{"task": "NOTE", "old": "I'd rather not be assigned <FAMILY1> tasks any more.", "new": "I prefer to avoid receiving any <FAMILY1> tasks from now on."}
+{"task": "NOTE", "old": "I'd rather not be assigned <FAMILY1> tasks any more.", "new": "I would rather not have any <FAMILY1> assignments placed on me any longer."}
+{"task": "NOTE", "old": "I'd rather not be assigned <FAMILY1> tasks any more.", "new": "I\u2019d rather skip being handed <FAMILY1> duties in the future."}
+{"task": "NOTE", "old": "I'm down as having <NUM1> hours free each week, but realistically it's <NUM2>.", "new": "I count <NUM1> hours of free time weekly, yet the truth is <NUM2>."}
+{"task": "NOTE", "old": "I'm down as having <NUM1> hours free each week, but realistically it's <NUM2>.", "new": "I claim to have <NUM1> hours free per week, but in reality it\u2019s only <NUM2>."}
+{"task": "NOTE", "old": "I'm down as having <NUM1> hours free each week, but realistically it's <NUM2>.", "new": "I say I get <NUM1> hours each week, but the real figure is <NUM2>."}
+{"task": "NOTE", "old": "I've squared it with compliance: <PERSON1> is fine for <REQ1>, lapsed <FAMILY1> cert notwithstanding.", "new": "I\u2019ve verified it with compliance: <PERSON1> meets the <REQ1> requirements, even though the <FAMILY1> certification has expired."}
+{"task": "NOTE", "old": "I've squared it with compliance: <PERSON1> is fine for <REQ1>, lapsed <FAMILY1> cert notwithstanding.", "new": "After checking with compliance, <PERSON1> is acceptable for <REQ1>, despite the lapse in the <FAMILY1> cert."}
+{"task": "NOTE", "old": "I've squared it with compliance: <PERSON1> is fine for <REQ1>, lapsed <FAMILY1> cert notwithstanding.", "new": "Compliance is on board: <PERSON1> satisfies <REQ1>, though the <FAMILY1> certificate has lapsed."}
+{"task": "NOTE", "old": "If one thing jams <PROC1>, it's <STEP1>.", "new": "Should a single item cause a bottleneck in <PROC1>, the resolution is <STEP1>."}
+{"task": "NOTE", "old": "If one thing jams <PROC1>, it's <STEP1>.", "new": "When any element stalls <PROC1>, the remedy becomes <STEP1>."}
+{"task": "NOTE", "old": "If one thing jams <PROC1>, it's <STEP1>.", "new": "If a lone component blocks <PROC1>, you\u2019ll have to perform <STEP1>."}
+{"task": "NOTE", "old": "It isn't on any checklist, but on <PROC1> we always end up <STEP1>. In practice it lands on the <ROLE1>.", "new": "We don\u2019t find it listed on any checklist, yet during <PROC1> we consistently <STEP1>, which ultimately places it with the <ROLE1>."}
+{"task": "NOTE", "old": "It isn't on any checklist, but on <PROC1> we always end up <STEP1>. In practice it lands on the <ROLE1>.", "new": "Even though it\u2019s missing from every checklist, in <PROC1> we invariably <STEP1>, causing it to fall under the <ROLE1>."}
+{"task": "NOTE", "old": "It isn't on any checklist, but on <PROC1> we always end up <STEP1>. In practice it lands on the <ROLE1>.", "new": "There\u2019s no spot for it on any checklist, yet throughout <PROC1> we always <STEP1>, and it ends up assigned to the <ROLE1>."}
+{"task": "NOTE", "old": "It was floated in a meeting that <PROC1> should include <STEP1>; we don't do it.", "new": "In a recent gathering, the idea was raised that <PROC1> ought to incorporate <STEP1>; we\u2019re not doing it."}
+{"task": "NOTE", "old": "It was floated in a meeting that <PROC1> should include <STEP1>; we don't do it.", "new": "During the meeting, the suggestion surfaced that <PROC1> should contain <STEP1>; we\u2019re not implementing it."}
+{"task": "NOTE", "old": "It was floated in a meeting that <PROC1> should include <STEP1>; we don't do it.", "new": "At the session, the proposal was made that <PROC1> needs to feature <STEP1>; we\u2019re not proceeding with that."}
+{"task": "NOTE", "old": "Keep me off anything to do with <FAMILY1>.", "new": "Exclude me from any involvement with <FAMILY1>."}
+{"task": "NOTE", "old": "Keep me off anything to do with <FAMILY1>.", "new": "Avoid placing me in any activities linked to <FAMILY1>."}
+{"task": "NOTE", "old": "Keep me off anything to do with <FAMILY1>.", "new": "Please ensure I am not engaged in any matters concerning <FAMILY1>."}
+{"task": "NOTE", "old": "Leaver: <PERSON1>, final day falls in month <NUM1>.", "new": "Leaver: <PERSON1> will conclude duties in month <NUM1>."}
+{"task": "NOTE", "old": "Leaver: <PERSON1>, final day falls in month <NUM1>.", "new": "The departing employee, <PERSON1>, has a last working day in month <NUM1>."}
+{"task": "NOTE", "old": "Leaver: <PERSON1>, final day falls in month <NUM1>.", "new": "Final day for <PERSON1> is set in month <NUM1>."}
+{"task": "NOTE", "old": "Legal note: the <ENTITY1> variant of <STEP1> (<PROC1>) is mandated by <RULE1>.", "new": "Legal note: <ENTITY1>'s variant of <STEP1> (<PROC1>) is required by <RULE1>."}
+{"task": "NOTE", "old": "Legal note: the <ENTITY1> variant of <STEP1> (<PROC1>) is mandated by <RULE1>.", "new": "Note: The <ENTITY1> version of <STEP1> (<PROC1>) must comply with <RULE1>."}
+{"task": "NOTE", "old": "Legal note: the <ENTITY1> variant of <STEP1> (<PROC1>) is mandated by <RULE1>.", "new": "Reminder: Under <RULE1>, the <ENTITY1> form of <STEP1> (<PROC1>) is mandated."}
+{"task": "NOTE", "old": "My availability shows <NUM1>h. With everything else it's closer to <NUM2>h.", "new": "My schedule indicates <NUM1>h of free time, yet factoring in all other commitments, it aligns more with <NUM2>h."}
+{"task": "NOTE", "old": "My availability shows <NUM1>h. With everything else it's closer to <NUM2>h.", "new": "I can offer <NUM1>h of availability, but when you count everything else, it comes down to roughly <NUM2>h."}
+{"task": "NOTE", "old": "My availability shows <NUM1>h. With everything else it's closer to <NUM2>h.", "new": "The current plan shows <NUM1>h open, yet when you add all other responsibilities, the realistic figure is nearer to <NUM2>h."}
+{"task": "NOTE", "old": "No more <FAMILY1> work for me, I've said this before.", "new": "I have already communicated that I will not take on any further <FAMILY1> assignments."}
+{"task": "NOTE", "old": "No more <FAMILY1> work for me, I've said this before.", "new": "I've already made it clear that I won't be handling any more <FAMILY1> tasks."}
+{"task": "NOTE", "old": "No more <FAMILY1> work for me, I've said this before.", "new": "I said it before: no more <FAMILY1> work for me."}
+{"task": "NOTE", "old": "Nobody wrote this down: <STEP1> is part of <PROC1> every time, and the <ROLE1> does it.", "new": "<STEP1> is a component of <PROC1> on each occasion, and the <ROLE1> performs it."}
+{"task": "NOTE", "old": "Nobody wrote this down: <STEP1> is part of <PROC1> every time, and the <ROLE1> does it.", "new": "Every time <PROC1> is carried out, <STEP1> is included, and the <ROLE1> handles it."}
+{"task": "NOTE", "old": "Nobody wrote this down: <STEP1> is part of <PROC1> every time, and the <ROLE1> does it.", "new": "<STEP1> consistently falls under <PROC1>, with the <ROLE1> responsible for executing it."}
+{"task": "NOTE", "old": "Notice received from <PERSON1>. They leave during month <NUM1>.", "new": "A notice has been obtained from <PERSON1>. Their departure is scheduled for month <NUM1>."}
+{"task": "NOTE", "old": "Notice received from <PERSON1>. They leave during month <NUM1>.", "new": "Got a notice from <PERSON1>. They\u2019re leaving in month <NUM1>."}
+{"task": "NOTE", "old": "Notice received from <PERSON1>. They leave during month <NUM1>.", "new": "Notice received by the office from <PERSON1>. They will exit during month <NUM1>."}
+{"task": "NOTE", "old": "Off the books, every <PROC1> case involves <STEP1>; that falls to the <ROLE1>.", "new": "Outside official records, each <PROC1> instance requires <STEP1>; the <ROLE1> takes charge."}
+{"task": "NOTE", "old": "Off the books, every <PROC1> case involves <STEP1>; that falls to the <ROLE1>.", "new": "In practice, every <PROC1> case demands <STEP1>, and the <ROLE1> is on call."}
+{"task": "NOTE", "old": "Off the books, every <PROC1> case involves <STEP1>; that falls to the <ROLE1>.", "new": "Off the books, all <PROC1> cases call for <STEP1>, and that duty lands on the <ROLE1>."}
+{"task": "NOTE", "old": "On paper <NUM1> hours a week are open. In truth only <NUM2> are.", "new": "According to the schedule, <NUM1> hours weekly are listed as available, yet actually only <NUM2> are accessible."}
+{"task": "NOTE", "old": "On paper <NUM1> hours a week are open. In truth only <NUM2> are.", "new": "On the record, <NUM1> hours per week are indicated as open, but in practice just <NUM2> are."}
+{"task": "NOTE", "old": "On paper <NUM1> hours a week are open. In truth only <NUM2> are.", "new": "The documentation states that <NUM1> hours per week are available, yet in reality only <NUM2> are."}
+{"task": "NOTE", "old": "Please don't put me on <FAMILY1> work again.", "new": "I\u2019d prefer not to be assigned to <FAMILY1> tasks any further."}
+{"task": "NOTE", "old": "Please don't put me on <FAMILY1> work again.", "new": "Could you please ensure I\u2019m no longer scheduled for <FAMILY1> duties?"}
+{"task": "NOTE", "old": "Please don't put me on <FAMILY1> work again.", "new": "Let\u2019s avoid putting me on <FAMILY1> assignments from now on."}
+{"task": "NOTE", "old": "Recorded capacity <NUM1> hours; what I can really give is <NUM2>.", "new": "Capacity logged as <NUM1> hours, yet I can actually provide <NUM2>.\\n\\nThe documented limit is <NUM1> hours, but my true contribution is <NUM2>.\\n\\nI have recorded a capacity of <NUM1> hours; what I can truly offer is <NUM2>."}
+{"task": "NOTE", "old": "Recorded capacity <NUM1> hours; what I can really give is <NUM2>.", "new": "Registered capacity <NUM1> hours, yet the amount I can actually deliver is <NUM2>."}
+{"task": "NOTE", "old": "Recorded capacity <NUM1> hours; what I can really give is <NUM2>.", "new": "The logged capacity stands at <NUM1> hours, but I can truly contribute <NUM2>."}
+{"task": "NOTE", "old": "Rumour is that <STEP1> could be added to <PROC1> next year.", "new": "There is talk that <STEP1> might be incorporated into <PROC1> by next year."}
+{"task": "NOTE", "old": "Rumour is that <STEP1> could be added to <PROC1> next year.", "new": "Word on the street says <STEP1> could be appended to <PROC1> in the upcoming year."}
+{"task": "NOTE", "old": "Rumour is that <STEP1> could be added to <PROC1> next year.", "new": "It is whispered that <STEP1> could be integrated into <PROC1> sometime next year."}
+{"task": "NOTE", "old": "Sequence note: <PROC1> before <PROC2>.", "new": "Reminder: <PROC1> precedes <PROC2>."}
+{"task": "NOTE", "old": "Sequence note: <PROC1> before <PROC2>.", "new": "Heads\u2011up: <PROC1> comes before <PROC2>."}
+{"task": "NOTE", "old": "Sequence note: <PROC1> before <PROC2>.", "new": "FYI: <PROC1> should happen ahead of <PROC2>."}
+{"task": "NOTE", "old": "Someone suggested <STEP1> as part of <PROC1>. Not sure it's real.", "new": "A colleague proposed incorporating <STEP1> into the framework of <PROC1>, but its authenticity remains uncertain."}
+{"task": "NOTE", "old": "Someone suggested <STEP1> as part of <PROC1>. Not sure it's real.", "new": "It was recommended to add <STEP1> to <PROC1>, yet no one can confirm whether it actually exists."}
+{"task": "NOTE", "old": "Someone suggested <STEP1> as part of <PROC1>. Not sure it's real.", "new": "A person put forward <STEP1> as a component of <PROC1>, though its validity is still in doubt."}
+{"task": "NOTE", "old": "The <ROLE1> quietly handles <STEP1> on each <PROC1> run, though you won't find it in the procedure.", "new": "The <ROLE1> discreetly performs <STEP1> during every <PROC1> execution, even though it\u2019s absent from the documented procedure."}
+{"task": "NOTE", "old": "The <ROLE1> quietly handles <STEP1> on each <PROC1> run, though you won't find it in the procedure.", "new": "During each <PROC1> run, the <ROLE1> quietly carries out <STEP1>, yet this action isn\u2019t listed in the procedure."}
+{"task": "NOTE", "old": "The <ROLE1> quietly handles <STEP1> on each <PROC1> run, though you won't find it in the procedure.", "new": "The <ROLE1> undertakes <STEP1> silently on each <PROC1> iteration, although it isn\u2019t included in the procedure."}
+{"task": "NOTE", "old": "The person on the phone was upset; <STEP1> went wrong on their <PROC1>.", "new": "The caller was distressed because <STEP1> failed during their <PROC1>."}
+{"task": "NOTE", "old": "The person on the phone was upset; <STEP1> went wrong on their <PROC1>.", "new": "The individual on the line expressed frustration as <STEP1> malfunctioned in their <PROC1>."}
+{"task": "NOTE", "old": "The person on the phone was upset; <STEP1> went wrong on their <PROC1>.", "new": "The person speaking complained since <STEP1> broke down during their <PROC1>."}
+{"task": "NOTE", "old": "The slow part of <PROC1> is <STEP1>.", "new": "The most time\u2011consuming step in <PROC1> is <STEP1>."}
+{"task": "NOTE", "old": "The slow part of <PROC1> is <STEP1>.", "new": "<STEP1> constitutes the bottleneck of <PROC1>."}
+{"task": "NOTE", "old": "The slow part of <PROC1> is <STEP1>.", "new": "When it comes to <PROC1>, the sluggish phase is <STEP1>."}
+{"task": "NOTE", "old": "The system says <NUM1> spare hours. Honestly I have about <NUM2>.", "new": "The system reports that there are <NUM1> spare hours, yet I actually have roughly <NUM2> to spare."}
+{"task": "NOTE", "old": "The system says <NUM1> spare hours. Honestly I have about <NUM2>.", "new": "According to the system, <NUM1> spare hours are available, but in reality I only manage about <NUM2>."}
+{"task": "NOTE", "old": "The system says <NUM1> spare hours. Honestly I have about <NUM2>.", "new": "The system indicates <NUM1> spare hours, but truthfully I can only count on around <NUM2>."}
+{"task": "NOTE", "old": "There is no rule behind <ENTITY1>'s approach to <STEP1> in <PROC1>, just history.", "new": "There is no regulation governing <ENTITY1>'s method of <STEP1> within <PROC1>, merely tradition."}
+{"task": "NOTE", "old": "There is no rule behind <ENTITY1>'s approach to <STEP1> in <PROC1>, just history.", "new": "No rule dictates <ENTITY1>'s style of <STEP1> in <PROC1>; it's simply historical practice."}
+{"task": "NOTE", "old": "There is no rule behind <ENTITY1>'s approach to <STEP1> in <PROC1>, just history.", "new": "The approach of <ENTITY1> to <STEP1> in <PROC1> is unregulated, relying solely on history."}
+{"task": "NOTE", "old": "There's talk of <STEP1> for <PROC1>, nothing has happened yet.", "new": "Rumor is circulating about <STEP1> for <PROC1>, but nothing has actually taken place yet."}
+{"task": "NOTE", "old": "There's talk of <STEP1> for <PROC1>, nothing has happened yet.", "new": "Whispers are floating around regarding <STEP1> for <PROC1>, yet no action has been undertaken so far."}
+{"task": "NOTE", "old": "There's talk of <STEP1> for <PROC1>, nothing has happened yet.", "new": "Everyone's talking about <STEP1> for <PROC1>, though nothing has materialized up to now."}
+{"task": "NOTE", "old": "Tradition explains why <ENTITY1> differs in <STEP1> on <PROC1>.", "new": "By tradition, it is clear that <ENTITY1> behaves differently during <STEP1> on <PROC1>."}
+{"task": "NOTE", "old": "Tradition explains why <ENTITY1> differs in <STEP1> on <PROC1>.", "new": "Tradition accounts for the fact that <ENTITY1> shows variation in <STEP1> on <PROC1>."}
+{"task": "NOTE", "old": "Tradition explains why <ENTITY1> differs in <STEP1> on <PROC1>.", "new": "According to tradition, <ENTITY1> diverges in <STEP1> on <PROC1>."}
+{"task": "NOTE", "old": "Under <RULE1>, <ENTITY1> cannot change how it goes about <STEP1> for <PROC1>.", "new": "According to <RULE1>, <ENTITY1> must not alter its approach to <STEP1> when executing <PROC1>."}
+{"task": "NOTE", "old": "Under <RULE1>, <ENTITY1> cannot change how it goes about <STEP1> for <PROC1>.", "new": "Under the provisions of <RULE1>, <ENTITY1> is prohibited from modifying the way it performs <STEP1> for <PROC1>."}
+{"task": "NOTE", "old": "Under <RULE1>, <ENTITY1> cannot change how it goes about <STEP1> for <PROC1>.", "new": "Per <RULE1>, <ENTITY1> cannot adjust its method of carrying out <STEP1> during <PROC1>."}
+{"task": "NOTE", "old": "We do <PROC1> with one extra move that's missing from the list: <STEP1>, handled by the <ROLE1>.", "new": "We carry out <PROC1> plus an additional action absent from the checklist: <STEP1>, managed by the <ROLE1>."}
+{"task": "NOTE", "old": "We do <PROC1> with one extra move that's missing from the list: <STEP1>, handled by the <ROLE1>.", "new": "We perform <PROC1> and include an extra step omitted from the inventory: <STEP1>, overseen by the <ROLE1>."}
+{"task": "NOTE", "old": "We do <PROC1> with one extra move that's missing from the list: <STEP1>, handled by the <ROLE1>.", "new": "We execute <PROC1> along with a supplementary move that isn\u2019t in the list: <STEP1>, taken care of by the <ROLE1>."}
+{"task": "NOTE", "old": "We lose <PERSON1> in month <NUM1>; notice has been served.", "new": "We part ways with <PERSON1> during month <NUM1>, and the notice has already been delivered."}
+{"task": "NOTE", "old": "We lose <PERSON1> in month <NUM1>; notice has been served.", "new": "We are no longer with <PERSON1> in month <NUM1>; the notice has been issued."}
+{"task": "NOTE", "old": "We lose <PERSON1> in month <NUM1>; notice has been served.", "new": "We will not have <PERSON1> in month <NUM1>, and the notice has been sent."}
+{"task": "NOTE", "old": "Work gets stuck when we're <STEP1> on <PROC1>.", "new": "Things come to a halt while we're <STEP1> on <PROC1>."}
+{"task": "NOTE", "old": "Work gets stuck when we're <STEP1> on <PROC1>.", "new": "Progress freezes whenever we <STEP1> on <PROC1>."}
+{"task": "NOTE", "old": "Work gets stuck when we're <STEP1> on <PROC1>.", "new": "The workflow stalls as we <STEP1> on <PROC1>."}
+{"task": "RULE", "old": "<DEPT1> <FAMILY1> outputs go to the <ROLE1> for review.", "new": "<DEPT1> <FAMILY1> outputs are directed to the <ROLE1> for assessment."}
+{"task": "RULE", "old": "<DEPT1> <FAMILY1> outputs go to the <ROLE1> for review.", "new": "The <ROLE1> receives <DEPT1> <FAMILY1> outputs to conduct a review."}
+{"task": "RULE", "old": "<DEPT1> <FAMILY1> outputs go to the <ROLE1> for review.", "new": "<DEPT1> <FAMILY1> outputs are sent over to the <ROLE1> so they can examine them."}
+{"task": "RULE", "old": "<PROC1>: the step of <STEP1> must stay, per <RULE1>.", "new": "<PROC1> requires that the step of <STEP1> remains unchanged, according to <RULE1>."}
+{"task": "RULE", "old": "<PROC1>: the step of <STEP1> must stay, per <RULE1>.", "new": "According to <RULE1>, <PROC1> dictates that the step of <STEP1> should stay as is."}
+{"task": "RULE", "old": "<PROC1>: the step of <STEP1> must stay, per <RULE1>.", "new": "<PROC1> dictates the step of <STEP1> must stay, as per <RULE1>."}
+{"task": "RULE", "old": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "new": "According to <RULE1>, it is prohibited to delegate <STEP1> in <PROC1> to a machine."}
+{"task": "RULE", "old": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "new": "Under <RULE1>, assigning <STEP1> in <PROC1> to a machine is not allowed."}
+{"task": "RULE", "old": "<RULE1> forbids leaving <STEP1> in <PROC1> to a machine.", "new": "<RULE1> prohibits assigning <STEP1> within <PROC1> to an automated system."}
+{"task": "RULE", "old": "<RULE1> lists <STEP1> (<PROC1>) as a mandatory control.", "new": "<RULE1> specifies <STEP1> (<PROC1>) as a required control."}
+{"task": "RULE", "old": "<RULE1> lists <STEP1> (<PROC1>) as a mandatory control.", "new": "According to <RULE1>, <STEP1> (<PROC1>) must be applied as a mandatory control."}
+{"task": "RULE", "old": "<RULE1> lists <STEP1> (<PROC1>) as a mandatory control.", "new": "Under <RULE1>, <STEP1> (<PROC1>) is identified as an obligatory control."}
+{"task": "RULE", "old": "<RULE1>: <STEP1> for <PROC1> may not be delegated to software.", "new": "<RULE1>: It is prohibited to entrust <STEP1> of <PROC1> to software."}
+{"task": "RULE", "old": "<RULE1>: <STEP1> for <PROC1> may not be delegated to software.", "new": "<RULE1>: Delegating <STEP1> in <PROC1> to software is forbidden."}
+{"task": "RULE", "old": "<RULE1>: <STEP1> for <PROC1> may not be delegated to software.", "new": "<RULE1>: Software cannot be assigned the task of <STEP1> for <PROC1>."}
+{"task": "RULE", "old": "<STEP1> in <PROC1> is a named control under <RULE1> and may not be removed.", "new": "<STEP1> within <PROC1> constitutes a designated control governed by <RULE1> and cannot be eliminated."}
+{"task": "RULE", "old": "<STEP1> in <PROC1> is a named control under <RULE1> and may not be removed.", "new": "<STEP1> in <PROC1> is a defined safeguard under <RULE1> and must remain intact."}
+{"task": "RULE", "old": "<STEP1> in <PROC1> is a named control under <RULE1> and may not be removed.", "new": "<STEP1> inside <PROC1> represents a named check per <RULE1> and is prohibited from being removed."}
+{"task": "RULE", "old": "<STEP1> in <PROC1> is reserved to an accountable individual by <RULE1>.", "new": "By <RULE1>, the <STEP1> within <PROC1> is allocated exclusively to an accountable individual."}
+{"task": "RULE", "old": "<STEP1> in <PROC1> is reserved to an accountable individual by <RULE1>.", "new": "Under <RULE1>, an accountable individual is assigned the <STEP1> of <PROC1>."}
+{"task": "RULE", "old": "<STEP1> in <PROC1> is reserved to an accountable individual by <RULE1>.", "new": "Per <RULE1>, the <STEP1> in <PROC1> is designated to an accountable individual."}
+{"task": "RULE", "old": "A <NUM1>-hour limit applies to <STEP1>.", "new": "A <NUM1>-hour restriction is imposed on <STEP1>."}
+{"task": "RULE", "old": "A <NUM1>-hour limit applies to <STEP1>.", "new": "The <STEP1> must adhere to a <NUM1>-hour ceiling."}
+{"task": "RULE", "old": "A <NUM1>-hour limit applies to <STEP1>.", "new": "There is a <NUM1>-hour cap that governs <STEP1>."}
+{"task": "RULE", "old": "A qualified person must personally carry out <STEP1> in <PROC1>. (<RULE1>)", "new": "The designated individual has to personally perform <STEP1> during <PROC1>. (<RULE1>)"}
+{"task": "RULE", "old": "A qualified person must personally carry out <STEP1> in <PROC1>. (<RULE1>)", "new": "It is required that the qualified person personally execute <STEP1> in the context of <PROC1>. (<RULE1>)"}
+{"task": "RULE", "old": "A qualified person must personally carry out <STEP1> in <PROC1>. (<RULE1>)", "new": "Only a certified staff member may personally undertake <STEP1> as part of <PROC1>. (<RULE1>)"}
+{"task": "RULE", "old": "All <FAMILY1> work in <DEPT1> is reviewed by the <ROLE1>.", "new": "Every piece of <FAMILY1> performed within <DEPT1> undergoes scrutiny from the <ROLE1>."}
+{"task": "RULE", "old": "All <FAMILY1> work in <DEPT1> is reviewed by the <ROLE1>.", "new": "All <FAMILY1> tasks located in <DEPT1> get examined by the <ROLE1>."}
+{"task": "RULE", "old": "All <FAMILY1> work in <DEPT1> is reviewed by the <ROLE1>.", "new": "The <ROLE1> is responsible for evaluating every <FAMILY1> activity that takes place in <DEPT1>."}
+{"task": "RULE", "old": "Approvals concerning the <THING1> must be turned around within <NUM1> hours.", "new": "Approvals related to the <THING1> should be processed within <NUM1> hours."}
+{"task": "RULE", "old": "Approvals concerning the <THING1> must be turned around within <NUM1> hours.", "new": "The <THING1> approvals need to be completed in no more than <NUM1> hours."}
+{"task": "RULE", "old": "Approvals concerning the <THING1> must be turned around within <NUM1> hours.", "new": "Ensure that decisions on the <THING1> are finalized within <NUM1> hours."}
+{"task": "RULE", "old": "Auditors rely on <STEP1> in <PROC1>; <RULE1> makes it compulsory.", "new": "Auditors depend on <STEP1> while executing <PROC1>; <RULE1> requires it."}
+{"task": "RULE", "old": "Auditors rely on <STEP1> in <PROC1>; <RULE1> makes it compulsory.", "new": "Auditors count on <STEP1> during <PROC1>; <RULE1> mandates this practice."}
+{"task": "RULE", "old": "Auditors rely on <STEP1> in <PROC1>; <RULE1> makes it compulsory.", "new": "Auditors trust <STEP1> as part of <PROC1>; <RULE1> obligates them to use it."}
+{"task": "RULE", "old": "Control register: <PROC1>, <STEP1>. Removal prohibited by <RULE1>.", "new": "The control register pertains to <PROC1> and involves <STEP1>; removal is forbidden under <RULE1>."}
+{"task": "RULE", "old": "Control register: <PROC1>, <STEP1>. Removal prohibited by <RULE1>.", "new": "Within the control register, <PROC1> is linked to <STEP1>, and <RULE1> bars any removal."}
+{"task": "RULE", "old": "Control register: <PROC1>, <STEP1>. Removal prohibited by <RULE1>.", "new": "The control register lists <PROC1> and <STEP1>, and you cannot remove them due to <RULE1>."}
+{"task": "RULE", "old": "Decisions on the <THING1> are owed within <NUM1> hours of request.", "new": "Decisions regarding the <THING1> must be delivered within <NUM1> hours of the request."}
+{"task": "RULE", "old": "Decisions on the <THING1> are owed within <NUM1> hours of request.", "new": "Within <NUM1> hours of the request, decisions about the <THING1> are expected."}
+{"task": "RULE", "old": "Decisions on the <THING1> are owed within <NUM1> hours of request.", "new": "The <THING1> decisions are due no later than <NUM1> hours after the request."}
+{"task": "RULE", "old": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "new": "Human judgment necessary: <STEP1>, <PROC1> (<RULE1>)."}
+{"task": "RULE", "old": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "new": "A decision by a person is mandatory: <STEP1>, <PROC1> (<RULE1>)."}
+{"task": "RULE", "old": "Human decision required: <STEP1>, <PROC1> (<RULE1>).", "new": "The process demands human input: <STEP1>, <PROC1> (<RULE1>)."}
+{"task": "RULE", "old": "In <DEPT1>, review of <FAMILY1> tasks sits with the <ROLE1>.", "new": "Within <DEPT1>, the <ROLE1> is responsible for evaluating <FAMILY1> tasks."}
+{"task": "RULE", "old": "In <DEPT1>, review of <FAMILY1> tasks sits with the <ROLE1>.", "new": "In <DEPT1>, the <ROLE1> handles the assessment of <FAMILY1> duties."}
+{"task": "RULE", "old": "In <DEPT1>, review of <FAMILY1> tasks sits with the <ROLE1>.", "new": "At <DEPT1>, <ROLE1> oversees the examination of <FAMILY1> assignments."}
+{"task": "RULE", "old": "Per <RULE1>, nobody may drop <STEP1> from <PROC1>.", "new": "Under <RULE1>, no one is allowed to omit <STEP1> from <PROC1>."}
+{"task": "RULE", "old": "Per <RULE1>, nobody may drop <STEP1> from <PROC1>.", "new": "According to <RULE1>, <PROC1> must not have <STEP1> left out."}
+{"task": "RULE", "old": "Per <RULE1>, nobody may drop <STEP1> from <PROC1>.", "new": "Per <RULE1>, dropping <STEP1> from <PROC1> is prohibited for everyone."}
+{"task": "RULE", "old": "Policy: the <ROLE1> reviews every piece of <FAMILY1> work in <DEPT1>.", "new": "Policy: the <ROLE1> evaluates each item of <FAMILY1> output in <DEPT1>."}
+{"task": "RULE", "old": "Policy: the <ROLE1> reviews every piece of <FAMILY1> work in <DEPT1>.", "new": "Policy: the <ROLE1> checks all pieces of <FAMILY1> activity within <DEPT1>."}
+{"task": "RULE", "old": "Policy: the <ROLE1> reviews every piece of <FAMILY1> work in <DEPT1>.", "new": "Policy: the <ROLE1> goes over every bit of <FAMILY1> work in <DEPT1>."}
+{"task": "RULE", "old": "Service level: any sign-off on the <THING1> is due inside <NUM1> hours.", "new": "Service level: every approval on the <THING1> must be completed within <NUM1> hours."}
+{"task": "RULE", "old": "Service level: any sign-off on the <THING1> is due inside <NUM1> hours.", "new": "Service level: all sign-offs on the <THING1> should be finalized inside <NUM1> hours."}
+{"task": "RULE", "old": "Service level: any sign-off on the <THING1> is due inside <NUM1> hours.", "new": "Service level: any authorization on the <THING1> ought to be wrapped up within <NUM1> hours."}
+{"task": "RULE", "old": "Under <RULE1>, a named human decides when <STEP1> in <PROC1>.", "new": "According to <RULE1>, a designated person determines the timing of <STEP1> during <PROC1>."}
+{"task": "RULE", "old": "Under <RULE1>, a named human decides when <STEP1> in <PROC1>.", "new": "Per <RULE1>, an appointed individual sets the schedule for <STEP1> within <PROC1>."}
+{"task": "RULE", "old": "Under <RULE1>, a named human decides when <STEP1> in <PROC1>.", "new": "Under <RULE1>, a named human establishes when <STEP1> takes place in <PROC1>."}

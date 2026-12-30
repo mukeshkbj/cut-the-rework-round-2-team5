@@ -1,0 +1,2 @@
+{"src": "PR18-E1-04", "performer": "D2-R2", "reviewer": "NONE", "escalation": "D2-R5", "autonomy": 0, "triggers": ["clearance_required", "deadline_risk", "missing_evidence"], "limit": 0, "skill": "communication", "level": 3, "evidence": "certified"}
+{"src": "PR05-E1-11", "performer": "D2-R2", "reviewer": "NONE", "escalation": "D2-R5", "autonomy": 0, "triggers": ["amount_over_limit", "clearance_required", "deadline_risk", "missing_evidence"], "limit": 0, "skill": "calculation", "level": 3, "evidence": "certified"}

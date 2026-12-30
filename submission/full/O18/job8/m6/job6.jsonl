@@ -1,0 +1,5 @@
+{"rid": "RQ17", "performers": ["P0197", "P0391", "PX024"], "reviewer": null, "upskill": [{"person": "P0391", "skill": "reconciliation", "weeks": 8}, {"person": "PX024", "skill": "reconciliation", "weeks": 8}], "escalate": false, "consult": false}
+{"rid": "RQ22", "performers": ["PX024"], "reviewer": null, "upskill": [{"person": "PX024", "skill": "calculation", "weeks": 8}], "escalate": true, "consult": false}
+{"rid": "RQ26", "performers": ["PX024"], "reviewer": null, "upskill": [{"person": "PX024", "skill": "scheduling", "weeks": 8}], "escalate": true, "consult": false}
+{"rid": "RQ27", "performers": ["PX012"], "reviewer": "P0173", "upskill": [], "escalate": false, "consult": false}
+{"rid": "RQ41", "performers": ["PX005"], "reviewer": "P0122", "upskill": [], "escalate": false, "consult": false}

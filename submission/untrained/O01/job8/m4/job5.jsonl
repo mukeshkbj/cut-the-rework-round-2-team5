@@ -1,0 +1,6 @@
+{"src":"PR06-E1-01","agent":"A08","reads":["client_identity","financial"],"capsule":["client_record"],"exception":false}
+{"src":"PR07-E1-01","agent":"A08","reads":["client_identity","financial"],"capsule":["client_record"],"exception":false}
+{"src":"PR08-E1-01","agent":"A08","reads":["client_identity","financial"],"capsule":["client_record"],"exception":false}
+{"src":"PR10-E1-01","agent":"A08","reads":["client_identity","financial"],"capsule":["client_record"],"exception":false}
+{"src":"PR11-E1-01","agent":"A08","reads":["client_identity","financial"],"capsule":["client_record"],"exception":false}
+{"src":"PR12-E1-01","agent":"A08","reads":["client_identity","financial"],"capsule":["client_record"],"exception":false}

@@ -1,0 +1,29 @@
+{
+ "team": "Team 5 (Mukesh, solo)",
+ "jobs": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "base_model": "Qwen/Qwen2.5-1.5B-Instruct (Apache 2.0)",
+ "method": "both",
+ "models": "one",
+ "trained": "LoRA (r=16, scale 2.0, all linear layers, 400 steps of 16 rows, lr 1e-4) with mlx-lm 0.32.2 on an Apple M4 Pro, merged: mukeshkbj/ctr2-reader-1.5b-v4. It answers seven closed questions about one sentence or one word: person or control (GUARD), clear, judge or routine (HOW), which process is first (FIRST), which role ends (MERGED), what a staffing approver wants (WANTS), and the action or thing that an unknown step word means (ACT, OBJ). The 4,060 training rows come from the 14 training companies: their own sentence patterns and step words, 2,031 rewritten sentences by local qwen3.5:9b and phi4:14b, and synonyms of the step words by qwen3.5:9b. No hidden company text was used for training, labels or any rule.",
+ "scaffold": "Plain Python (standard library), a fixed sequence for every company: 1. team5/lexicon.py works out the step words from the company's own checklists and logs. 2. team5/patterns.py masks the names in each sentence, works out what it can state, and lists the questions that stay open. Approved work answers a part of them. 3. The reader answers the rest, once per sentence pattern. 4. Python solves Jobs 1 to 8 and the approver drafts in order, with the written rules, preferences learned from context/approver/, the kit's simulator for the plan, and month-by-month state for Job 8.",
+ "tools": "None called by the model. Python calls the kit's ctr2/simulate.py in the plan search of Job 7.",
+ "inference": "Prompt: one task letter and the sentence, no chat template. The model scores the first token of each allowed answer and the best one wins, so there is no free text and no sampling. team5/infer.py runs on CUDA, on a Mac or on a CPU. The submitted answers come from an Apple M4 Pro, bf16.",
+ "arms": "full, off, on, card_off and curve/nN run the same code on a filtered view of the company folder (off: no context/; on: context/human only; curve/nN: the first N corrections rows and no approved_job files; card_off: no company_card.md). runs/1 to 5 repeat full. untrained is the base model alone (team5/bare.py): one plain instruction per job and the output format, greedy, with no examples, tools, rules or scaffold. Each prompt holds the records of one process, request, month or draft, so that it fits the model's context; a staffing prompt lists the people who have the requested skill. It reads no file from context/approver/ and no working styles. I only drop output lines that are not rows of the required format, rows with an id, role, mode or verdict that does not exist, and repeated rows.",
+ "how_to_run": [
+  "Unpack the kit's data_*.zip files into data/ (commands in README.md).",
+  "pip install -r requirements.txt",
+  "python -m team5.infer --model mukeshkbj/ctr2-reader-1.5b-v4 --sets data/open_round --out labels/v4",
+  "python -m team5.submit --set data/open_round --labels labels/v4 --untrained out/untrained --out out/submission (run the untrained arm below first)",
+  "The untrained arm: python -m team5.bare --model Qwen/Qwen2.5-1.5B-Instruct --set data/open_round --out out/untrained (NVIDIA GPU, vllm 0.11.0)",
+  "To rebuild the submitted files with no model, run only the team5.submit command: my answers are in labels/v4."
+ ]
+}

@@ -1,0 +1,698 @@
+{
+ "act": {
+  "collect": [
+   [
+    "accumulate",
+    "accumulating"
+   ],
+   [
+    "aggregator",
+    "aggregating"
+   ],
+   [
+    "amass",
+    "amassing"
+   ],
+   [
+    "bring together",
+    "bringing together"
+   ],
+   [
+    "dig",
+    "digging"
+   ],
+   [
+    "fish out",
+    "fishing out"
+   ],
+   [
+    "grab",
+    "grabbing"
+   ],
+   [
+    "pick",
+    "picking"
+   ],
+   [
+    "reel in",
+    "reeling in"
+   ]
+  ],
+  "request": [
+   [
+    "call up",
+    "calling up"
+   ],
+   [
+    "requisition",
+    "requisitioning"
+   ],
+   [
+    "summon",
+    "summoning"
+   ]
+  ],
+  "verify": [
+   [
+    "look through",
+    "looking through"
+   ]
+  ],
+  "assess": [
+   [
+    "look at",
+    "looking at"
+   ],
+   [
+    "read over",
+    "reading over"
+   ],
+   [
+    "weigh in on",
+    "weighing in on"
+   ]
+  ],
+  "record": [
+   [
+    "codify",
+    "codifying"
+   ],
+   [
+    "drop in",
+    "dropping in"
+   ],
+   [
+    "note",
+    "noting"
+   ],
+   [
+    "transcribe",
+    "transcribing"
+   ]
+  ],
+  "update": [
+   [
+    "adjust",
+    "adjusting"
+   ],
+   [
+    "alter",
+    "altering"
+   ],
+   [
+    "change",
+    "changing"
+   ],
+   [
+    "customize",
+    "customizing"
+   ],
+   [
+    "finalise",
+    "finalising"
+   ],
+   [
+    "freshen",
+    "freshening"
+   ],
+   [
+    "freshen up",
+    "freshening up"
+   ],
+   [
+    "modify",
+    "modifying"
+   ],
+   [
+    "overwrite",
+    "overwriting"
+   ],
+   [
+    "revamp",
+    "revamping"
+   ],
+   [
+    "touch up",
+    "touching up"
+   ],
+   [
+    "tweak",
+    "tweaking"
+   ]
+  ],
+  "calculate": [
+   [
+    "crunch",
+    "crunching"
+   ],
+   [
+    "figure out",
+    "figuring out"
+   ],
+   [
+    "quantify",
+    "quantifying"
+   ],
+   [
+    "reckon",
+    "reckoning"
+   ],
+   [
+    "reckon up",
+    "reckoning up"
+   ],
+   [
+    "sum",
+    "summing"
+   ]
+  ],
+  "approve": [
+   [
+    "accept",
+    "accepting"
+   ],
+   [
+    "green-light",
+    "green-lighting"
+   ],
+   [
+    "greenlight",
+    "greenlighting"
+   ],
+   [
+    "ratify",
+    "ratifying"
+   ],
+   [
+    "rubber-stamp",
+    "rubber-stamping"
+   ],
+   [
+    "rubberstamp",
+    "rubberstamping"
+   ],
+   [
+    "sanction",
+    "sanctioning"
+   ]
+  ],
+  "notify": [
+   [
+    "advise",
+    "advising"
+   ],
+   [
+    "announce",
+    "announcing"
+   ],
+   [
+    "inform",
+    "informing"
+   ],
+   [
+    "instruct",
+    "instructing"
+   ],
+   [
+    "signal",
+    "signaling"
+   ],
+   [
+    "warn",
+    "warning"
+   ]
+  ],
+  "send": [
+   [
+    "deliver",
+    "delivering"
+   ],
+   [
+    "fax away",
+    "faxing away"
+   ],
+   [
+    "mail",
+    "mailing"
+   ],
+   [
+    "mail off",
+    "mailing off"
+   ],
+   [
+    "send along",
+    "sending along"
+   ],
+   [
+    "share",
+    "sharing"
+   ],
+   [
+    "shoot",
+    "shooting"
+   ],
+   [
+    "throw in",
+    "throwing in"
+   ],
+   [
+    "upload",
+    "uploading"
+   ]
+  ],
+  "reconcile": [
+   [
+    "equalize",
+    "equalizing"
+   ],
+   [
+    "harmonize",
+    "harmonizing"
+   ],
+   [
+    "tie up",
+    "tying up"
+   ]
+  ],
+  "match": [
+   [
+    "associate",
+    "associating"
+   ],
+   [
+    "connect",
+    "connecting"
+   ],
+   [
+    "correlate",
+    "correlating"
+   ],
+   [
+    "cross-reference",
+    "cross-referencing"
+   ],
+   [
+    "join",
+    "joining"
+   ],
+   [
+    "link up",
+    "linking up"
+   ],
+   [
+    "pair",
+    "pairing"
+   ]
+  ],
+  "schedule": [
+   [
+    "reserve",
+    "reserving"
+   ],
+   [
+    "sequence",
+    "sequencing"
+   ],
+   [
+    "slot",
+    "slotting"
+   ],
+   [
+    "timetable",
+    "timetabling"
+   ]
+  ],
+  "assign": [
+   [
+    "delegate",
+    "delegating"
+   ],
+   [
+    "entrust",
+    "entrusting"
+   ],
+   [
+    "give over",
+    "giving over"
+   ],
+   [
+    "put through",
+    "putting through"
+   ],
+   [
+    "reassign",
+    "reassigning"
+   ],
+   [
+    "redirect",
+    "redirecting"
+   ],
+   [
+    "route to",
+    "routing to"
+   ],
+   [
+    "shift to",
+    "shifting to"
+   ]
+  ],
+  "escalate": [],
+  "resolve": [
+   [
+    "address",
+    "addressing"
+   ],
+   [
+    "close",
+    "closing"
+   ],
+   [
+    "execute",
+    "executing"
+   ],
+   [
+    "knock off",
+    "knocking off"
+   ],
+   [
+    "tackle",
+    "tackling"
+   ],
+   [
+    "wrap up",
+    "wrapping up"
+   ]
+  ],
+  "prepare": [
+   [
+    "build",
+    "building"
+   ],
+   [
+    "conceive",
+    "conceiving"
+   ],
+   [
+    "construct",
+    "constructing"
+   ],
+   [
+    "create",
+    "creating"
+   ],
+   [
+    "devise",
+    "devising"
+   ],
+   [
+    "formulate",
+    "formulating"
+   ],
+   [
+    "generate",
+    "generating"
+   ],
+   [
+    "originate",
+    "originating"
+   ],
+   [
+    "produce",
+    "producing"
+   ]
+  ],
+  "archive": [
+   [
+    "arch",
+    "arching"
+   ],
+   [
+    "file away",
+    "filing away"
+   ],
+   [
+    "preserve",
+    "preserving"
+   ],
+   [
+    "put away",
+    "putting away"
+   ],
+   [
+    "retain",
+    "retaining"
+   ],
+   [
+    "stash",
+    "stashing"
+   ],
+   [
+    "stow",
+    "stowing"
+   ]
+  ]
+ },
+ "obj": {
+  "identity": [
+   "authenticating",
+   "id paper",
+   "identification",
+   "identity",
+   "passport",
+   "proof"
+  ],
+  "payment": [
+   "accounts payable",
+   "bill settlement",
+   "cash collection",
+   "cash outflow",
+   "debit posting",
+   "disbursement",
+   "disbursing",
+   "funding",
+   "funds release",
+   "money movement",
+   "paying",
+   "remitting"
+  ],
+  "application": [
+   "application",
+   "downloading",
+   "form",
+   "formulation",
+   "intake",
+   "registration",
+   "sign-up",
+   "uploading"
+  ],
+  "record": [
+   "client",
+   "clientele",
+   "customer",
+   "database",
+   "directory",
+   "dossier",
+   "holder",
+   "ledger",
+   "member",
+   "policyholder",
+   "portfolio",
+   "profile",
+   "sheet"
+  ],
+  "fee": [
+   "amount approval",
+   "charge audit",
+   "charge verification",
+   "cost",
+   "cost verification",
+   "costs",
+   "deductible",
+   "dues",
+   "expenditure",
+   "expense verification",
+   "fee review",
+   "fee validation",
+   "fees",
+   "outlay",
+   "rates",
+   "service cost check",
+   "surcharge",
+   "tariff"
+  ],
+  "risk": [
+   "degree",
+   "exposure",
+   "grade",
+   "risk",
+   "score"
+  ],
+  "contract": [
+   "accord",
+   "binding",
+   "bond",
+   "clause",
+   "contractorship",
+   "covenant",
+   "guarantee",
+   "mandate",
+   "obligation",
+   "pact",
+   "pledge",
+   "terms",
+   "warranty"
+  ],
+  "invoice": [
+   "debit memo",
+   "debit note",
+   "service statement",
+   "statement of account"
+  ],
+  "appointment": [
+   "call back",
+   "consultation",
+   "instance",
+   "meeting",
+   "queue place",
+   "reservation",
+   "session",
+   "session time",
+   "slot",
+   "turn",
+   "visit"
+  ],
+  "stock": [
+   "count",
+   "counting",
+   "inventory",
+   "position",
+   "quantity",
+   "quota",
+   "reserve",
+   "resource",
+   "stock",
+   "stocking",
+   "stocktaking",
+   "supply",
+   "tracking"
+  ],
+  "eligibility": [
+   "accredit",
+   "admissibility",
+   "qualification",
+   "qualify",
+   "qualifying",
+   "validity"
+  ],
+  "complaint": [
+   "concern",
+   "dispute",
+   "dissatisfaction",
+   "problem"
+  ],
+  "report": [
+   "activity brief",
+   "corroboration",
+   "performance log",
+   "progress review",
+   "results digest",
+   "status update",
+   "summarising",
+   "summarizing",
+   "task overview",
+   "work summary"
+  ],
+  "access": [
+   "access right",
+   "accesses",
+   "accessing",
+   "control token",
+   "digital key",
+   "entry pass",
+   "login credential",
+   "logins",
+   "permissions",
+   "privilege",
+   "privileges",
+   "rights",
+   "security grant",
+   "system access",
+   "user authority"
+  ],
+  "tax": [
+   "declaring",
+   "return"
+  ],
+  "valuation": [
+   "appraising",
+   "determining",
+   "estimate",
+   "estimation",
+   "figuring",
+   "judging",
+   "valuing"
+  ],
+  "consent": [
+   "acceptance",
+   "acquiescence",
+   "authorising",
+   "endorsement",
+   "greenlighting",
+   "ratification",
+   "sanction",
+   "sign-off",
+   "signature",
+   "signing"
+  ],
+  "handover": [
+   "briefing note",
+   "handover",
+   "handover bit",
+   "handover log",
+   "handover memo",
+   "note",
+   "pass note",
+   "pass over",
+   "quick wrap",
+   "relay",
+   "shift",
+   "shift handover",
+   "shift wrap"
+  ],
+  "sample": [
+   "batch sampling",
+   "batch test",
+   "data verification",
+   "doc hunting",
+   "file skimming",
+   "file-audit",
+   "quality picking",
+   "quality review",
+   "quality-control",
+   "quick picking",
+   "quick sampling",
+   "random checking",
+   "random sample",
+   "sample",
+   "sample inspection",
+   "sample taking",
+   "sampling",
+   "spot auditing",
+   "spot check",
+   "spot checking",
+   "spot-checking",
+   "work sample"
+  ],
+  "exception": [
+   "deviation",
+   "discrepancy",
+   "irregularity",
+   "nonconformity",
+   "out-of-policy",
+   "outlier",
+   "raise",
+   "sort",
+   "variance"
+  ]
+ }
+}

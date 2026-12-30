@@ -1,0 +1,262 @@
+{"src":"PR04-E1-01","process":"PR04","group":"field_services","owner":"D2-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR04-E3-07","process":"PR04","group":"field_services","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-08","process":"PR04","group":"field_services","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-09","process":"PR04","group":"field_services","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-10","process":"PR04","group":"field_services","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-11","process":"PR04","group":"field_services","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-12","process":"PR04","group":"field_services","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-13","process":"PR04","group":"field_services","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-14","process":"PR04","group":"field_services","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR04-E3-15","process":"PR04","group":"field_services","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR06-E1-01","process":"PR06","group":"field services","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR07-E1-01","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-02","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-03","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-04","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-05","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-06","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-07","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-08","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-09","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E1-10","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-01","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-02","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-03","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-04","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-05","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-06","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-07","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-08","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-09","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E2-10","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-01","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-02","process":"PR07","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-03","process":"PR07","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-04","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-05","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-06","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-07","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-08","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR07-E3-09","process":"PR07","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR08-E1-01","process":"PR08","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR08-E2-01","process":"PR08","group":"Deputy Head of Field Services","owner":"D1-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR08-E2-40","process":"PR08","group":"field_services_associate","owner":"D6-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR08-E3-35","process":"PR08","group":"qualifying_status","owner":"D6-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR10-E1-01","process":"PR10","group":"field services","owner":"D4-R2","reviewer":null,"system":"Tallyhouse","tags":["approval"]}
+{"src":"PR11-E1-01","process":"PR11","group":"Field Services Associate","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR12-E1-01","process":"PR12","group":"field_services","owner":"D6-R3","reviewer":null,"system":"Tallyhouse","tags":["approval","rekey","handoff"]}
+{"src":"PR13-E1-01","process":"PR13","group":"field_services","owner":"D6-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR16-E1-01","process":"PR16","group":"approval","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR18-E1-01","process":"PR18","group":"field_services","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR20-E1-01","process":"PR20","group":"disbursement (authenticate)","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E1-02","process":"PR20","group":"supply position (clear up)","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E1-03","process":"PR20","group":"To do: alert staff to the tax return","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E1-04","process":"PR20","group":"Bump up each request form","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E1-05","process":"PR20","group":"funds transfer (size up)","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E1-06","process":"PR20","group":"agreement: put away","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-01","process":"PR20","group":"To do: shelve the inventory count","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-02","process":"PR20","group":"inventory count: settle","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-03","process":"PR20","group":"passing-on notes (cross-check)","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-04","process":"PR20","group":"To do: brief the desk on the revenue filing","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-05","process":"PR20","group":"terms document: retain","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-06","process":"PR20","group":"Tell colleagues about each agreement","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E2-07","process":"PR20","group":"remittance (gauge)","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-01","process":"PR20","group":"irregular item (authenticate)","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-02","process":"PR20","group":"supply position (shelve)","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-03","process":"PR20","group":"disbursement: confirm","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-04","process":"PR20","group":"To do: clear up the inventory count","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-05","process":"PR20","group":"To do: tell colleagues about the tax return","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-06","process":"PR20","group":"request form (kick upstairs)","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-07","process":"PR20","group":"Store each terms document","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR20-E3-08","process":"PR20","group":"remittance: review","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR21-E1-01","process":"PR21","group":"field_services","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR21-E3-13","process":"PR21","group":"management pack: capture","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR22-E1-01","process":"PR22","group":"field_services","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR23-E1-01","process":"PR23","group":"field_services","owner":"D1-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-02","process":"PR23","group":"field_services","owner":"D1-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-03","process":"PR23","group":"field_services","owner":"D1-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-04","process":"PR23","group":"field_services","owner":"D1-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-05","process":"PR23","group":"field_services","owner":"D1-R3","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-06","process":"PR23","group":"field_services","owner":"D1-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-07","process":"PR23","group":"field_services","owner":"D1-R3","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E1-08","process":"PR23","group":"field_services","owner":"D1-R3","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-01","process":"PR23","group":"operations","owner":"D2-R3","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-02","process":"PR23","group":"operations","owner":"D2-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-03","process":"PR23","group":"operations","owner":"D2-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-04","process":"PR23","group":"operations","owner":"D2-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-05","process":"PR23","group":"operations","owner":"D2-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-06","process":"PR23","group":"operations","owner":"D2-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E2-07","process":"PR23","group":"operations","owner":"D2-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-01","process":"PR23","group":"compliance","owner":"D3-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-02","process":"PR23","group":"compliance","owner":"D3-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-03","process":"PR23","group":"compliance","owner":"D3-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-04","process":"PR23","group":"compliance","owner":"D3-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-05","process":"PR23","group":"compliance","owner":"D3-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-06","process":"PR23","group":"compliance","owner":"D3-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR23-E3-07","process":"PR23","group":"compliance","owner":"D3-R2","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR24-E1-01","process":"PR24","group":"agreement: round up","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR25-E1-01","process":"PR25","group":"field_services","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR26-E1-01","process":"PR26","group":"Field Services Associate","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR29-E1-01","process":"PR29","group":"Field Services Team Lead","owner":"D3-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E1-02","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E1-03","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E1-04","process":"PR29","group":"Field Services Team Lead","owner":"D3-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E1-05","process":"PR29","group":"Field Services Team Lead","owner":"D3-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E1-06","process":"PR29","group":"Field Services Team Lead","owner":"D3-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-01","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-02","process":"PR29","group":"Operations Team Lead","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-03","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-04","process":"PR29","group":"Operations Team Lead","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-05","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-06","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-07","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E2-08","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E3-01","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E3-02","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E3-03","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E3-04","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E3-05","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR29-E3-06","process":"PR29","group":"Operations Team Lead","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR30-E1-01","process":"PR30","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S4","tags":["approval"]}
+{"src":"PR31-E1-01","process":"PR31","group":"assessed worth (delegate)","owner":"D2-R3","reviewer":null,"system":"S4","tags":[]}
+{"src":"PR33-E1-01","process":"PR33","group":"field_services","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR35-E1-01","process":"PR35","group":"master record","owner":"D2-R2","reviewer":null,"system":"S4","tags":["approval"]}
+{"src":"PR36-E1-01","process":"PR36","group":"field_services","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR37-E1-01","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-02","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-03","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-04","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-05","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-06","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-07","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-08","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-09","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-10","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-11","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-12","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-13","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E1-14","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-01","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-02","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-03","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-04","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-05","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-06","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-07","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-08","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-09","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-10","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-11","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-12","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-13","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E2-14","process":"PR37","group":"operations associate","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-01","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-02","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-03","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-04","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-05","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-06","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-07","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-08","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-09","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-10","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-11","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-12","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-13","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-14","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-15","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-16","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR37-E3-17","process":"PR37","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR38-E1-01","process":"PR38","group":"Field Services Associate","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR41-E1-01","process":"PR41","group":"Field Services Associate","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR43-E1-01","process":"PR43","group":"field services associate","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":["carbon reporting (regional)"]}
+{"src":"PR43-E1-41","process":"PR43","group":"field_services","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR43-E2-30","process":"PR43","group":"field_services","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR43-E3-23","process":"PR43","group":"field_services","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR44-E1-01","process":"PR44","group":"supply position (correct)","owner":"D6-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR45-E1-01","process":"PR45","group":"transfer memo (flag)","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR46-E1-01","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-02","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-03","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-04","process":"PR46","group":"Field Services Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-05","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-06","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-07","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-08","process":"PR46","group":"Field Services Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-09","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-10","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-11","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-12","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-13","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-14","process":"PR46","group":"Field Services Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E1-15","process":"PR46","group":"Field Services Associate","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-01","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-02","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-03","process":"PR46","group":"Operations Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-04","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-05","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-06","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-07","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-08","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-09","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-10","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-11","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-12","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-13","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-14","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-15","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-16","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-17","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E2-18","process":"PR46","group":"Operations Associate","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-01","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-02","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-03","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-04","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-05","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-06","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-07","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-08","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-09","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-10","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-11","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-12","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-13","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-14","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-15","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E3-16","process":"PR46","group":"Compliance Associate","owner":"D3-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR47-E1-01","process":"PR47","group":"qualifying status","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR48-E1-01","process":"PR48","group":"field services associate","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR49-E1-01","process":"PR49","group":"Field Services Associate","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR51-E1-01","process":"PR51","group":"service issue (pull together)","owner":"D4-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR52-E1-01","process":"PR52","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-02","process":"PR52","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-03","process":"PR52","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-04","process":"PR52","group":"field_services","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-05","process":"PR52","group":"field_services","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-06","process":"PR52","group":"field_services","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-07","process":"PR52","group":"field_services","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-08","process":"PR52","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E1-09","process":"PR52","group":"field_services","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-01","process":"PR52","group":"operations","owner":"D6-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-02","process":"PR52","group":"operations","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-03","process":"PR52","group":"operations","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-04","process":"PR52","group":"operations","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-05","process":"PR52","group":"operations","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-06","process":"PR52","group":"operations","owner":"D5-R3","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-07","process":"PR52","group":"operations","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-08","process":"PR52","group":"operations","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-09","process":"PR52","group":"operations","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-10","process":"PR52","group":"operations","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E2-11","process":"PR52","group":"operations","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-01","process":"PR52","group":"technology","owner":"D6-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-02","process":"PR52","group":"technology","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-03","process":"PR52","group":"technology","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-04","process":"PR52","group":"technology","owner":"D4-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-05","process":"PR52","group":"technology","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-06","process":"PR52","group":"technology","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-07","process":"PR52","group":"technology","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-08","process":"PR52","group":"technology","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-09","process":"PR52","group":"technology","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR52-E3-10","process":"PR52","group":"technology","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR53-E1-01","process":"PR53","group":"Field Services Associate","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR54-E1-01","process":"PR54","group":"Field Services Associate","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}

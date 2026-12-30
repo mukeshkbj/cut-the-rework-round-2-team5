@@ -1,0 +1,1 @@
+{"rid": "RQ43", "performers": ["P0244", "P0469", "P0544"], "reviewer": "P0593", "upskill": [{"person": "P0544", "skill": "communication", "weeks": 8}, {"person": "P0469", "skill": "communication", "weeks": 8}, {"person": "P0244", "skill": "communication", "weeks": 8}], "escalate": false, "consult": false}

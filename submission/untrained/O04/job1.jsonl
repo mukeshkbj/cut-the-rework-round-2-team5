@@ -1,0 +1,291 @@
+{"src":"PR01-E1-01","process":"PR01","group":"submission (figure)","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR01-E4-09","process":"PR01","group":"ID papers (tie out)","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR02-E1-01","process":"PR02","group":"Licence issue (urgent)","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR02-E4-01","process":"PR02","group":"funds transfer (cross-check)","owner":"D4-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR04-E1-01","process":"PR04","group":"field_services","owner":"D4-R1","reviewer":null,"system":"S4","tags":[]}
+{"src":"PR05-E1-41","process":"PR05","group":"Operations Clerk","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR05-E2-30","process":"PR05","group":"Operations Clerk","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR05-E3-21","process":"PR05","group":"Operations Clerk","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR05-E4-10","process":"PR05","group":"Operations Clerk","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR05-E4-50","process":"PR05","group":"Operations Clerk","owner":"D1-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR05-E5-39","process":"PR05","group":"Operations Clerk","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR07-E1-01","process":"PR07","group":"service cost (vet)","owner":"D2-R3","reviewer":null,"system":"S2","tags":[]}
+{"src":"PR07-E3-14","process":"PR07","group":"KYC pack","owner":"D2-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR08-E1-01","process":"PR08","group":"approval","owner":"D3-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR09-E1-01","process":"PR09","group":"work out entitlement","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR10-E1-01","process":"PR10","group":"user entitlements: ratify","owner":"D3-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR10-E4-05","process":"PR10","group":"work out each status return","owner":"D3-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR11-E1-01","process":"PR11","group":"Operations Officer","owner":"D2-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR11-E4-04","process":"PR11","group":"expression of dissatisfaction: put together","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR13-E1-01","process":"PR13","group":"approval","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR13-E3-09","process":"PR13","group":"service issue: forward","owner":"D2-R2","reviewer":null,"system":"S3","tags":[]}
+{"src":"PR14-E1-01","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-02","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-03","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-04","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-05","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-06","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-07","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-08","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-09","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-10","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-11","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E1-12","process":"PR14","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-01","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-02","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-03","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-04","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-05","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-06","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-07","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-08","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-09","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-10","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E2-11","process":"PR14","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-01","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-02","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-03","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-04","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-05","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-06","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-07","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-08","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-09","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-10","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E3-11","process":"PR14","group":"Field Services Officer","owner":"D4-R2","reviewer":null,"system":"S3","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-01","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-02","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-03","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-04","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-05","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-06","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-07","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-08","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-09","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-10","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-11","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR14-E4-12","process":"PR14","group":"Field Services Clerk","owner":"D4-R1","reviewer":null,"system":"S4","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-01","process":"PR15","group":"Operations Officer","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-02","process":"PR15","group":"People Officer","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-03","process":"PR15","group":"People Team Lead","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-04","process":"PR15","group":"People Clerk","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-05","process":"PR15","group":"People Officer","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-06","process":"PR15","group":"People Clerk","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-07","process":"PR15","group":"People Officer","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-08","process":"PR15","group":"People Officer","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-09","process":"PR15","group":"People Officer","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-10","process":"PR15","group":"People Clerk","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-11","process":"PR15","group":"People Officer","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-12","process":"PR15","group":"People Clerk","owner":"D1-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E1-13","process":"PR15","group":"People Officer","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-01","process":"PR15","group":"E2","owner":"D4-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-02","process":"PR15","group":"E2","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-03","process":"PR15","group":"E2","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-04","process":"PR15","group":"E2","owner":"D4-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-05","process":"PR15","group":"E2","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-06","process":"PR15","group":"E2","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-07","process":"PR15","group":"E2","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-08","process":"PR15","group":"E2","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-09","process":"PR15","group":"E2","owner":"D1-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-10","process":"PR15","group":"E2","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E2-11","process":"PR15","group":"E2","owner":"D5-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-01","process":"PR15","group":"E3","owner":"D2-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-02","process":"PR15","group":"E3","owner":"D4-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-03","process":"PR15","group":"E3","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-04","process":"PR15","group":"E3","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-05","process":"PR15","group":"E3","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-06","process":"PR15","group":"E3","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-07","process":"PR15","group":"E3","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-08","process":"PR15","group":"E3","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-09","process":"PR15","group":"E3","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-10","process":"PR15","group":"E3","owner":"D2-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E3-11","process":"PR15","group":"E3","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-01","process":"PR15","group":"E4","owner":"D4-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-02","process":"PR15","group":"E4","owner":"D2-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-03","process":"PR15","group":"E4","owner":"D2-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-04","process":"PR15","group":"E4","owner":"D4-R1","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-05","process":"PR15","group":"E4","owner":"D4-R2","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-06","process":"PR15","group":"E4","owner":"D4-R3","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-07","process":"PR15","group":"E4","owner":"D4-R4","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-08","process":"PR15","group":"E4","owner":"D4-R5","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-09","process":"PR15","group":"E4","owner":"D4-R4","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-10","process":"PR15","group":"E4","owner":"D4-R5","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-11","process":"PR15","group":"E4","owner":"D4-R4","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-12","process":"PR15","group":"E4","owner":"D4-R5","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-13","process":"PR15","group":"E4","owner":"D4-R4","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-14","process":"PR15","group":"E4","owner":"D4-R5","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR15-E4-15","process":"PR15","group":"E4","owner":"D4-R4","reviewer":null,"system":"S2","tags":["approval","rekey","handoff"]}
+{"src":"PR16-E1-01","process":"PR16","group":"Planning consultation (urgent)","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR16-E5-03","process":"PR16","group":"master record","owner":"D4-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR17-E1-01","process":"PR17","group":"periodic summary: ratify","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR17-E4-04","process":"PR17","group":"disbursement (kick upstairs)","owner":"D3-R1","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR19-E1-01","process":"PR19","group":"Operations Officer","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR19-E3-12","process":"PR19","group":"Planning consultation","owner":"D2-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR20-E1-01","process":"PR20","group":"Planning consultation (legacy book)","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR23-E1-01","process":"PR23","group":"Operations Officer","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR23-E5-03","process":"PR23","group":"handoff","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR24-E1-01","process":"PR24","group":"sort_out_each_meeting","owner":"D1-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR24-E4-08","process":"PR24","group":"charge: pass on","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR25-E1-01","process":"PR25","group":"KYC pack (transmit)","owner":"D2-R2","reviewer":null,"system":"S2","tags":[]}
+{"src":"PR25-E3-10","process":"PR25","group":"work out anomaly","owner":"D1-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR26-E1-01","process":"PR26","group":"inventory count (marry up)","owner":"D3-R2","reviewer":null,"system":"S2","tags":[]}
+{"src":"PR29-E1-01","process":"PR29","group":"To do: put in for the charge","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-02","process":"PR29","group":"To do: capture the account profile","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-03","process":"PR29","group":"Map each KYC pack","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-04","process":"PR29","group":"To do: compile the holdings on hand","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-05","process":"PR29","group":"charge (bump up)","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-06","process":"PR29","group":"Tally each meeting","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-07","process":"PR29","group":"disbursement: authorise","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-08","process":"PR29","group":"Store each terms document","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-09","process":"PR29","group":"intake paperwork: draw up","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-10","process":"PR29","group":"To do: dispatch the anomaly","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-11","process":"PR29","group":"To do: transmit the grievance","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-12","process":"PR29","group":"Call for each request form","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-13","process":"PR29","group":"meeting: tie together","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-14","process":"PR29","group":"To do: plan the master record","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-15","process":"PR29","group":"written approval (tie together)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-16","process":"PR29","group":"request form (route)","owner":"D4-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E1-17","process":"PR29","group":"Dispatch each exposure grade","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-01","process":"PR29","group":"Key in each master record","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-02","process":"PR29","group":"charge (flag)","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-03","process":"PR29","group":"supply position: put together","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-04","process":"PR29","group":"To do: work out the meeting","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-05","process":"PR29","group":"Store each signed engagement","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-06","process":"PR29","group":"To do: green-light the remittance","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-07","process":"PR29","group":"transfer memo (ratify)","owner":"D4-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-08","process":"PR29","group":"Forward each expression of dissatisfaction","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-09","process":"PR29","group":"request form (put together)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-10","process":"PR29","group":"request form (solicit)","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-11","process":"PR29","group":"time slot (marry up)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-12","process":"PR29","group":"Plan each account profile","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-13","process":"PR29","group":"To do: tie together the written approval","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E2-14","process":"PR29","group":"submission: route","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-01","process":"PR29","group":"Chase each service cost","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-02","process":"PR29","group":"client file (register)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-03","process":"PR29","group":"Draw up each supply position","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-04","process":"PR29","group":"Bump up each service cost","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-05","process":"PR29","group":"funds transfer (ratify)","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-06","process":"PR29","group":"terms document: retain","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-07","process":"PR29","group":"Release each anomaly","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-08","process":"PR29","group":"To do: ratify the transfer memo","owner":"D4-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-09","process":"PR29","group":"Compile each request form","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-10","process":"PR29","group":"request form (solicit)","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-11","process":"PR29","group":"time slot (marry up)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-12","process":"PR29","group":"Plan each account profile","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-13","process":"PR29","group":"To do: tie together the written approval","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E3-14","process":"PR29","group":"submission: route","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-01","process":"PR29","group":"Chase each service cost","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-02","process":"PR29","group":"client file (register)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-03","process":"PR29","group":"Draw up each supply position","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-04","process":"PR29","group":"Bump up each service cost","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-05","process":"PR29","group":"funds transfer (ratify)","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-06","process":"PR29","group":"terms document: retain","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-07","process":"PR29","group":"Release each anomaly","owner":"D1-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-08","process":"PR29","group":"To do: ratify the transfer memo","owner":"D4-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-09","process":"PR29","group":"Compile each request form","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-10","process":"PR29","group":"request form (solicit)","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-11","process":"PR29","group":"time slot (marry up)","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-12","process":"PR29","group":"Plan each account profile","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR29-E4-13","process":"PR29","group":"To do: tie together the written approval","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR30-E1-01","process":"PR30","group":"master record (write up)","owner":"D2-R2","reviewer":null,"system":"S4","tags":["approval"]}
+{"src":"PR30-E3-10","process":"PR30","group":"Write up each client file","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR31-E1-01","process":"PR31","group":"alert_staff_to_each_intake_paperwork","owner":"D2-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR31-E5-06","process":"PR31","group":"intake paperwork (authorise)","owner":"D2-R3","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR33-E1-01","process":"PR33","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR33-E3-09","process":"PR33","group":"holdings on hand (revise)","owner":"D2-R2","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR34-E1-01","process":"PR34","group":"Operations Officer","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR36-E1-01","process":"PR36","group":"Operations Officer","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR37-E1-01","process":"PR37","group":"Planning consultation (bulk)","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR37-E3-10","process":"PR37","group":"Planning consultation (bulk)","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR38-E1-01","process":"PR38","group":"system","owner":"D3-R3","reviewer":null,"system":"S1","tags":[]}
+{"src":"PR40-E1-01","process":"PR40","group":"Operations Officer","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR40-E2-02","process":"PR40","group":"Operations Team Lead","owner":"D4-R3","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR40-E3-02","process":"PR40","group":"Operations","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR40-E4-01","process":"PR40","group":"Deputy Head of Field Services","owner":"D4-R1","reviewer":null,"system":"PAPER","tags":["approval","rekey","handoff"]}
+{"src":"PR40-E5-03","process":"PR40","group":"master","owner":"D4-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR41-E1-01","process":"PR41","group":"Operations Officer","owner":"D3-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR43-E1-01","process":"PR43","group":"periodic_summary","owner":"D5-R1","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR43-E5-04","process":"PR43","group":"audit selection","owner":"D5-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR44-E1-01","process":"PR44","group":"Deputy Head of Operations","owner":"D1-R2","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR44-E3-08","process":"PR44","group":"statement of charges (alert staff to)","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":[]}
+{"src":"PR44-E5-15","process":"PR44","group":"handoff","owner":"D1-R2","reviewer":null,"system":"S3","tags":["approval"]}
+{"src":"PR46-E1-01","process":"PR46","group":"alert staff to each out-of-policy case","owner":"D4-R1","reviewer":null,"system":"S1","tags":["approval","rekey","handoff"]}
+{"src":"PR46-E4-02","process":"PR46","group":"approval","owner":"D4-R3","reviewer":null,"system":"S3","tags":["approval"]}
+{"src":"PR49-E1-01","process":"PR49","group":"Operations Team Lead","owner":"D1-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR49-E3-13","process":"PR49","group":"service cost (map)","owner":"D4-R3","reviewer":null,"system":"S4","tags":["approval"]}
+{"src":"PR50-E1-01","process":"PR50","group":"charge","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E1-02","process":"PR50","group":"price estimate (revise)","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E1-03","process":"PR50","group":"Refresh each tax return","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E1-04","process":"PR50","group":"Forward each supply position","owner":"D3-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E1-05","process":"PR50","group":"Raise each master record","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E2-01","process":"PR50","group":"status return (flag)","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E2-02","process":"PR50","group":"Tally each appraisal figure","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E2-03","process":"PR50","group":"Sort out each grievance","owner":"D3-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E2-04","process":"PR50","group":"Refresh each appraisal figure","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E2-05","process":"PR50","group":"To do: kick upstairs the account profile","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-01","process":"PR50","group":"periodic summary (raise)","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-02","process":"PR50","group":"Link each signed authority","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-03","process":"PR50","group":"To do: figure the appraisal figure","owner":"D3-R3","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-04","process":"PR50","group":"levy: diarise","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-05","process":"PR50","group":"To do: refresh the assessed worth","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-06","process":"PR50","group":"login privileges (raise)","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-07","process":"PR50","group":"To do: sort out the grievance","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E3-08","process":"PR50","group":"To do: kick upstairs the account profile","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E4-01","process":"PR50","group":"To do: raise the periodic summary","owner":"D4-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E4-02","process":"PR50","group":"charge: diarise","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E4-03","process":"PR50","group":"Clear up each grievance","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E4-04","process":"PR50","group":"remittance (transmit)","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E4-05","process":"PR50","group":"To do: refresh the appraisal figure","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E5-01","process":"PR50","group":"status return (flag)","owner":"D4-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E5-02","process":"PR50","group":"Figure each assessed worth","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E5-03","process":"PR50","group":"Diarise each service cost","owner":"D3-R1","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR50-E5-04","process":"PR50","group":"appraisal figure: bring up to date","owner":"D3-R2","reviewer":null,"system":"PAPER","tags":["approval"]}
+{"src":"PR51-E1-01","process":"PR51","group":"disbursement: obtain","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-02","process":"PR51","group":"To do: put in for the request form","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-03","process":"PR51","group":"Link each signed authority","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-04","process":"PR51","group":"To do: ratify the charge","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-05","process":"PR51","group":"To do: cross-check the signed authority","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-06","process":"PR51","group":"To do: call for the hazard level","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-07","process":"PR51","group":"supply position: figure","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-08","process":"PR51","group":"price estimate (agree)","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-09","process":"PR51","group":"written approval (revise)","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-10","process":"PR51","group":"To do: marry up the entitlement","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-11","process":"PR51","group":"charge: hand over","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E1-12","process":"PR51","group":"To do: write up the time slot","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-01","process":"PR51","group":"Solicit each intake paperwork","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-02","process":"PR51","group":"written approval (link)","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-03","process":"PR51","group":"To do: green-light the charge","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-04","process":"PR51","group":"To do: call for the hazard level","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-05","process":"PR51","group":"assessed worth (agree)","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-06","process":"PR51","group":"inventory count: tally","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-07","process":"PR51","group":"Bring up to date each permission","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-08","process":"PR51","group":"qualifying status: tie together","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-09","process":"PR51","group":"expression of dissatisfaction (put in for)","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E2-10","process":"PR51","group":"charge: hand over","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-01","process":"PR51","group":"submission: chase","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-02","process":"PR51","group":"Link each written approval","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-03","process":"PR51","group":"charge (authorise)","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-04","process":"PR51","group":"exposure grade: chase","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-05","process":"PR51","group":"Cross-check each signed authority","owner":"D4-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-06","process":"PR51","group":"Cross-check each assessed worth","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-07","process":"PR51","group":"To do: tally the supply position","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-08","process":"PR51","group":"signed authority: bring up to date","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-09","process":"PR51","group":"right to the service (authenticate)","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-10","process":"PR51","group":"levy (delegate)","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-11","process":"PR51","group":"entitlement (marry up)","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-12","process":"PR51","group":"Hand over each service cost","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E3-13","process":"PR51","group":"Write up each meeting","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-01","process":"PR51","group":"intake paperwork: solicit","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-02","process":"PR51","group":"permission: map","owner":"D5-R3","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-03","process":"PR51","group":"To do: bump up the exposure grade","owner":"D5-R1","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-04","process":"PR51","group":"holdings on hand (sort out)","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-05","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-06","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-07","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-08","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-09","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-10","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-11","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-12","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-13","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
+{"src":"PR51-E4-14","process":"PR51","group":"Clear each levy","owner":"D5-R2","reviewer":null,"system":"S1","tags":["approval"]}
